@@ -1,8 +1,8 @@
 {
-  "last_api_update_time": 1797713631.4752693,
-  "last_top100_time": 1797713646.4471962,
-  "last_top20_time": 1797713647.5199573,
-  "last_top5_time": 1797713647.9585395,
+  "last_api_update_time": 1797737823.2044291,
+  "last_top100_time": 1797737839.022623,
+  "last_top20_time": 1797737842.9629893,
+  "last_top5_time": 1797737843.89389,
   "last_switch_time": {
     "cf": 1797510134.1464064,
     "cfs": 1797510134.1464064
@@ -25,7 +25,7 @@
     "cf": {
       "Dianxin": {
         "cname": "3.cf.3666888.xyz",
-        "count": 1
+        "count": 2
       },
       "Yidong": {
         "cname": "stores.staples.com",
@@ -43,7 +43,7 @@
     "cfs": {
       "Dianxin": {
         "cname": "3.cf.3666888.xyz",
-        "count": 1
+        "count": 2
       },
       "Yidong": {
         "cname": "stores.staples.com",
@@ -112,7 +112,7 @@
         "sanwang.cf.3666888.xyz": 0,
         "adnjv.cf.3666888.xyz": 0,
         "ping.ctrl.li": 0,
-        "cdn.cf.3666888.xyz": 3,
+        "cdn.cf.3666888.xyz": 4,
         "vip.cf.3666888.xyz": 0,
         "3.cf.3666888.xyz": 0,
         "123.cf.3666888.xyz": 0,
@@ -321,7 +321,7 @@
         "baota.us.kg": 0,
         "1749991941.bilibiliapp.cn": 0,
         "c.lma.de5.net": 30,
-        "stores.staples.com": 12,
+        "stores.staples.com": 13,
         "www.jimdo.com": 0,
         "123.cf.3666888.xyz": 5,
         "virtualcommtraining.verizon.com": 0,
@@ -683,7 +683,7 @@
         "cloudflare.19931110.xyz": 20,
         "cdn.aneko.ink": 10,
         "dnew.cc": 5,
-        "cf.witcorn.eu.org": 70,
+        "cf.witcorn.eu.org": 71,
         "pttime.org": 10,
         "css.cloudflare.182682.xyz": 15,
         "a.cloudflare.182682.xyz": 35,
@@ -790,7 +790,7 @@
         "baota.us.kg": 35,
         "img.css.sd": 35,
         "5.cf.3666888.xyz": 0,
-        "stores.staples.com": 12,
+        "stores.staples.com": 13,
         "www.mc.js.cool": 20,
         "hfqek.cf.3666888.xyz": 0,
         "dongbanghong.com": 0,
@@ -916,7 +916,7 @@
         "sanwang.cf.3666888.xyz": 0,
         "adnjv.cf.3666888.xyz": 0,
         "ping.ctrl.li": 0,
-        "cdn.cf.3666888.xyz": 3,
+        "cdn.cf.3666888.xyz": 4,
         "vip.cf.3666888.xyz": 0,
         "3.cf.3666888.xyz": 0,
         "123.cf.3666888.xyz": 0,
@@ -1124,7 +1124,7 @@
         "baota.us.kg": 0,
         "1749991941.bilibiliapp.cn": 0,
         "c.lma.de5.net": 30,
-        "stores.staples.com": 12,
+        "stores.staples.com": 13,
         "www.jimdo.com": 0,
         "123.cf.3666888.xyz": 5,
         "virtualcommtraining.verizon.com": 0,
@@ -1485,7 +1485,7 @@
         "cdn.aneko.ink": 10,
         "a.cloudflare.182682.xyz": 20,
         "dnew.cc": 5,
-        "cf.witcorn.eu.org": 70,
+        "cf.witcorn.eu.org": 71,
         "pttime.org": 10,
         "css.cloudflare.182682.xyz": 15,
         "cf.cloudflare.182682.xyz": 0,
@@ -1591,7 +1591,7 @@
         "baota.us.kg": 35,
         "img.css.sd": 35,
         "5.cf.3666888.xyz": 0,
-        "stores.staples.com": 12,
+        "stores.staples.com": 13,
         "www.mc.js.cool": 20,
         "hfqek.cf.3666888.xyz": 0,
         "dongbanghong.com": 0,
@@ -1783,6 +1783,25 @@
       }
     },
     {
+      "id": 117477,
+      "ip": "cloudflare.seeck.cn",
+      "data_30day": {
+        "ip": "cloudflare.seeck.cn",
+        "dxLatencyEma": 84.89,
+        "dxLossEma": 3.25,
+        "dxJitter": 8.41,
+        "ydLatencyEma": 106.38,
+        "ydLossEma": 7.67,
+        "ydJitter": 52.01,
+        "ltLatencyEma": 230.31,
+        "ltLossEma": 2.33,
+        "ltJitter": 14.48,
+        "avgLatency": 140.53,
+        "avgLoss": 4.42,
+        "avgJitter": 24.97
+      }
+    },
+    {
       "id": 69565,
       "ip": "cf.xreak.top",
       "data_30day": {
@@ -1875,25 +1894,6 @@
         "avgLatency": 125.41,
         "avgLoss": 3.75,
         "avgJitter": 16.24
-      }
-    },
-    {
-      "id": 29266,
-      "ip": "cfsaas.080112.xyz",
-      "data_30day": {
-        "ip": "cfsaas.080112.xyz",
-        "dxLatencyEma": 71.48,
-        "dxLossEma": 0.0,
-        "dxJitter": 5.71,
-        "ydLatencyEma": 206.51,
-        "ydLossEma": 7.09,
-        "ydJitter": 3.53,
-        "ltLatencyEma": 194.87,
-        "ltLossEma": 0.93,
-        "ltJitter": 19.46,
-        "avgLatency": 157.62,
-        "avgLoss": 2.67,
-        "avgJitter": 9.57
       }
     },
     {
@@ -1992,25 +1992,6 @@
       }
     },
     {
-      "id": 42438,
-      "ip": "cdn.2x.nz",
-      "data_30day": {
-        "ip": "cdn.2x.nz",
-        "dxLatencyEma": 97.87,
-        "dxLossEma": 1.06,
-        "dxJitter": 10.89,
-        "ydLatencyEma": 97.64,
-        "ydLossEma": 7.54,
-        "ydJitter": 57.51,
-        "ltLatencyEma": 210.84,
-        "ltLossEma": 1.92,
-        "ltJitter": 10.08,
-        "avgLatency": 135.45,
-        "avgLoss": 3.51,
-        "avgJitter": 26.16
-      }
-    },
-    {
       "id": 41503,
       "ip": "yx.cf.090227.xyz",
       "data_30day": {
@@ -2068,44 +2049,6 @@
       }
     },
     {
-      "id": 39561,
-      "ip": "china-mobile.cname.cloudflare.468123.xyz",
-      "data_30day": {
-        "ip": "china-mobile.cname.cloudflare.468123.xyz",
-        "dxLatencyEma": 82.87,
-        "dxLossEma": 0.2,
-        "dxJitter": 9.7,
-        "ydLatencyEma": 114.69,
-        "ydLossEma": 7.22,
-        "ydJitter": 49.43,
-        "ltLatencyEma": 198.8,
-        "ltLossEma": 1.38,
-        "ltJitter": 7.31,
-        "avgLatency": 132.12,
-        "avgLoss": 2.93,
-        "avgJitter": 22.15
-      }
-    },
-    {
-      "id": 39560,
-      "ip": "china-unicom.cname.cloudflare.468123.xyz",
-      "data_30day": {
-        "ip": "china-unicom.cname.cloudflare.468123.xyz",
-        "dxLatencyEma": 79.88,
-        "dxLossEma": 0.11,
-        "dxJitter": 7.58,
-        "ydLatencyEma": 114.03,
-        "ydLossEma": 7.64,
-        "ydJitter": 50.2,
-        "ltLatencyEma": 200.49,
-        "ltLossEma": 1.62,
-        "ltJitter": 8.93,
-        "avgLatency": 131.47,
-        "avgLoss": 3.12,
-        "avgJitter": 22.24
-      }
-    },
-    {
       "id": 38458,
       "ip": "www.mlkj888.com",
       "data_30day": {
@@ -2122,25 +2065,6 @@
         "avgLatency": 129.36,
         "avgLoss": 3.82,
         "avgJitter": 18.8
-      }
-    },
-    {
-      "id": 37349,
-      "ip": "yg11.ygkkk.dpdns.org",
-      "data_30day": {
-        "ip": "yg11.ygkkk.dpdns.org",
-        "dxLatencyEma": 83.39,
-        "dxLossEma": 0.3,
-        "dxJitter": 10.81,
-        "ydLatencyEma": 199.84,
-        "ydLossEma": 7.3,
-        "ydJitter": 2.67,
-        "ltLatencyEma": 229.69,
-        "ltLossEma": 2.53,
-        "ltJitter": 8.0,
-        "avgLatency": 170.97,
-        "avgLoss": 3.38,
-        "avgJitter": 7.16
       }
     },
     {
@@ -2179,6 +2103,44 @@
         "avgLatency": 129.73,
         "avgLoss": 3.28,
         "avgJitter": 24.11
+      }
+    },
+    {
+      "id": 31840,
+      "ip": "coreweave.com",
+      "data_30day": {
+        "ip": "coreweave.com",
+        "dxLatencyEma": 82.83,
+        "dxLossEma": 0.1,
+        "dxJitter": 10.64,
+        "ydLatencyEma": 201.03,
+        "ydLossEma": 6.93,
+        "ydJitter": 3.63,
+        "ltLatencyEma": 227.2,
+        "ltLossEma": 3.03,
+        "ltJitter": 16.5,
+        "avgLatency": 170.35,
+        "avgLoss": 3.35,
+        "avgJitter": 10.26
+      }
+    },
+    {
+      "id": 31694,
+      "ip": "www.jp.pima.gov",
+      "data_30day": {
+        "ip": "www.jp.pima.gov",
+        "dxLatencyEma": 83.28,
+        "dxLossEma": 0.16,
+        "dxJitter": 7.63,
+        "ydLatencyEma": 202.02,
+        "ydLossEma": 6.7,
+        "ydJitter": 4.61,
+        "ltLatencyEma": 227.09,
+        "ltLossEma": 2.56,
+        "ltJitter": 14.7,
+        "avgLatency": 170.8,
+        "avgLoss": 3.14,
+        "avgJitter": 8.98
       }
     },
     {
@@ -2239,6 +2201,25 @@
       }
     },
     {
+      "id": 29266,
+      "ip": "cfsaas.080112.xyz",
+      "data_30day": {
+        "ip": "cfsaas.080112.xyz",
+        "dxLatencyEma": 71.48,
+        "dxLossEma": 0.0,
+        "dxJitter": 5.71,
+        "ydLatencyEma": 206.51,
+        "ydLossEma": 7.09,
+        "ydJitter": 3.53,
+        "ltLatencyEma": 194.87,
+        "ltLossEma": 0.93,
+        "ltJitter": 19.46,
+        "avgLatency": 157.62,
+        "avgLoss": 2.67,
+        "avgJitter": 9.57
+      }
+    },
+    {
       "id": 25619,
       "ip": "mfa.gov.ua",
       "data_30day": {
@@ -2255,6 +2236,25 @@
         "avgLatency": 170.6,
         "avgLoss": 3.28,
         "avgJitter": 7.39
+      }
+    },
+    {
+      "id": 37349,
+      "ip": "yg11.ygkkk.dpdns.org",
+      "data_30day": {
+        "ip": "yg11.ygkkk.dpdns.org",
+        "dxLatencyEma": 83.39,
+        "dxLossEma": 0.3,
+        "dxJitter": 10.81,
+        "ydLatencyEma": 199.84,
+        "ydLossEma": 7.3,
+        "ydJitter": 2.67,
+        "ltLatencyEma": 229.69,
+        "ltLossEma": 2.53,
+        "ltJitter": 8.0,
+        "avgLatency": 170.97,
+        "avgLoss": 3.38,
+        "avgJitter": 7.16
       }
     },
     {
@@ -2353,25 +2353,6 @@
       }
     },
     {
-      "id": 117477,
-      "ip": "cloudflare.seeck.cn",
-      "data_30day": {
-        "ip": "cloudflare.seeck.cn",
-        "dxLatencyEma": 84.89,
-        "dxLossEma": 3.25,
-        "dxJitter": 8.41,
-        "ydLatencyEma": 106.38,
-        "ydLossEma": 7.67,
-        "ydJitter": 52.01,
-        "ltLatencyEma": 230.31,
-        "ltLossEma": 2.33,
-        "ltJitter": 14.48,
-        "avgLatency": 140.53,
-        "avgLoss": 4.42,
-        "avgJitter": 24.97
-      }
-    },
-    {
       "id": 46484,
       "ip": "4gxb7l7p40.cloudflare-gateway.com",
       "data_30day": {
@@ -2407,6 +2388,44 @@
         "avgLatency": 127.7,
         "avgLoss": 3.57,
         "avgJitter": 19.37
+      }
+    },
+    {
+      "id": 42438,
+      "ip": "cdn.2x.nz",
+      "data_30day": {
+        "ip": "cdn.2x.nz",
+        "dxLatencyEma": 97.87,
+        "dxLossEma": 1.06,
+        "dxJitter": 10.89,
+        "ydLatencyEma": 97.64,
+        "ydLossEma": 7.54,
+        "ydJitter": 57.51,
+        "ltLatencyEma": 210.84,
+        "ltLossEma": 1.92,
+        "ltJitter": 10.08,
+        "avgLatency": 135.45,
+        "avgLoss": 3.51,
+        "avgJitter": 26.16
+      }
+    },
+    {
+      "id": 42228,
+      "ip": "ctsg.cfyx.aliyun.20237737.xyz",
+      "data_30day": {
+        "ip": "ctsg.cfyx.aliyun.20237737.xyz",
+        "dxLatencyEma": 83.93,
+        "dxLossEma": 0.27,
+        "dxJitter": 10.73,
+        "ydLatencyEma": 66.28,
+        "ydLossEma": 17.68,
+        "ydJitter": 22.95,
+        "ltLatencyEma": 199.49,
+        "ltLossEma": 1.13,
+        "ltJitter": 6.65,
+        "avgLatency": 116.57,
+        "avgLoss": 6.36,
+        "avgJitter": 13.44
       }
     },
     {
@@ -2448,6 +2467,44 @@
       }
     },
     {
+      "id": 39561,
+      "ip": "china-mobile.cname.cloudflare.468123.xyz",
+      "data_30day": {
+        "ip": "china-mobile.cname.cloudflare.468123.xyz",
+        "dxLatencyEma": 82.87,
+        "dxLossEma": 0.2,
+        "dxJitter": 9.7,
+        "ydLatencyEma": 114.69,
+        "ydLossEma": 7.22,
+        "ydJitter": 49.43,
+        "ltLatencyEma": 198.8,
+        "ltLossEma": 1.38,
+        "ltJitter": 7.31,
+        "avgLatency": 132.12,
+        "avgLoss": 2.93,
+        "avgJitter": 22.15
+      }
+    },
+    {
+      "id": 39560,
+      "ip": "china-unicom.cname.cloudflare.468123.xyz",
+      "data_30day": {
+        "ip": "china-unicom.cname.cloudflare.468123.xyz",
+        "dxLatencyEma": 79.88,
+        "dxLossEma": 0.11,
+        "dxJitter": 7.58,
+        "ydLatencyEma": 114.03,
+        "ydLossEma": 7.64,
+        "ydJitter": 50.2,
+        "ltLatencyEma": 200.49,
+        "ltLossEma": 1.62,
+        "ltJitter": 8.93,
+        "avgLatency": 131.47,
+        "avgLoss": 3.12,
+        "avgJitter": 22.24
+      }
+    },
+    {
       "id": 38253,
       "ip": "www.xiaoshuofen.com",
       "data_30day": {
@@ -2464,6 +2521,25 @@
         "avgLatency": 136.68,
         "avgLoss": 3.35,
         "avgJitter": 28.36
+      }
+    },
+    {
+      "id": 38093,
+      "ip": "www.hdmoli.com",
+      "data_30day": {
+        "ip": "www.hdmoli.com",
+        "dxLatencyEma": 84.06,
+        "dxLossEma": 2.92,
+        "dxJitter": 7.48,
+        "ydLatencyEma": 107.04,
+        "ydLossEma": 7.39,
+        "ydJitter": 52.18,
+        "ltLatencyEma": 229.53,
+        "ltLossEma": 2.49,
+        "ltJitter": 13.35,
+        "avgLatency": 140.21,
+        "avgLoss": 4.27,
+        "avgJitter": 24.34
       }
     },
     {
@@ -2581,44 +2657,6 @@
       }
     },
     {
-      "id": 31840,
-      "ip": "coreweave.com",
-      "data_30day": {
-        "ip": "coreweave.com",
-        "dxLatencyEma": 82.83,
-        "dxLossEma": 0.1,
-        "dxJitter": 10.64,
-        "ydLatencyEma": 201.03,
-        "ydLossEma": 6.93,
-        "ydJitter": 3.63,
-        "ltLatencyEma": 227.2,
-        "ltLossEma": 3.03,
-        "ltJitter": 16.5,
-        "avgLatency": 170.35,
-        "avgLoss": 3.35,
-        "avgJitter": 10.26
-      }
-    },
-    {
-      "id": 31694,
-      "ip": "www.jp.pima.gov",
-      "data_30day": {
-        "ip": "www.jp.pima.gov",
-        "dxLatencyEma": 83.28,
-        "dxLossEma": 0.16,
-        "dxJitter": 7.63,
-        "ydLatencyEma": 202.02,
-        "ydLossEma": 6.7,
-        "ydJitter": 4.61,
-        "ltLatencyEma": 227.09,
-        "ltLossEma": 2.56,
-        "ltJitter": 14.7,
-        "avgLatency": 170.8,
-        "avgLoss": 3.14,
-        "avgJitter": 8.98
-      }
-    },
-    {
       "id": 31205,
       "ip": "nexusmods.com",
       "data_30day": {
@@ -2673,6 +2711,25 @@
         "avgLatency": 130.86,
         "avgLoss": 3.46,
         "avgJitter": 25.17
+      }
+    },
+    {
+      "id": 30091,
+      "ip": "linear.app",
+      "data_30day": {
+        "ip": "linear.app",
+        "dxLatencyEma": 82.17,
+        "dxLossEma": 0.09,
+        "dxJitter": 10.39,
+        "ydLatencyEma": 97.9,
+        "ydLossEma": 7.63,
+        "ydJitter": 57.11,
+        "ltLatencyEma": 225.09,
+        "ltLossEma": 2.5,
+        "ltJitter": 9.63,
+        "avgLatency": 135.05,
+        "avgLoss": 3.41,
+        "avgJitter": 25.71
       }
     },
     {
@@ -2809,44 +2866,6 @@
       }
     },
     {
-      "id": 42228,
-      "ip": "ctsg.cfyx.aliyun.20237737.xyz",
-      "data_30day": {
-        "ip": "ctsg.cfyx.aliyun.20237737.xyz",
-        "dxLatencyEma": 83.93,
-        "dxLossEma": 0.27,
-        "dxJitter": 10.73,
-        "ydLatencyEma": 66.28,
-        "ydLossEma": 17.68,
-        "ydJitter": 22.95,
-        "ltLatencyEma": 199.49,
-        "ltLossEma": 1.13,
-        "ltJitter": 6.65,
-        "avgLatency": 116.57,
-        "avgLoss": 6.36,
-        "avgJitter": 13.44
-      }
-    },
-    {
-      "id": 41937,
-      "ip": "www.blibli.com",
-      "data_30day": {
-        "ip": "www.blibli.com",
-        "dxLatencyEma": 82.79,
-        "dxLossEma": 0.26,
-        "dxJitter": 9.0,
-        "ydLatencyEma": 97.55,
-        "ydLossEma": 7.68,
-        "ydJitter": 57.68,
-        "ltLatencyEma": 224.99,
-        "ltLossEma": 2.7,
-        "ltJitter": 7.51,
-        "avgLatency": 135.11,
-        "avgLoss": 3.55,
-        "avgJitter": 24.73
-      }
-    },
-    {
       "id": 39559,
       "ip": "china-telecom.cname.cloudflare.468123.xyz",
       "data_30day": {
@@ -2904,22 +2923,41 @@
       }
     },
     {
-      "id": 34800,
-      "ip": "hk.cf.3666888.xyz",
+      "id": 34803,
+      "ip": "vip.cf.3666888.xyz",
       "data_30day": {
-        "ip": "hk.cf.3666888.xyz",
-        "dxLatencyEma": 65.47,
+        "ip": "vip.cf.3666888.xyz",
+        "dxLatencyEma": 65.16,
+        "dxLossEma": 0.02,
+        "dxJitter": 6.21,
+        "ydLatencyEma": 97.64,
+        "ydLossEma": 7.28,
+        "ydJitter": 57.24,
+        "ltLatencyEma": 225.08,
+        "ltLossEma": 1.57,
+        "ltJitter": 7.94,
+        "avgLatency": 129.29,
+        "avgLoss": 2.96,
+        "avgJitter": 23.8
+      }
+    },
+    {
+      "id": 34796,
+      "ip": "cdn.cf.3666888.xyz",
+      "data_30day": {
+        "ip": "cdn.cf.3666888.xyz",
+        "dxLatencyEma": 64.92,
         "dxLossEma": 0.0,
-        "dxJitter": 5.11,
-        "ydLatencyEma": 96.18,
-        "ydLossEma": 8.22,
-        "ydJitter": 57.91,
-        "ltLatencyEma": 226.92,
-        "ltLossEma": 1.88,
-        "ltJitter": 11.68,
-        "avgLatency": 129.52,
-        "avgLoss": 3.37,
-        "avgJitter": 24.9
+        "dxJitter": 4.19,
+        "ydLatencyEma": 96.58,
+        "ydLossEma": 7.75,
+        "ydJitter": 57.58,
+        "ltLatencyEma": 226.14,
+        "ltLossEma": 2.16,
+        "ltJitter": 7.77,
+        "avgLatency": 129.21,
+        "avgLoss": 3.3,
+        "avgJitter": 23.18
       }
     },
     {
@@ -2942,6 +2980,25 @@
       }
     },
     {
+      "id": 32645,
+      "ip": "www.5h.com",
+      "data_30day": {
+        "ip": "www.5h.com",
+        "dxLatencyEma": 82.96,
+        "dxLossEma": 0.06,
+        "dxJitter": 9.67,
+        "ydLatencyEma": 69.43,
+        "ydLossEma": 12.92,
+        "ydJitter": 16.14,
+        "ltLatencyEma": 195.64,
+        "ltLossEma": 0.95,
+        "ltJitter": 4.45,
+        "avgLatency": 116.01,
+        "avgLoss": 4.64,
+        "avgJitter": 10.09
+      }
+    },
+    {
       "id": 30816,
       "ip": "da.mfa.gov.ua",
       "data_30day": {
@@ -2961,25 +3018,6 @@
       }
     },
     {
-      "id": 30091,
-      "ip": "linear.app",
-      "data_30day": {
-        "ip": "linear.app",
-        "dxLatencyEma": 82.17,
-        "dxLossEma": 0.09,
-        "dxJitter": 10.39,
-        "ydLatencyEma": 97.9,
-        "ydLossEma": 7.63,
-        "ydJitter": 57.11,
-        "ltLatencyEma": 225.09,
-        "ltLossEma": 2.5,
-        "ltJitter": 9.63,
-        "avgLatency": 135.05,
-        "avgLoss": 3.41,
-        "avgJitter": 25.71
-      }
-    },
-    {
       "id": 29843,
       "ip": "cmcc.vvvv.ee",
       "data_30day": {
@@ -2996,6 +3034,25 @@
         "avgLatency": 119.67,
         "avgLoss": 2.89,
         "avgJitter": 24.78
+      }
+    },
+    {
+      "id": 23843,
+      "ip": "ip.skk.moe",
+      "data_30day": {
+        "ip": "ip.skk.moe",
+        "dxLatencyEma": 84.7,
+        "dxLossEma": 0.37,
+        "dxJitter": 11.78,
+        "ydLatencyEma": 128.24,
+        "ydLossEma": 7.5,
+        "ydJitter": 42.52,
+        "ltLatencyEma": 199.75,
+        "ltLossEma": 0.95,
+        "ltJitter": 9.85,
+        "avgLatency": 137.56,
+        "avgLoss": 2.94,
+        "avgJitter": 21.38
       }
     },
     {
@@ -3132,6 +3189,25 @@
       }
     },
     {
+      "id": 41937,
+      "ip": "www.blibli.com",
+      "data_30day": {
+        "ip": "www.blibli.com",
+        "dxLatencyEma": 82.79,
+        "dxLossEma": 0.26,
+        "dxJitter": 9.0,
+        "ydLatencyEma": 97.55,
+        "ydLossEma": 7.68,
+        "ydJitter": 57.68,
+        "ltLatencyEma": 224.99,
+        "ltLossEma": 2.7,
+        "ltJitter": 7.51,
+        "avgLatency": 135.11,
+        "avgLoss": 3.55,
+        "avgJitter": 24.73
+      }
+    },
+    {
       "id": 41133,
       "ip": "cfplus.255520.xyz",
       "data_30day": {
@@ -3208,41 +3284,22 @@
       }
     },
     {
-      "id": 34796,
-      "ip": "cdn.cf.3666888.xyz",
+      "id": 34800,
+      "ip": "hk.cf.3666888.xyz",
       "data_30day": {
-        "ip": "cdn.cf.3666888.xyz",
-        "dxLatencyEma": 64.92,
+        "ip": "hk.cf.3666888.xyz",
+        "dxLatencyEma": 65.47,
         "dxLossEma": 0.0,
-        "dxJitter": 4.19,
-        "ydLatencyEma": 96.58,
-        "ydLossEma": 7.75,
-        "ydJitter": 57.58,
-        "ltLatencyEma": 226.14,
-        "ltLossEma": 2.16,
-        "ltJitter": 7.77,
-        "avgLatency": 129.21,
-        "avgLoss": 3.3,
-        "avgJitter": 23.18
-      }
-    },
-    {
-      "id": 32645,
-      "ip": "www.5h.com",
-      "data_30day": {
-        "ip": "www.5h.com",
-        "dxLatencyEma": 82.96,
-        "dxLossEma": 0.06,
-        "dxJitter": 9.67,
-        "ydLatencyEma": 69.43,
-        "ydLossEma": 12.92,
-        "ydJitter": 16.14,
-        "ltLatencyEma": 195.64,
-        "ltLossEma": 0.95,
-        "ltJitter": 4.45,
-        "avgLatency": 116.01,
-        "avgLoss": 4.64,
-        "avgJitter": 10.09
+        "dxJitter": 5.11,
+        "ydLatencyEma": 96.18,
+        "ydLossEma": 8.22,
+        "ydJitter": 57.91,
+        "ltLatencyEma": 226.92,
+        "ltLossEma": 1.88,
+        "ltJitter": 11.68,
+        "avgLatency": 129.52,
+        "avgLoss": 3.37,
+        "avgJitter": 24.9
       }
     },
     {
@@ -3379,25 +3436,6 @@
       }
     },
     {
-      "id": 23843,
-      "ip": "ip.skk.moe",
-      "data_30day": {
-        "ip": "ip.skk.moe",
-        "dxLatencyEma": 84.7,
-        "dxLossEma": 0.37,
-        "dxJitter": 11.78,
-        "ydLatencyEma": 128.24,
-        "ydLossEma": 7.5,
-        "ydJitter": 42.52,
-        "ltLatencyEma": 199.75,
-        "ltLossEma": 0.95,
-        "ltJitter": 9.85,
-        "avgLatency": 137.56,
-        "avgLoss": 2.94,
-        "avgJitter": 21.38
-      }
-    },
-    {
       "id": 13430,
       "ip": "cloudflare-ip.mofashi.ltd",
       "data_30day": {
@@ -3455,22 +3493,22 @@
       }
     },
     {
-      "id": 45268,
-      "ip": "131.youxuan.cf.090227.xyz",
+      "id": 60448,
+      "ip": "cloudflare.com",
       "data_30day": {
-        "ip": "131.youxuan.cf.090227.xyz",
-        "dxLatencyEma": 99.58,
-        "dxLossEma": 1.43,
-        "dxJitter": 13.09,
-        "ydLatencyEma": 96.51,
-        "ydLossEma": 7.61,
-        "ydJitter": 58.07,
-        "ltLatencyEma": 210.81,
-        "ltLossEma": 2.29,
-        "ltJitter": 12.34,
-        "avgLatency": 135.63,
-        "avgLoss": 3.78,
-        "avgJitter": 27.83
+        "ip": "cloudflare.com",
+        "dxLatencyEma": 176.39,
+        "dxLossEma": 6.87,
+        "dxJitter": 22.65,
+        "ydLatencyEma": 190.24,
+        "ydLossEma": 7.89,
+        "ydJitter": 1.95,
+        "ltLatencyEma": 226.54,
+        "ltLossEma": 2.23,
+        "ltJitter": 13.41,
+        "avgLatency": 197.72,
+        "avgLoss": 5.66,
+        "avgJitter": 12.67
       }
     },
     {
@@ -3493,6 +3531,44 @@
       }
     },
     {
+      "id": 39707,
+      "ip": "chinwa.cf.090227.xyz",
+      "data_30day": {
+        "ip": "chinwa.cf.090227.xyz",
+        "dxLatencyEma": 102.04,
+        "dxLossEma": 2.01,
+        "dxJitter": 13.14,
+        "ydLatencyEma": 96.41,
+        "ydLossEma": 7.73,
+        "ydJitter": 57.94,
+        "ltLatencyEma": 210.42,
+        "ltLossEma": 2.03,
+        "ltJitter": 10.38,
+        "avgLatency": 136.29,
+        "avgLoss": 3.92,
+        "avgJitter": 27.15
+      }
+    },
+    {
+      "id": 39543,
+      "ip": "uspto.gov",
+      "data_30day": {
+        "ip": "uspto.gov",
+        "dxLatencyEma": 85.85,
+        "dxLossEma": 0.35,
+        "dxJitter": 10.69,
+        "ydLatencyEma": 96.11,
+        "ydLossEma": 7.2,
+        "ydJitter": 57.92,
+        "ltLatencyEma": 227.11,
+        "ltLossEma": 2.64,
+        "ltJitter": 10.91,
+        "avgLatency": 136.36,
+        "avgLoss": 3.4,
+        "avgJitter": 26.51
+      }
+    },
+    {
       "id": 39491,
       "ip": "cdn.7zz.cn",
       "data_30day": {
@@ -3509,6 +3585,25 @@
         "avgLatency": 126.71,
         "avgLoss": 3.73,
         "avgJitter": 26.58
+      }
+    },
+    {
+      "id": 39116,
+      "ip": "www.bangbenjiaju.com",
+      "data_30day": {
+        "ip": "www.bangbenjiaju.com",
+        "dxLatencyEma": 82.29,
+        "dxLossEma": 0.22,
+        "dxJitter": 9.93,
+        "ydLatencyEma": 96.8,
+        "ydLossEma": 7.41,
+        "ydJitter": 57.36,
+        "ltLatencyEma": 224.76,
+        "ltLossEma": 2.77,
+        "ltJitter": 17.3,
+        "avgLatency": 134.62,
+        "avgLoss": 3.47,
+        "avgJitter": 28.2
       }
     },
     {
@@ -3588,25 +3683,6 @@
       }
     },
     {
-      "id": 36108,
-      "ip": "avido.cf.3666888.xyz",
-      "data_30day": {
-        "ip": "avido.cf.3666888.xyz",
-        "dxLatencyEma": 65.39,
-        "dxLossEma": 0.02,
-        "dxJitter": 5.81,
-        "ydLatencyEma": 95.21,
-        "ydLossEma": 7.45,
-        "ydJitter": 58.69,
-        "ltLatencyEma": 226.4,
-        "ltLossEma": 2.08,
-        "ltJitter": 8.71,
-        "avgLatency": 129.0,
-        "avgLoss": 3.18,
-        "avgJitter": 24.4
-      }
-    },
-    {
       "id": 32712,
       "ip": "www.leics.police.uk",
       "data_30day": {
@@ -3623,6 +3699,25 @@
         "avgLatency": 135.36,
         "avgLoss": 3.35,
         "avgJitter": 26.94
+      }
+    },
+    {
+      "id": 32358,
+      "ip": "m.iyf.tv",
+      "data_30day": {
+        "ip": "m.iyf.tv",
+        "dxLatencyEma": 83.07,
+        "dxLossEma": 0.07,
+        "dxJitter": 9.58,
+        "ydLatencyEma": 96.66,
+        "ydLossEma": 7.77,
+        "ydJitter": 57.5,
+        "ltLatencyEma": 225.86,
+        "ltLossEma": 2.55,
+        "ltJitter": 13.38,
+        "avgLatency": 135.2,
+        "avgLoss": 3.46,
+        "avgJitter": 26.82
       }
     },
     {
@@ -3664,25 +3759,6 @@
       }
     },
     {
-      "id": 60448,
-      "ip": "cloudflare.com",
-      "data_30day": {
-        "ip": "cloudflare.com",
-        "dxLatencyEma": 176.39,
-        "dxLossEma": 6.87,
-        "dxJitter": 22.65,
-        "ydLatencyEma": 190.24,
-        "ydLossEma": 7.89,
-        "ydJitter": 1.95,
-        "ltLatencyEma": 226.54,
-        "ltLossEma": 2.23,
-        "ltJitter": 13.41,
-        "avgLatency": 197.72,
-        "avgLoss": 5.66,
-        "avgJitter": 12.67
-      }
-    },
-    {
       "id": 111669,
       "ip": "kinsta.com",
       "data_30day": {
@@ -3721,6 +3797,25 @@
       }
     },
     {
+      "id": 45268,
+      "ip": "131.youxuan.cf.090227.xyz",
+      "data_30day": {
+        "ip": "131.youxuan.cf.090227.xyz",
+        "dxLatencyEma": 99.58,
+        "dxLossEma": 1.43,
+        "dxJitter": 13.09,
+        "ydLatencyEma": 96.51,
+        "ydLossEma": 7.61,
+        "ydJitter": 58.07,
+        "ltLatencyEma": 210.81,
+        "ltLossEma": 2.29,
+        "ltJitter": 12.34,
+        "avgLatency": 135.63,
+        "avgLoss": 3.78,
+        "avgJitter": 27.83
+      }
+    },
+    {
       "id": 43256,
       "ip": "www.sloomb.com",
       "data_30day": {
@@ -3737,120 +3832,6 @@
         "avgLatency": 135.56,
         "avgLoss": 3.72,
         "avgJitter": 27.38
-      }
-    },
-    {
-      "id": 39707,
-      "ip": "chinwa.cf.090227.xyz",
-      "data_30day": {
-        "ip": "chinwa.cf.090227.xyz",
-        "dxLatencyEma": 102.04,
-        "dxLossEma": 2.01,
-        "dxJitter": 13.14,
-        "ydLatencyEma": 96.41,
-        "ydLossEma": 7.73,
-        "ydJitter": 57.94,
-        "ltLatencyEma": 210.42,
-        "ltLossEma": 2.03,
-        "ltJitter": 10.38,
-        "avgLatency": 136.29,
-        "avgLoss": 3.92,
-        "avgJitter": 27.15
-      }
-    },
-    {
-      "id": 39543,
-      "ip": "uspto.gov",
-      "data_30day": {
-        "ip": "uspto.gov",
-        "dxLatencyEma": 85.85,
-        "dxLossEma": 0.35,
-        "dxJitter": 10.69,
-        "ydLatencyEma": 96.11,
-        "ydLossEma": 7.2,
-        "ydJitter": 57.92,
-        "ltLatencyEma": 227.11,
-        "ltLossEma": 2.64,
-        "ltJitter": 10.91,
-        "avgLatency": 136.36,
-        "avgLoss": 3.4,
-        "avgJitter": 26.51
-      }
-    },
-    {
-      "id": 39116,
-      "ip": "www.bangbenjiaju.com",
-      "data_30day": {
-        "ip": "www.bangbenjiaju.com",
-        "dxLatencyEma": 82.29,
-        "dxLossEma": 0.22,
-        "dxJitter": 9.93,
-        "ydLatencyEma": 96.8,
-        "ydLossEma": 7.41,
-        "ydJitter": 57.36,
-        "ltLatencyEma": 224.76,
-        "ltLossEma": 2.77,
-        "ltJitter": 17.3,
-        "avgLatency": 134.62,
-        "avgLoss": 3.47,
-        "avgJitter": 28.2
-      }
-    },
-    {
-      "id": 32826,
-      "ip": "youxuan.cf.090227.xyz",
-      "data_30day": {
-        "ip": "youxuan.cf.090227.xyz",
-        "dxLatencyEma": 98.58,
-        "dxLossEma": 1.4,
-        "dxJitter": 11.81,
-        "ydLatencyEma": 96.75,
-        "ydLossEma": 7.83,
-        "ydJitter": 57.63,
-        "ltLatencyEma": 209.9,
-        "ltLossEma": 1.8,
-        "ltJitter": 7.67,
-        "avgLatency": 135.08,
-        "avgLoss": 3.68,
-        "avgJitter": 25.7
-      }
-    },
-    {
-      "id": 32358,
-      "ip": "m.iyf.tv",
-      "data_30day": {
-        "ip": "m.iyf.tv",
-        "dxLatencyEma": 83.07,
-        "dxLossEma": 0.07,
-        "dxJitter": 9.58,
-        "ydLatencyEma": 96.66,
-        "ydLossEma": 7.77,
-        "ydJitter": 57.5,
-        "ltLatencyEma": 225.86,
-        "ltLossEma": 2.55,
-        "ltJitter": 13.38,
-        "avgLatency": 135.2,
-        "avgLoss": 3.46,
-        "avgJitter": 26.82
-      }
-    },
-    {
-      "id": 43265,
-      "ip": "prompt.gzcrtw.com",
-      "data_30day": {
-        "ip": "prompt.gzcrtw.com",
-        "dxLatencyEma": 80.09,
-        "dxLossEma": 0.06,
-        "dxJitter": 7.9,
-        "ydLatencyEma": 96.6,
-        "ydLossEma": 7.59,
-        "ydJitter": 58.03,
-        "ltLatencyEma": 226.75,
-        "ltLossEma": 2.54,
-        "ltJitter": 12.84,
-        "avgLatency": 134.48,
-        "avgLoss": 3.4,
-        "avgJitter": 26.26
       }
     },
     {
@@ -3873,41 +3854,155 @@
       }
     },
     {
-      "id": 38093,
-      "ip": "www.hdmoli.com",
+      "id": 36700,
+      "ip": "5.cf.3666888.xyz",
       "data_30day": {
-        "ip": "www.hdmoli.com",
-        "dxLatencyEma": 84.06,
-        "dxLossEma": 2.92,
-        "dxJitter": 7.48,
-        "ydLatencyEma": 107.04,
-        "ydLossEma": 7.39,
-        "ydJitter": 52.18,
-        "ltLatencyEma": 229.53,
-        "ltLossEma": 2.49,
-        "ltJitter": 13.35,
-        "avgLatency": 140.21,
-        "avgLoss": 4.27,
-        "avgJitter": 24.34
+        "ip": "5.cf.3666888.xyz",
+        "dxLatencyEma": 64.46,
+        "dxLossEma": 0.02,
+        "dxJitter": 5.38,
+        "ydLatencyEma": 96.02,
+        "ydLossEma": 7.57,
+        "ydJitter": 57.84,
+        "ltLatencyEma": 225.42,
+        "ltLossEma": 1.94,
+        "ltJitter": 9.21,
+        "avgLatency": 128.63,
+        "avgLoss": 3.18,
+        "avgJitter": 24.14
       }
     },
     {
-      "id": 36699,
-      "ip": "4.cf.3666888.xyz",
+      "id": 36108,
+      "ip": "avido.cf.3666888.xyz",
       "data_30day": {
-        "ip": "4.cf.3666888.xyz",
-        "dxLatencyEma": 65.48,
-        "dxLossEma": 0.0,
-        "dxJitter": 4.98,
-        "ydLatencyEma": 96.74,
-        "ydLossEma": 7.54,
-        "ydJitter": 58.02,
-        "ltLatencyEma": 224.76,
-        "ltLossEma": 2.16,
-        "ltJitter": 9.36,
-        "avgLatency": 128.99,
-        "avgLoss": 3.23,
-        "avgJitter": 24.12
+        "ip": "avido.cf.3666888.xyz",
+        "dxLatencyEma": 65.39,
+        "dxLossEma": 0.02,
+        "dxJitter": 5.81,
+        "ydLatencyEma": 95.21,
+        "ydLossEma": 7.45,
+        "ydJitter": 58.69,
+        "ltLatencyEma": 226.4,
+        "ltLossEma": 2.08,
+        "ltJitter": 8.71,
+        "avgLatency": 129.0,
+        "avgLoss": 3.18,
+        "avgJitter": 24.4
+      }
+    },
+    {
+      "id": 32826,
+      "ip": "youxuan.cf.090227.xyz",
+      "data_30day": {
+        "ip": "youxuan.cf.090227.xyz",
+        "dxLatencyEma": 98.58,
+        "dxLossEma": 1.4,
+        "dxJitter": 11.81,
+        "ydLatencyEma": 96.75,
+        "ydLossEma": 7.83,
+        "ydJitter": 57.63,
+        "ltLatencyEma": 209.9,
+        "ltLossEma": 1.8,
+        "ltJitter": 7.67,
+        "avgLatency": 135.08,
+        "avgLoss": 3.68,
+        "avgJitter": 25.7
+      }
+    },
+    {
+      "id": 20738,
+      "ip": "ct.090227.xyz",
+      "data_30day": {
+        "ip": "ct.090227.xyz",
+        "dxLatencyEma": 101.93,
+        "dxLossEma": 1.95,
+        "dxJitter": 11.11,
+        "ydLatencyEma": 175.83,
+        "ydLossEma": 7.11,
+        "ydJitter": 19.57,
+        "ltLatencyEma": 223.16,
+        "ltLossEma": 2.41,
+        "ltJitter": 10.67,
+        "avgLatency": 166.97,
+        "avgLoss": 3.82,
+        "avgJitter": 13.78
+      }
+    },
+    {
+      "id": 43265,
+      "ip": "prompt.gzcrtw.com",
+      "data_30day": {
+        "ip": "prompt.gzcrtw.com",
+        "dxLatencyEma": 80.09,
+        "dxLossEma": 0.06,
+        "dxJitter": 7.9,
+        "ydLatencyEma": 96.6,
+        "ydLossEma": 7.59,
+        "ydJitter": 58.03,
+        "ltLatencyEma": 226.75,
+        "ltLossEma": 2.54,
+        "ltJitter": 12.84,
+        "avgLatency": 134.48,
+        "avgLoss": 3.4,
+        "avgJitter": 26.26
+      }
+    },
+    {
+      "id": 38455,
+      "ip": "cnllm.com",
+      "data_30day": {
+        "ip": "cnllm.com",
+        "dxLatencyEma": 92.06,
+        "dxLossEma": 0.43,
+        "dxJitter": 22.02,
+        "ydLatencyEma": 94.3,
+        "ydLossEma": 8.94,
+        "ydJitter": 23.69,
+        "ltLatencyEma": 204.8,
+        "ltLossEma": 1.44,
+        "ltJitter": 10.14,
+        "avgLatency": 130.39,
+        "avgLoss": 3.6,
+        "avgJitter": 18.62
+      }
+    },
+    {
+      "id": 38099,
+      "ip": "ikankeji.com",
+      "data_30day": {
+        "ip": "ikankeji.com",
+        "dxLatencyEma": 83.05,
+        "dxLossEma": 0.07,
+        "dxJitter": 10.23,
+        "ydLatencyEma": 114.4,
+        "ydLossEma": 7.42,
+        "ydJitter": 49.56,
+        "ltLatencyEma": 195.39,
+        "ltLossEma": 0.95,
+        "ltJitter": 4.49,
+        "avgLatency": 130.95,
+        "avgLoss": 2.81,
+        "avgJitter": 21.43
+      }
+    },
+    {
+      "id": 37347,
+      "ip": "yg8.ygkkk.dpdns.org",
+      "data_30day": {
+        "ip": "yg8.ygkkk.dpdns.org",
+        "dxLatencyEma": 100.32,
+        "dxLossEma": 1.63,
+        "dxJitter": 13.83,
+        "ydLatencyEma": 97.35,
+        "ydLossEma": 7.87,
+        "ydJitter": 58.31,
+        "ltLatencyEma": 209.67,
+        "ltLossEma": 1.61,
+        "ltJitter": 10.52,
+        "avgLatency": 135.78,
+        "avgLoss": 3.7,
+        "avgJitter": 27.55
       }
     },
     {
@@ -3949,25 +4044,6 @@
       }
     },
     {
-      "id": 20738,
-      "ip": "ct.090227.xyz",
-      "data_30day": {
-        "ip": "ct.090227.xyz",
-        "dxLatencyEma": 101.93,
-        "dxLossEma": 1.95,
-        "dxJitter": 11.11,
-        "ydLatencyEma": 175.83,
-        "ydLossEma": 7.11,
-        "ydJitter": 19.57,
-        "ltLatencyEma": 223.16,
-        "ltLossEma": 2.41,
-        "ltJitter": 10.67,
-        "avgLatency": 166.97,
-        "avgLoss": 3.82,
-        "avgJitter": 13.78
-      }
-    },
-    {
       "id": 144490,
       "ip": "harbor58.cf.123456.xyz",
       "data_30day": {
@@ -3984,6 +4060,63 @@
         "avgLatency": 712.12,
         "avgLoss": 14.6,
         "avgJitter": 2276.8
+      }
+    },
+    {
+      "id": 36701,
+      "ip": "6.cf.3666888.xyz",
+      "data_30day": {
+        "ip": "6.cf.3666888.xyz",
+        "dxLatencyEma": 64.93,
+        "dxLossEma": 0.03,
+        "dxJitter": 5.13,
+        "ydLatencyEma": 95.78,
+        "ydLossEma": 7.38,
+        "ydJitter": 58.29,
+        "ltLatencyEma": 225.12,
+        "ltLossEma": 1.8,
+        "ltJitter": 10.52,
+        "avgLatency": 128.61,
+        "avgLoss": 3.07,
+        "avgJitter": 24.65
+      }
+    },
+    {
+      "id": 36699,
+      "ip": "4.cf.3666888.xyz",
+      "data_30day": {
+        "ip": "4.cf.3666888.xyz",
+        "dxLatencyEma": 65.48,
+        "dxLossEma": 0.0,
+        "dxJitter": 4.98,
+        "ydLatencyEma": 96.74,
+        "ydLossEma": 7.54,
+        "ydJitter": 58.02,
+        "ltLatencyEma": 224.76,
+        "ltLossEma": 2.16,
+        "ltJitter": 9.36,
+        "avgLatency": 128.99,
+        "avgLoss": 3.23,
+        "avgJitter": 24.12
+      }
+    },
+    {
+      "id": 146921,
+      "ip": "cf.Columbia.ccwu.cc",
+      "data_30day": {
+        "ip": "cf.Columbia.ccwu.cc",
+        "dxLatencyEma": 2778.75,
+        "dxLossEma": 54.92,
+        "dxJitter": 2001.44,
+        "ydLatencyEma": 2768.82,
+        "ydLossEma": 61.25,
+        "ydJitter": 2011.42,
+        "ltLatencyEma": 2829.83,
+        "ltLossEma": 55.25,
+        "ltJitter": 1955.67,
+        "avgLatency": 2792.47,
+        "avgLoss": 57.14,
+        "avgJitter": 1989.51
       }
     },
     {
@@ -4006,82 +4139,6 @@
       }
     },
     {
-      "id": 37347,
-      "ip": "yg8.ygkkk.dpdns.org",
-      "data_30day": {
-        "ip": "yg8.ygkkk.dpdns.org",
-        "dxLatencyEma": 100.32,
-        "dxLossEma": 1.63,
-        "dxJitter": 13.83,
-        "ydLatencyEma": 97.35,
-        "ydLossEma": 7.87,
-        "ydJitter": 58.31,
-        "ltLatencyEma": 209.67,
-        "ltLossEma": 1.61,
-        "ltJitter": 10.52,
-        "avgLatency": 135.78,
-        "avgLoss": 3.7,
-        "avgJitter": 27.55
-      }
-    },
-    {
-      "id": 34803,
-      "ip": "vip.cf.3666888.xyz",
-      "data_30day": {
-        "ip": "vip.cf.3666888.xyz",
-        "dxLatencyEma": 65.16,
-        "dxLossEma": 0.02,
-        "dxJitter": 6.21,
-        "ydLatencyEma": 97.64,
-        "ydLossEma": 7.28,
-        "ydJitter": 57.24,
-        "ltLatencyEma": 225.08,
-        "ltLossEma": 1.57,
-        "ltJitter": 7.94,
-        "avgLatency": 129.29,
-        "avgLoss": 2.96,
-        "avgJitter": 23.8
-      }
-    },
-    {
-      "id": 31829,
-      "ip": "serviceshub.samsclub.com",
-      "data_30day": {
-        "ip": "serviceshub.samsclub.com",
-        "dxLatencyEma": 83.89,
-        "dxLossEma": 0.21,
-        "dxJitter": 9.68,
-        "ydLatencyEma": 199.15,
-        "ydLossEma": 7.2,
-        "ydJitter": 3.04,
-        "ltLatencyEma": 229.26,
-        "ltLossEma": 2.56,
-        "ltJitter": 9.7,
-        "avgLatency": 170.77,
-        "avgLoss": 3.32,
-        "avgJitter": 7.47
-      }
-    },
-    {
-      "id": 73366,
-      "ip": "mail.notion.com",
-      "data_30day": {
-        "ip": "mail.notion.com",
-        "dxLatencyEma": 82.55,
-        "dxLossEma": 0.05,
-        "dxJitter": 9.29,
-        "ydLatencyEma": 202.37,
-        "ydLossEma": 6.7,
-        "ydJitter": 4.71,
-        "ltLatencyEma": 227.85,
-        "ltLossEma": 2.17,
-        "ltJitter": 10.78,
-        "avgLatency": 170.92,
-        "avgLoss": 2.97,
-        "avgJitter": 8.26
-      }
-    },
-    {
       "id": 39120,
       "ip": "www.6i5.com",
       "data_30day": {
@@ -4101,22 +4158,41 @@
       }
     },
     {
-      "id": 38940,
-      "ip": "ct.hw.090227.xyz",
+      "id": 36106,
+      "ip": "qocu.cf.3666888.xyz",
       "data_30day": {
-        "ip": "ct.hw.090227.xyz",
-        "dxLatencyEma": 101.78,
-        "dxLossEma": 1.61,
-        "dxJitter": 11.55,
-        "ydLatencyEma": 185.32,
+        "ip": "qocu.cf.3666888.xyz",
+        "dxLatencyEma": 65.16,
+        "dxLossEma": 0.03,
+        "dxJitter": 6.54,
+        "ydLatencyEma": 96.8,
+        "ydLossEma": 7.63,
+        "ydJitter": 57.79,
+        "ltLatencyEma": 225.51,
+        "ltLossEma": 2.22,
+        "ltJitter": 9.07,
+        "avgLatency": 129.16,
+        "avgLoss": 3.29,
+        "avgJitter": 24.47
+      }
+    },
+    {
+      "id": 36105,
+      "ip": "2.cf.3666888.xyz",
+      "data_30day": {
+        "ip": "2.cf.3666888.xyz",
+        "dxLatencyEma": 65.5,
+        "dxLossEma": 0.02,
+        "dxJitter": 5.32,
+        "ydLatencyEma": 96.45,
         "ydLossEma": 7.5,
-        "ydJitter": 13.48,
-        "ltLatencyEma": 224.26,
-        "ltLossEma": 2.28,
-        "ltJitter": 11.37,
-        "avgLatency": 170.45,
-        "avgLoss": 3.8,
-        "avgJitter": 12.13
+        "ydJitter": 58.1,
+        "ltLatencyEma": 224.96,
+        "ltLossEma": 1.39,
+        "ltJitter": 10.45,
+        "avgLatency": 128.97,
+        "avgLoss": 2.97,
+        "avgJitter": 24.62
       }
     },
     {
@@ -4139,22 +4215,22 @@
       }
     },
     {
-      "id": 25076,
-      "ip": "cf.877771.xyz",
+      "id": 31829,
+      "ip": "serviceshub.samsclub.com",
       "data_30day": {
-        "ip": "cf.877771.xyz",
-        "dxLatencyEma": 157.09,
-        "dxLossEma": 7.47,
-        "dxJitter": 14.66,
-        "ydLatencyEma": 166.53,
-        "ydLossEma": 4.9,
-        "ydJitter": 23.24,
-        "ltLatencyEma": 170.04,
-        "ltLossEma": 0.6,
-        "ltJitter": 18.64,
-        "avgLatency": 164.55,
-        "avgLoss": 4.32,
-        "avgJitter": 18.85
+        "ip": "serviceshub.samsclub.com",
+        "dxLatencyEma": 83.89,
+        "dxLossEma": 0.21,
+        "dxJitter": 9.68,
+        "ydLatencyEma": 199.15,
+        "ydLossEma": 7.2,
+        "ydJitter": 3.04,
+        "ltLatencyEma": 229.26,
+        "ltLossEma": 2.56,
+        "ltJitter": 9.7,
+        "avgLatency": 170.77,
+        "avgLoss": 3.32,
+        "avgJitter": 7.47
       }
     },
     {
@@ -4196,22 +4272,22 @@
       }
     },
     {
-      "id": 31839,
-      "ip": "journeys.com",
+      "id": 38940,
+      "ip": "ct.hw.090227.xyz",
       "data_30day": {
-        "ip": "journeys.com",
-        "dxLatencyEma": 178.49,
-        "dxLossEma": 9.86,
-        "dxJitter": 22.82,
-        "ydLatencyEma": 190.53,
-        "ydLossEma": 7.6,
-        "ydJitter": 1.99,
-        "ltLatencyEma": 226.54,
-        "ltLossEma": 2.81,
-        "ltJitter": 8.11,
-        "avgLatency": 198.52,
-        "avgLoss": 6.76,
-        "avgJitter": 10.97
+        "ip": "ct.hw.090227.xyz",
+        "dxLatencyEma": 101.78,
+        "dxLossEma": 1.61,
+        "dxJitter": 11.55,
+        "ydLatencyEma": 185.32,
+        "ydLossEma": 7.5,
+        "ydJitter": 13.48,
+        "ltLatencyEma": 224.26,
+        "ltLossEma": 2.28,
+        "ltJitter": 11.37,
+        "avgLatency": 170.45,
+        "avgLoss": 3.8,
+        "avgJitter": 12.13
       }
     },
     {
@@ -4234,6 +4310,25 @@
       }
     },
     {
+      "id": 25076,
+      "ip": "cf.877771.xyz",
+      "data_30day": {
+        "ip": "cf.877771.xyz",
+        "dxLatencyEma": 157.09,
+        "dxLossEma": 7.47,
+        "dxJitter": 14.66,
+        "ydLatencyEma": 166.53,
+        "ydLossEma": 4.9,
+        "ydJitter": 23.24,
+        "ltLatencyEma": 170.04,
+        "ltLossEma": 0.6,
+        "ltJitter": 18.64,
+        "avgLatency": 164.55,
+        "avgLoss": 4.32,
+        "avgJitter": 18.85
+      }
+    },
+    {
       "id": 24964,
       "ip": "www.epicgames.com",
       "data_30day": {
@@ -4253,60 +4348,41 @@
       }
     },
     {
-      "id": 81077,
-      "ip": "www.people.inc",
+      "id": 73366,
+      "ip": "mail.notion.com",
       "data_30day": {
-        "ip": "www.people.inc",
-        "dxLatencyEma": 182.0,
-        "dxLossEma": 8.97,
-        "dxJitter": 13.3,
-        "ydLatencyEma": 212.96,
-        "ydLossEma": 6.81,
-        "ydJitter": 4.81,
-        "ltLatencyEma": 213.91,
-        "ltLossEma": 1.41,
-        "ltJitter": 8.83,
-        "avgLatency": 202.96,
-        "avgLoss": 5.73,
-        "avgJitter": 8.98
+        "ip": "mail.notion.com",
+        "dxLatencyEma": 82.55,
+        "dxLossEma": 0.05,
+        "dxJitter": 9.29,
+        "ydLatencyEma": 202.37,
+        "ydLossEma": 6.7,
+        "ydJitter": 4.71,
+        "ltLatencyEma": 227.85,
+        "ltLossEma": 2.17,
+        "ltJitter": 10.78,
+        "avgLatency": 170.92,
+        "avgLoss": 2.97,
+        "avgJitter": 8.26
       }
     },
     {
-      "id": 69686,
-      "ip": "blog.cloudflare.com",
+      "id": 60760,
+      "ip": "my.vultr.com",
       "data_30day": {
-        "ip": "blog.cloudflare.com",
-        "dxLatencyEma": 178.88,
-        "dxLossEma": 10.09,
-        "dxJitter": 22.86,
-        "ydLatencyEma": 212.64,
-        "ydLossEma": 6.66,
-        "ydJitter": 3.78,
-        "ltLatencyEma": 201.92,
-        "ltLossEma": 1.41,
-        "ltJitter": 6.71,
-        "avgLatency": 197.81,
-        "avgLoss": 6.05,
-        "avgJitter": 11.12
-      }
-    },
-    {
-      "id": 47976,
-      "ip": "yx.oracle-img.eu.org",
-      "data_30day": {
-        "ip": "yx.oracle-img.eu.org",
-        "dxLatencyEma": 64.79,
-        "dxLossEma": 0.0,
-        "dxJitter": 5.6,
-        "ydLatencyEma": 96.89,
-        "ydLossEma": 7.43,
-        "ydJitter": 57.41,
-        "ltLatencyEma": 225.04,
-        "ltLossEma": 2.08,
-        "ltJitter": 10.54,
-        "avgLatency": 128.91,
-        "avgLoss": 3.17,
-        "avgJitter": 24.52
+        "ip": "my.vultr.com",
+        "dxLatencyEma": 179.26,
+        "dxLossEma": 10.89,
+        "dxJitter": 22.02,
+        "ydLatencyEma": 190.22,
+        "ydLossEma": 6.99,
+        "ydJitter": 1.63,
+        "ltLatencyEma": 185.17,
+        "ltLossEma": 0.82,
+        "ltJitter": 8.13,
+        "avgLatency": 184.88,
+        "avgLoss": 6.23,
+        "avgJitter": 10.59
       }
     },
     {
@@ -4329,79 +4405,22 @@
       }
     },
     {
-      "id": 36700,
-      "ip": "5.cf.3666888.xyz",
+      "id": 34798,
+      "ip": "keji.cf.3666888.xyz",
       "data_30day": {
-        "ip": "5.cf.3666888.xyz",
-        "dxLatencyEma": 64.46,
-        "dxLossEma": 0.02,
-        "dxJitter": 5.38,
-        "ydLatencyEma": 96.02,
-        "ydLossEma": 7.57,
-        "ydJitter": 57.84,
-        "ltLatencyEma": 225.42,
-        "ltLossEma": 1.94,
-        "ltJitter": 9.21,
-        "avgLatency": 128.63,
-        "avgLoss": 3.18,
-        "avgJitter": 24.14
-      }
-    },
-    {
-      "id": 36697,
-      "ip": "1.cf.3666888.xyz",
-      "data_30day": {
-        "ip": "1.cf.3666888.xyz",
-        "dxLatencyEma": 65.02,
-        "dxLossEma": 0.0,
-        "dxJitter": 4.59,
-        "ydLatencyEma": 95.95,
-        "ydLossEma": 7.36,
-        "ydJitter": 58.07,
-        "ltLatencyEma": 224.74,
-        "ltLossEma": 1.86,
-        "ltJitter": 8.39,
-        "avgLatency": 128.57,
-        "avgLoss": 3.07,
-        "avgJitter": 23.68
-      }
-    },
-    {
-      "id": 36105,
-      "ip": "2.cf.3666888.xyz",
-      "data_30day": {
-        "ip": "2.cf.3666888.xyz",
-        "dxLatencyEma": 65.5,
-        "dxLossEma": 0.02,
-        "dxJitter": 5.32,
-        "ydLatencyEma": 96.45,
-        "ydLossEma": 7.5,
-        "ydJitter": 58.1,
-        "ltLatencyEma": 224.96,
-        "ltLossEma": 1.39,
-        "ltJitter": 10.45,
-        "avgLatency": 128.97,
-        "avgLoss": 2.97,
-        "avgJitter": 24.62
-      }
-    },
-    {
-      "id": 34804,
-      "ip": "cf.cf.3666888.xyz",
-      "data_30day": {
-        "ip": "cf.cf.3666888.xyz",
-        "dxLatencyEma": 65.21,
-        "dxLossEma": 0.0,
-        "dxJitter": 5.86,
-        "ydLatencyEma": 96.93,
-        "ydLossEma": 7.86,
-        "ydJitter": 57.52,
-        "ltLatencyEma": 225.78,
-        "ltLossEma": 2.0,
-        "ltJitter": 9.14,
-        "avgLatency": 129.31,
-        "avgLoss": 3.29,
-        "avgJitter": 24.17
+        "ip": "keji.cf.3666888.xyz",
+        "dxLatencyEma": 64.85,
+        "dxLossEma": 0.03,
+        "dxJitter": 5.52,
+        "ydLatencyEma": 97.33,
+        "ydLossEma": 7.78,
+        "ydJitter": 57.56,
+        "ltLatencyEma": 224.25,
+        "ltLossEma": 1.71,
+        "ltJitter": 7.36,
+        "avgLatency": 128.81,
+        "avgLoss": 3.17,
+        "avgJitter": 23.48
       }
     },
     {
@@ -4500,6 +4519,25 @@
       }
     },
     {
+      "id": 100132,
+      "ip": "www.spaceship.com",
+      "data_30day": {
+        "ip": "www.spaceship.com",
+        "dxLatencyEma": 178.36,
+        "dxLossEma": 9.79,
+        "dxJitter": 22.67,
+        "ydLatencyEma": 207.42,
+        "ydLossEma": 6.85,
+        "ydJitter": 3.32,
+        "ltLatencyEma": 189.61,
+        "ltLossEma": 1.0,
+        "ltJitter": 7.24,
+        "avgLatency": 191.8,
+        "avgLoss": 5.88,
+        "avgJitter": 11.08
+      }
+    },
+    {
       "id": 81063,
       "ip": "api.producthunt.com",
       "data_30day": {
@@ -4519,25 +4557,6 @@
       }
     },
     {
-      "id": 60750,
-      "ip": "esm.run",
-      "data_30day": {
-        "ip": "esm.run",
-        "dxLatencyEma": 202.31,
-        "dxLossEma": 8.28,
-        "dxJitter": 4.45,
-        "ydLatencyEma": 200.63,
-        "ydLossEma": 7.68,
-        "ydJitter": 3.49,
-        "ltLatencyEma": 208.18,
-        "ltLossEma": 1.93,
-        "ltJitter": 7.56,
-        "avgLatency": 203.71,
-        "avgLoss": 5.96,
-        "avgJitter": 5.17
-      }
-    },
-    {
       "id": 41939,
       "ip": "api.cloudflare.com",
       "data_30day": {
@@ -4554,25 +4573,6 @@
         "avgLatency": 199.19,
         "avgLoss": 6.6,
         "avgJitter": 13.91
-      }
-    },
-    {
-      "id": 23423,
-      "ip": "v.recipes",
-      "data_30day": {
-        "ip": "v.recipes",
-        "dxLatencyEma": 186.44,
-        "dxLossEma": 8.7,
-        "dxJitter": 4.11,
-        "ydLatencyEma": 187.51,
-        "ydLossEma": 8.28,
-        "ydJitter": 4.01,
-        "ltLatencyEma": 187.48,
-        "ltLossEma": 0.68,
-        "ltJitter": 4.2,
-        "avgLatency": 187.14,
-        "avgLoss": 5.89,
-        "avgJitter": 4.11
       }
     },
     {
@@ -4614,79 +4614,155 @@
       }
     },
     {
-      "id": 60760,
-      "ip": "my.vultr.com",
+      "id": 81077,
+      "ip": "www.people.inc",
       "data_30day": {
-        "ip": "my.vultr.com",
-        "dxLatencyEma": 179.26,
-        "dxLossEma": 10.89,
-        "dxJitter": 22.02,
-        "ydLatencyEma": 190.22,
-        "ydLossEma": 6.99,
-        "ydJitter": 1.63,
-        "ltLatencyEma": 185.17,
-        "ltLossEma": 0.82,
-        "ltJitter": 8.13,
-        "avgLatency": 184.88,
-        "avgLoss": 6.23,
-        "avgJitter": 10.59
+        "ip": "www.people.inc",
+        "dxLatencyEma": 182.0,
+        "dxLossEma": 8.97,
+        "dxJitter": 13.3,
+        "ydLatencyEma": 212.96,
+        "ydLossEma": 6.81,
+        "ydJitter": 4.81,
+        "ltLatencyEma": 213.91,
+        "ltLossEma": 1.41,
+        "ltJitter": 8.83,
+        "avgLatency": 202.96,
+        "avgLoss": 5.73,
+        "avgJitter": 8.98
       }
     },
     {
-      "id": 38099,
-      "ip": "ikankeji.com",
+      "id": 69686,
+      "ip": "blog.cloudflare.com",
       "data_30day": {
-        "ip": "ikankeji.com",
-        "dxLatencyEma": 83.05,
-        "dxLossEma": 0.07,
-        "dxJitter": 10.23,
-        "ydLatencyEma": 114.4,
-        "ydLossEma": 7.42,
-        "ydJitter": 49.56,
-        "ltLatencyEma": 195.39,
-        "ltLossEma": 0.95,
-        "ltJitter": 4.49,
-        "avgLatency": 130.95,
-        "avgLoss": 2.81,
-        "avgJitter": 21.43
+        "ip": "blog.cloudflare.com",
+        "dxLatencyEma": 178.88,
+        "dxLossEma": 10.09,
+        "dxJitter": 22.86,
+        "ydLatencyEma": 212.64,
+        "ydLossEma": 6.66,
+        "ydJitter": 3.78,
+        "ltLatencyEma": 201.92,
+        "ltLossEma": 1.41,
+        "ltJitter": 6.71,
+        "avgLatency": 197.81,
+        "avgLoss": 6.05,
+        "avgJitter": 11.12
       }
     },
     {
-      "id": 34798,
-      "ip": "keji.cf.3666888.xyz",
+      "id": 60750,
+      "ip": "esm.run",
       "data_30day": {
-        "ip": "keji.cf.3666888.xyz",
-        "dxLatencyEma": 64.85,
-        "dxLossEma": 0.03,
-        "dxJitter": 5.52,
-        "ydLatencyEma": 97.33,
-        "ydLossEma": 7.78,
-        "ydJitter": 57.56,
-        "ltLatencyEma": 224.25,
-        "ltLossEma": 1.71,
-        "ltJitter": 7.36,
-        "avgLatency": 128.81,
-        "avgLoss": 3.17,
-        "avgJitter": 23.48
+        "ip": "esm.run",
+        "dxLatencyEma": 202.31,
+        "dxLossEma": 8.28,
+        "dxJitter": 4.45,
+        "ydLatencyEma": 200.63,
+        "ydLossEma": 7.68,
+        "ydJitter": 3.49,
+        "ltLatencyEma": 208.18,
+        "ltLossEma": 1.93,
+        "ltJitter": 7.56,
+        "avgLatency": 203.71,
+        "avgLoss": 5.96,
+        "avgJitter": 5.17
       }
     },
     {
-      "id": 32003,
-      "ip": "unpkg.com",
+      "id": 37346,
+      "ip": "yg7.ygkkk.dpdns.org",
       "data_30day": {
-        "ip": "unpkg.com",
-        "dxLatencyEma": 178.04,
-        "dxLossEma": 9.79,
-        "dxJitter": 23.27,
-        "ydLatencyEma": 186.46,
-        "ydLossEma": 7.57,
-        "ydJitter": 3.89,
-        "ltLatencyEma": 229.56,
-        "ltLossEma": 2.39,
-        "ltJitter": 15.95,
-        "avgLatency": 198.02,
-        "avgLoss": 6.58,
-        "avgJitter": 14.37
+        "ip": "yg7.ygkkk.dpdns.org",
+        "dxLatencyEma": 178.07,
+        "dxLossEma": 10.17,
+        "dxJitter": 22.95,
+        "ydLatencyEma": 96.95,
+        "ydLossEma": 7.95,
+        "ydJitter": 57.51,
+        "ltLatencyEma": 226.82,
+        "ltLossEma": 2.77,
+        "ltJitter": 8.58,
+        "avgLatency": 167.28,
+        "avgLoss": 6.96,
+        "avgJitter": 29.68
+      }
+    },
+    {
+      "id": 34804,
+      "ip": "cf.cf.3666888.xyz",
+      "data_30day": {
+        "ip": "cf.cf.3666888.xyz",
+        "dxLatencyEma": 65.21,
+        "dxLossEma": 0.0,
+        "dxJitter": 5.86,
+        "ydLatencyEma": 96.93,
+        "ydLossEma": 7.86,
+        "ydJitter": 57.52,
+        "ltLatencyEma": 225.78,
+        "ltLossEma": 2.0,
+        "ltJitter": 9.14,
+        "avgLatency": 129.31,
+        "avgLoss": 3.29,
+        "avgJitter": 24.17
+      }
+    },
+    {
+      "id": 32952,
+      "ip": "www.applevis.com",
+      "data_30day": {
+        "ip": "www.applevis.com",
+        "dxLatencyEma": 188.69,
+        "dxLossEma": 9.12,
+        "dxJitter": 2.64,
+        "ydLatencyEma": 187.39,
+        "ydLossEma": 7.53,
+        "ydJitter": 3.84,
+        "ltLatencyEma": 199.77,
+        "ltLossEma": 0.96,
+        "ltJitter": 5.9,
+        "avgLatency": 191.95,
+        "avgLoss": 5.87,
+        "avgJitter": 4.13
+      }
+    },
+    {
+      "id": 32728,
+      "ip": "duggal.com",
+      "data_30day": {
+        "ip": "duggal.com",
+        "dxLatencyEma": 190.99,
+        "dxLossEma": 8.57,
+        "dxJitter": 2.55,
+        "ydLatencyEma": 187.23,
+        "ydLossEma": 7.79,
+        "ydJitter": 4.13,
+        "ltLatencyEma": 194.47,
+        "ltLossEma": 0.79,
+        "ltJitter": 6.37,
+        "avgLatency": 190.9,
+        "avgLoss": 5.72,
+        "avgJitter": 4.35
+      }
+    },
+    {
+      "id": 31998,
+      "ip": "hostinger.com",
+      "data_30day": {
+        "ip": "hostinger.com",
+        "dxLatencyEma": 178.41,
+        "dxLossEma": 9.87,
+        "dxJitter": 22.83,
+        "ydLatencyEma": 189.89,
+        "ydLossEma": 7.83,
+        "ydJitter": 2.25,
+        "ltLatencyEma": 229.9,
+        "ltLossEma": 2.98,
+        "ltJitter": 17.48,
+        "avgLatency": 199.4,
+        "avgLoss": 6.89,
+        "avgJitter": 14.19
       }
     },
     {
@@ -4728,41 +4804,60 @@
       }
     },
     {
-      "id": 20741,
-      "ip": "cf.v8.longsays.com",
+      "id": 81088,
+      "ip": "db-ip.com",
       "data_30day": {
-        "ip": "cf.v8.longsays.com",
-        "dxLatencyEma": 127.53,
-        "dxLossEma": 5.08,
-        "dxJitter": 21.73,
-        "ydLatencyEma": 153.95,
-        "ydLossEma": 7.17,
-        "ydJitter": 32.01,
-        "ltLatencyEma": 223.52,
-        "ltLossEma": 1.87,
-        "ltJitter": 10.3,
-        "avgLatency": 168.33,
-        "avgLoss": 4.71,
-        "avgJitter": 21.35
+        "ip": "db-ip.com",
+        "dxLatencyEma": 190.69,
+        "dxLossEma": 9.28,
+        "dxJitter": 4.38,
+        "ydLatencyEma": 187.31,
+        "ydLossEma": 8.2,
+        "ydJitter": 3.89,
+        "ltLatencyEma": 200.65,
+        "ltLossEma": 0.83,
+        "ltJitter": 8.94,
+        "avgLatency": 192.88,
+        "avgLoss": 6.1,
+        "avgJitter": 5.74
       }
     },
     {
-      "id": 100132,
-      "ip": "www.spaceship.com",
+      "id": 81061,
+      "ip": "aimagazine.com",
       "data_30day": {
-        "ip": "www.spaceship.com",
-        "dxLatencyEma": 178.36,
-        "dxLossEma": 9.79,
-        "dxJitter": 22.67,
-        "ydLatencyEma": 207.42,
-        "ydLossEma": 6.85,
-        "ydJitter": 3.32,
-        "ltLatencyEma": 189.61,
-        "ltLossEma": 1.0,
-        "ltJitter": 7.24,
-        "avgLatency": 191.8,
-        "avgLoss": 5.88,
-        "avgJitter": 11.08
+        "ip": "aimagazine.com",
+        "dxLatencyEma": 188.61,
+        "dxLossEma": 8.09,
+        "dxJitter": 3.38,
+        "ydLatencyEma": 187.17,
+        "ydLossEma": 7.94,
+        "ydJitter": 3.85,
+        "ltLatencyEma": 195.29,
+        "ltLossEma": 0.95,
+        "ltJitter": 7.89,
+        "avgLatency": 190.36,
+        "avgLoss": 5.66,
+        "avgJitter": 5.04
+      }
+    },
+    {
+      "id": 60762,
+      "ip": "cdnjs.loli.net",
+      "data_30day": {
+        "ip": "cdnjs.loli.net",
+        "dxLatencyEma": 186.83,
+        "dxLossEma": 9.59,
+        "dxJitter": 2.74,
+        "ydLatencyEma": 187.23,
+        "ydLossEma": 8.05,
+        "ydJitter": 4.1,
+        "ltLatencyEma": 189.87,
+        "ltLossEma": 0.83,
+        "ltJitter": 4.46,
+        "avgLatency": 187.98,
+        "avgLoss": 6.16,
+        "avgJitter": 3.77
       }
     },
     {
@@ -4804,22 +4899,22 @@
       }
     },
     {
-      "id": 31998,
-      "ip": "hostinger.com",
+      "id": 32003,
+      "ip": "unpkg.com",
       "data_30day": {
-        "ip": "hostinger.com",
-        "dxLatencyEma": 178.41,
-        "dxLossEma": 9.87,
-        "dxJitter": 22.83,
-        "ydLatencyEma": 189.89,
-        "ydLossEma": 7.83,
-        "ydJitter": 2.25,
-        "ltLatencyEma": 229.9,
-        "ltLossEma": 2.98,
-        "ltJitter": 17.48,
-        "avgLatency": 199.4,
-        "avgLoss": 6.89,
-        "avgJitter": 14.19
+        "ip": "unpkg.com",
+        "dxLatencyEma": 178.04,
+        "dxLossEma": 9.79,
+        "dxJitter": 23.27,
+        "ydLatencyEma": 186.46,
+        "ydLossEma": 7.57,
+        "ydJitter": 3.89,
+        "ltLatencyEma": 229.56,
+        "ltLossEma": 2.39,
+        "ltJitter": 15.95,
+        "avgLatency": 198.02,
+        "avgLoss": 6.58,
+        "avgJitter": 14.37
       }
     },
     {
@@ -4861,6 +4956,25 @@
       }
     },
     {
+      "id": 23423,
+      "ip": "v.recipes",
+      "data_30day": {
+        "ip": "v.recipes",
+        "dxLatencyEma": 186.44,
+        "dxLossEma": 8.7,
+        "dxJitter": 4.11,
+        "ydLatencyEma": 187.51,
+        "ydLossEma": 8.28,
+        "ydJitter": 4.01,
+        "ltLatencyEma": 187.48,
+        "ltLossEma": 0.68,
+        "ltJitter": 4.2,
+        "avgLatency": 187.14,
+        "avgLoss": 5.89,
+        "avgJitter": 4.11
+      }
+    },
+    {
       "id": 21963,
       "ip": "cloudflare.net",
       "data_30day": {
@@ -4899,25 +5013,6 @@
       }
     },
     {
-      "id": 53745,
-      "ip": "noc.one",
-      "data_30day": {
-        "ip": "noc.one",
-        "dxLatencyEma": 185.27,
-        "dxLossEma": 8.55,
-        "dxJitter": 3.11,
-        "ydLatencyEma": 187.13,
-        "ydLossEma": 8.25,
-        "ydJitter": 3.97,
-        "ltLatencyEma": 199.26,
-        "ltLossEma": 0.98,
-        "ltJitter": 10.99,
-        "avgLatency": 190.55,
-        "avgLoss": 5.93,
-        "avgJitter": 6.02
-      }
-    },
-    {
       "id": 49007,
       "ip": "appstorrent.ru",
       "data_30day": {
@@ -4934,6 +5029,25 @@
         "avgLatency": 203.41,
         "avgLoss": 5.81,
         "avgJitter": 5.85
+      }
+    },
+    {
+      "id": 44098,
+      "ip": "cfip-avg.stoeaves.us.ci",
+      "data_30day": {
+        "ip": "cfip-avg.stoeaves.us.ci",
+        "dxLatencyEma": 82.14,
+        "dxLossEma": 0.23,
+        "dxJitter": 9.6,
+        "ydLatencyEma": 97.14,
+        "ydLossEma": 7.81,
+        "ydJitter": 57.71,
+        "ltLatencyEma": 226.99,
+        "ltLossEma": 2.4,
+        "ltJitter": 9.32,
+        "avgLatency": 135.42,
+        "avgLoss": 3.48,
+        "avgJitter": 25.54
       }
     },
     {
@@ -4956,25 +5070,6 @@
       }
     },
     {
-      "id": 39541,
-      "ip": "investor.apple.com",
-      "data_30day": {
-        "ip": "investor.apple.com",
-        "dxLatencyEma": 186.14,
-        "dxLossEma": 8.76,
-        "dxJitter": 4.34,
-        "ydLatencyEma": 211.12,
-        "ydLossEma": 7.15,
-        "ydJitter": 4.7,
-        "ltLatencyEma": 191.16,
-        "ltLossEma": 0.91,
-        "ltJitter": 7.52,
-        "avgLatency": 196.14,
-        "avgLoss": 5.61,
-        "avgJitter": 5.52
-      }
-    },
-    {
       "id": 39117,
       "ip": "hzytjy.cn",
       "data_30day": {
@@ -4994,41 +5089,22 @@
       }
     },
     {
-      "id": 37346,
-      "ip": "yg7.ygkkk.dpdns.org",
+      "id": 34801,
+      "ip": "sg.cf.3666888.xyz",
       "data_30day": {
-        "ip": "yg7.ygkkk.dpdns.org",
-        "dxLatencyEma": 178.07,
-        "dxLossEma": 10.17,
-        "dxJitter": 22.95,
-        "ydLatencyEma": 96.95,
-        "ydLossEma": 7.95,
-        "ydJitter": 57.51,
-        "ltLatencyEma": 226.82,
-        "ltLossEma": 2.77,
-        "ltJitter": 8.58,
-        "avgLatency": 167.28,
-        "avgLoss": 6.96,
-        "avgJitter": 29.68
-      }
-    },
-    {
-      "id": 32822,
-      "ip": "www.ventusky.com",
-      "data_30day": {
-        "ip": "www.ventusky.com",
-        "dxLatencyEma": 191.26,
-        "dxLossEma": 8.89,
-        "dxJitter": 3.47,
-        "ydLatencyEma": 187.54,
-        "ydLossEma": 8.52,
-        "ydJitter": 3.85,
-        "ltLatencyEma": 200.36,
-        "ltLossEma": 1.09,
-        "ltJitter": 6.96,
-        "avgLatency": 193.05,
-        "avgLoss": 6.17,
-        "avgJitter": 4.76
+        "ip": "sg.cf.3666888.xyz",
+        "dxLatencyEma": 65.12,
+        "dxLossEma": 0.02,
+        "dxJitter": 6.71,
+        "ydLatencyEma": 97.85,
+        "ydLossEma": 8.2,
+        "ydJitter": 57.19,
+        "ltLatencyEma": 228.05,
+        "ltLossEma": 2.06,
+        "ltJitter": 10.12,
+        "avgLatency": 130.34,
+        "avgLoss": 3.43,
+        "avgJitter": 24.67
       }
     },
     {
@@ -5070,6 +5146,44 @@
       }
     },
     {
+      "id": 22254,
+      "ip": "bestcf.030101.xyz",
+      "data_30day": {
+        "ip": "bestcf.030101.xyz",
+        "dxLatencyEma": 177.49,
+        "dxLossEma": 10.24,
+        "dxJitter": 22.07,
+        "ydLatencyEma": 98.21,
+        "ydLossEma": 7.81,
+        "ydJitter": 57.41,
+        "ltLatencyEma": 227.73,
+        "ltLossEma": 2.8,
+        "ltJitter": 12.87,
+        "avgLatency": 167.81,
+        "avgLoss": 6.95,
+        "avgJitter": 30.78
+      }
+    },
+    {
+      "id": 20741,
+      "ip": "cf.v8.longsays.com",
+      "data_30day": {
+        "ip": "cf.v8.longsays.com",
+        "dxLatencyEma": 127.53,
+        "dxLossEma": 5.08,
+        "dxJitter": 21.73,
+        "ydLatencyEma": 153.95,
+        "ydLossEma": 7.17,
+        "ydJitter": 32.01,
+        "ltLatencyEma": 223.52,
+        "ltLossEma": 1.87,
+        "ltJitter": 10.3,
+        "avgLatency": 168.33,
+        "avgLoss": 4.71,
+        "avgJitter": 21.35
+      }
+    },
+    {
       "id": 146739,
       "ip": "modrinth.com",
       "data_30day": {
@@ -5086,44 +5200,6 @@
         "avgLatency": 2349.43,
         "avgLoss": 48.72,
         "avgJitter": 2163.48
-      }
-    },
-    {
-      "id": 81088,
-      "ip": "db-ip.com",
-      "data_30day": {
-        "ip": "db-ip.com",
-        "dxLatencyEma": 190.69,
-        "dxLossEma": 9.28,
-        "dxJitter": 4.38,
-        "ydLatencyEma": 187.31,
-        "ydLossEma": 8.2,
-        "ydJitter": 3.89,
-        "ltLatencyEma": 200.65,
-        "ltLossEma": 0.83,
-        "ltJitter": 8.94,
-        "avgLatency": 192.88,
-        "avgLoss": 6.1,
-        "avgJitter": 5.74
-      }
-    },
-    {
-      "id": 81061,
-      "ip": "aimagazine.com",
-      "data_30day": {
-        "ip": "aimagazine.com",
-        "dxLatencyEma": 188.61,
-        "dxLossEma": 8.09,
-        "dxJitter": 3.38,
-        "ydLatencyEma": 187.17,
-        "ydLossEma": 7.94,
-        "ydJitter": 3.85,
-        "ltLatencyEma": 195.29,
-        "ltLossEma": 0.95,
-        "ltJitter": 7.89,
-        "avgLatency": 190.36,
-        "avgLoss": 5.66,
-        "avgJitter": 5.04
       }
     },
     {
@@ -5165,25 +5241,6 @@
       }
     },
     {
-      "id": 60762,
-      "ip": "cdnjs.loli.net",
-      "data_30day": {
-        "ip": "cdnjs.loli.net",
-        "dxLatencyEma": 186.83,
-        "dxLossEma": 9.59,
-        "dxJitter": 2.74,
-        "ydLatencyEma": 187.23,
-        "ydLossEma": 8.05,
-        "ydJitter": 4.1,
-        "ltLatencyEma": 189.87,
-        "ltLossEma": 0.83,
-        "ltJitter": 4.46,
-        "avgLatency": 187.98,
-        "avgLoss": 6.16,
-        "avgJitter": 3.77
-      }
-    },
-    {
       "id": 42586,
       "ip": "grass.io",
       "data_30day": {
@@ -5200,25 +5257,6 @@
         "avgLatency": 197.71,
         "avgLoss": 6.77,
         "avgJitter": 11.38
-      }
-    },
-    {
-      "id": 32726,
-      "ip": "sellerlogic.com",
-      "data_30day": {
-        "ip": "sellerlogic.com",
-        "dxLatencyEma": 190.48,
-        "dxLossEma": 8.59,
-        "dxJitter": 4.11,
-        "ydLatencyEma": 187.16,
-        "ydLossEma": 7.86,
-        "ydJitter": 4.46,
-        "ltLatencyEma": 195.78,
-        "ltLossEma": 0.72,
-        "ltJitter": 9.19,
-        "avgLatency": 191.14,
-        "avgLoss": 5.72,
-        "avgJitter": 5.92
       }
     },
     {
@@ -5298,6 +5336,25 @@
       }
     },
     {
+      "id": 105253,
+      "ip": "cf.witcorn.eu.org",
+      "data_30day": {
+        "ip": "cf.witcorn.eu.org",
+        "dxLatencyEma": 92.29,
+        "dxLossEma": 14.78,
+        "dxJitter": 9.54,
+        "ydLatencyEma": 139.29,
+        "ydLossEma": 13.01,
+        "ydJitter": 21.99,
+        "ltLatencyEma": 168.26,
+        "ltLossEma": 0.79,
+        "ltJitter": 6.67,
+        "avgLatency": 133.28,
+        "avgLoss": 9.53,
+        "avgJitter": 12.73
+      }
+    },
+    {
       "id": 81082,
       "ip": "static.elfsight.com",
       "data_30day": {
@@ -5317,22 +5374,41 @@
       }
     },
     {
-      "id": 44098,
-      "ip": "cfip-avg.stoeaves.us.ci",
+      "id": 53745,
+      "ip": "noc.one",
       "data_30day": {
-        "ip": "cfip-avg.stoeaves.us.ci",
-        "dxLatencyEma": 82.14,
-        "dxLossEma": 0.23,
-        "dxJitter": 9.6,
-        "ydLatencyEma": 97.14,
-        "ydLossEma": 7.81,
-        "ydJitter": 57.71,
-        "ltLatencyEma": 226.99,
-        "ltLossEma": 2.4,
-        "ltJitter": 9.32,
-        "avgLatency": 135.42,
-        "avgLoss": 3.48,
-        "avgJitter": 25.54
+        "ip": "noc.one",
+        "dxLatencyEma": 185.27,
+        "dxLossEma": 8.55,
+        "dxJitter": 3.11,
+        "ydLatencyEma": 187.13,
+        "ydLossEma": 8.25,
+        "ydJitter": 3.97,
+        "ltLatencyEma": 199.26,
+        "ltLossEma": 0.98,
+        "ltJitter": 10.99,
+        "avgLatency": 190.55,
+        "avgLoss": 5.93,
+        "avgJitter": 6.02
+      }
+    },
+    {
+      "id": 53744,
+      "ip": "registry.npmjs.org",
+      "data_30day": {
+        "ip": "registry.npmjs.org",
+        "dxLatencyEma": 178.21,
+        "dxLossEma": 10.17,
+        "dxJitter": 23.47,
+        "ydLatencyEma": 190.67,
+        "ydLossEma": 7.4,
+        "ydJitter": 1.57,
+        "ltLatencyEma": 228.02,
+        "ltLossEma": 2.68,
+        "ltJitter": 15.8,
+        "avgLatency": 198.97,
+        "avgLoss": 6.75,
+        "avgJitter": 13.61
       }
     },
     {
@@ -5355,22 +5431,22 @@
       }
     },
     {
-      "id": 38455,
-      "ip": "cnllm.com",
+      "id": 39541,
+      "ip": "investor.apple.com",
       "data_30day": {
-        "ip": "cnllm.com",
-        "dxLatencyEma": 92.06,
-        "dxLossEma": 0.43,
-        "dxJitter": 22.02,
-        "ydLatencyEma": 94.3,
-        "ydLossEma": 8.94,
-        "ydJitter": 23.69,
-        "ltLatencyEma": 204.8,
-        "ltLossEma": 1.44,
-        "ltJitter": 10.14,
-        "avgLatency": 130.39,
-        "avgLoss": 3.6,
-        "avgJitter": 18.62
+        "ip": "investor.apple.com",
+        "dxLatencyEma": 186.14,
+        "dxLossEma": 8.76,
+        "dxJitter": 4.34,
+        "ydLatencyEma": 211.12,
+        "ydLossEma": 7.15,
+        "ydJitter": 4.7,
+        "ltLatencyEma": 191.16,
+        "ltLossEma": 0.91,
+        "ltJitter": 7.52,
+        "avgLatency": 196.14,
+        "avgLoss": 5.61,
+        "avgJitter": 5.52
       }
     },
     {
@@ -5393,22 +5469,79 @@
       }
     },
     {
-      "id": 34801,
-      "ip": "sg.cf.3666888.xyz",
+      "id": 32822,
+      "ip": "www.ventusky.com",
       "data_30day": {
-        "ip": "sg.cf.3666888.xyz",
-        "dxLatencyEma": 65.12,
-        "dxLossEma": 0.02,
-        "dxJitter": 6.71,
-        "ydLatencyEma": 97.85,
-        "ydLossEma": 8.2,
-        "ydJitter": 57.19,
-        "ltLatencyEma": 228.05,
-        "ltLossEma": 2.06,
-        "ltJitter": 10.12,
-        "avgLatency": 130.34,
-        "avgLoss": 3.43,
-        "avgJitter": 24.67
+        "ip": "www.ventusky.com",
+        "dxLatencyEma": 191.26,
+        "dxLossEma": 8.89,
+        "dxJitter": 3.47,
+        "ydLatencyEma": 187.54,
+        "ydLossEma": 8.52,
+        "ydJitter": 3.85,
+        "ltLatencyEma": 200.36,
+        "ltLossEma": 1.09,
+        "ltJitter": 6.96,
+        "avgLatency": 193.05,
+        "avgLoss": 6.17,
+        "avgJitter": 4.76
+      }
+    },
+    {
+      "id": 32473,
+      "ip": "9mod.com",
+      "data_30day": {
+        "ip": "9mod.com",
+        "dxLatencyEma": 185.61,
+        "dxLossEma": 8.48,
+        "dxJitter": 6.01,
+        "ydLatencyEma": 187.38,
+        "ydLossEma": 8.45,
+        "ydJitter": 4.09,
+        "ltLatencyEma": 198.69,
+        "ltLossEma": 1.04,
+        "ltJitter": 7.37,
+        "avgLatency": 190.56,
+        "avgLoss": 5.99,
+        "avgJitter": 5.82
+      }
+    },
+    {
+      "id": 31996,
+      "ip": "ahrefs.com",
+      "data_30day": {
+        "ip": "ahrefs.com",
+        "dxLatencyEma": 182.71,
+        "dxLossEma": 9.12,
+        "dxJitter": 13.38,
+        "ydLatencyEma": 212.3,
+        "ydLossEma": 6.95,
+        "ydJitter": 5.55,
+        "ltLatencyEma": 208.82,
+        "ltLossEma": 1.68,
+        "ltJitter": 12.39,
+        "avgLatency": 201.28,
+        "avgLoss": 5.92,
+        "avgJitter": 10.44
+      }
+    },
+    {
+      "id": 31916,
+      "ip": "www.npmjs.com",
+      "data_30day": {
+        "ip": "www.npmjs.com",
+        "dxLatencyEma": 177.66,
+        "dxLossEma": 9.96,
+        "dxJitter": 22.43,
+        "ydLatencyEma": 190.06,
+        "ydLossEma": 7.97,
+        "ydJitter": 1.66,
+        "ltLatencyEma": 185.37,
+        "ltLossEma": 1.61,
+        "ltJitter": 7.79,
+        "avgLatency": 184.36,
+        "avgLoss": 6.51,
+        "avgJitter": 10.63
       }
     },
     {
@@ -5469,25 +5602,6 @@
       }
     },
     {
-      "id": 30395,
-      "ip": "blog.raindew.576555.xyz",
-      "data_30day": {
-        "ip": "blog.raindew.576555.xyz",
-        "dxLatencyEma": 98.97,
-        "dxLossEma": 1.39,
-        "dxJitter": 12.71,
-        "ydLatencyEma": 93.78,
-        "ydLossEma": 7.69,
-        "ydJitter": 60.74,
-        "ltLatencyEma": 208.53,
-        "ltLossEma": 1.72,
-        "ltJitter": 12.36,
-        "avgLatency": 133.76,
-        "avgLoss": 3.6,
-        "avgJitter": 28.6
-      }
-    },
-    {
       "id": 24968,
       "ip": "nist.gov",
       "data_30day": {
@@ -5504,44 +5618,6 @@
         "avgLatency": 202.87,
         "avgLoss": 5.83,
         "avgJitter": 6.44
-      }
-    },
-    {
-      "id": 22254,
-      "ip": "bestcf.030101.xyz",
-      "data_30day": {
-        "ip": "bestcf.030101.xyz",
-        "dxLatencyEma": 177.49,
-        "dxLossEma": 10.24,
-        "dxJitter": 22.07,
-        "ydLatencyEma": 98.21,
-        "ydLossEma": 7.81,
-        "ydJitter": 57.41,
-        "ltLatencyEma": 227.73,
-        "ltLossEma": 2.8,
-        "ltJitter": 12.87,
-        "avgLatency": 167.81,
-        "avgLoss": 6.95,
-        "avgJitter": 30.78
-      }
-    },
-    {
-      "id": 130675,
-      "ip": "images.weserv.nl",
-      "data_30day": {
-        "ip": "images.weserv.nl",
-        "dxLatencyEma": 201.53,
-        "dxLossEma": 9.24,
-        "dxJitter": 3.35,
-        "ydLatencyEma": 201.74,
-        "ydLossEma": 6.98,
-        "ydJitter": 4.19,
-        "ltLatencyEma": 224.72,
-        "ltLossEma": 2.99,
-        "ltJitter": 10.27,
-        "avgLatency": 209.33,
-        "avgLoss": 6.4,
-        "avgJitter": 5.94
       }
     },
     {
@@ -5621,60 +5697,22 @@
       }
     },
     {
-      "id": 60761,
-      "ip": "registry.yarnpkg.com",
+      "id": 41565,
+      "ip": "cf1.v8.longsays.com",
       "data_30day": {
-        "ip": "registry.yarnpkg.com",
-        "dxLatencyEma": 178.67,
-        "dxLossEma": 10.37,
-        "dxJitter": 22.78,
-        "ydLatencyEma": 190.68,
-        "ydLossEma": 7.48,
-        "ydJitter": 1.67,
-        "ltLatencyEma": 227.67,
-        "ltLossEma": 2.23,
-        "ltJitter": 11.75,
-        "avgLatency": 199.01,
-        "avgLoss": 6.69,
-        "avgJitter": 12.07
-      }
-    },
-    {
-      "id": 53719,
-      "ip": "rargb.to",
-      "data_30day": {
-        "ip": "rargb.to",
-        "dxLatencyEma": 202.19,
-        "dxLossEma": 8.55,
-        "dxJitter": 3.28,
-        "ydLatencyEma": 205.38,
-        "ydLossEma": 6.97,
-        "ydJitter": 4.78,
-        "ltLatencyEma": 211.87,
-        "ltLossEma": 1.75,
-        "ltJitter": 12.7,
-        "avgLatency": 206.48,
-        "avgLoss": 5.76,
-        "avgJitter": 6.92
-      }
-    },
-    {
-      "id": 37340,
-      "ip": "yg1.ygkkk.dpdns.org",
-      "data_30day": {
-        "ip": "yg1.ygkkk.dpdns.org",
-        "dxLatencyEma": 193.05,
-        "dxLossEma": 8.7,
-        "dxJitter": 2.52,
-        "ydLatencyEma": 187.37,
-        "ydLossEma": 7.96,
-        "ydJitter": 3.91,
-        "ltLatencyEma": 200.64,
-        "ltLossEma": 0.7,
-        "ltJitter": 5.53,
-        "avgLatency": 193.69,
-        "avgLoss": 5.79,
-        "avgJitter": 3.99
+        "ip": "cf1.v8.longsays.com",
+        "dxLatencyEma": 178.32,
+        "dxLossEma": 9.6,
+        "dxJitter": 22.21,
+        "ydLatencyEma": 171.08,
+        "ydLossEma": 6.59,
+        "ydJitter": 26.33,
+        "ltLatencyEma": 211.39,
+        "ltLossEma": 1.47,
+        "ltJitter": 8.06,
+        "avgLatency": 186.93,
+        "avgLoss": 5.89,
+        "avgJitter": 18.87
       }
     },
     {
@@ -5754,25 +5792,6 @@
       }
     },
     {
-      "id": 20760,
-      "ip": "ip.sb",
-      "data_30day": {
-        "ip": "ip.sb",
-        "dxLatencyEma": 187.37,
-        "dxLossEma": 8.49,
-        "dxJitter": 2.95,
-        "ydLatencyEma": 187.33,
-        "ydLossEma": 8.52,
-        "ydJitter": 3.69,
-        "ltLatencyEma": 195.19,
-        "ltLossEma": 0.8,
-        "ltJitter": 6.61,
-        "avgLatency": 189.96,
-        "avgLoss": 5.94,
-        "avgJitter": 4.42
-      }
-    },
-    {
       "id": 20756,
       "ip": "time.is",
       "data_30day": {
@@ -5789,25 +5808,6 @@
         "avgLatency": 195.88,
         "avgLoss": 6.13,
         "avgJitter": 5.26
-      }
-    },
-    {
-      "id": 146921,
-      "ip": "cf.Columbia.ccwu.cc",
-      "data_30day": {
-        "ip": "cf.Columbia.ccwu.cc",
-        "dxLatencyEma": 2778.75,
-        "dxLossEma": 54.92,
-        "dxJitter": 2001.44,
-        "ydLatencyEma": 2768.82,
-        "ydLossEma": 61.25,
-        "ydJitter": 2011.42,
-        "ltLatencyEma": 2829.83,
-        "ltLossEma": 55.25,
-        "ltJitter": 1955.67,
-        "avgLatency": 2792.47,
-        "avgLoss": 57.14,
-        "avgJitter": 1989.51
       }
     },
     {
@@ -5830,22 +5830,41 @@
       }
     },
     {
-      "id": 105253,
-      "ip": "cf.witcorn.eu.org",
+      "id": 111665,
+      "ip": "curseforge.com",
       "data_30day": {
-        "ip": "cf.witcorn.eu.org",
-        "dxLatencyEma": 92.29,
-        "dxLossEma": 14.78,
-        "dxJitter": 9.54,
-        "ydLatencyEma": 139.29,
-        "ydLossEma": 13.01,
-        "ydJitter": 21.99,
-        "ltLatencyEma": 168.26,
-        "ltLossEma": 0.79,
-        "ltJitter": 6.67,
-        "avgLatency": 133.28,
-        "avgLoss": 9.53,
-        "avgJitter": 12.73
+        "ip": "curseforge.com",
+        "dxLatencyEma": 178.35,
+        "dxLossEma": 10.06,
+        "dxJitter": 22.88,
+        "ydLatencyEma": 96.05,
+        "ydLossEma": 7.57,
+        "ydJitter": 58.06,
+        "ltLatencyEma": 229.49,
+        "ltLossEma": 2.38,
+        "ltJitter": 18.81,
+        "avgLatency": 167.96,
+        "avgLoss": 6.67,
+        "avgJitter": 33.25
+      }
+    },
+    {
+      "id": 67904,
+      "ip": "js.org",
+      "data_30day": {
+        "ip": "js.org",
+        "dxLatencyEma": 192.05,
+        "dxLossEma": 8.47,
+        "dxJitter": 4.37,
+        "ydLatencyEma": 187.27,
+        "ydLossEma": 8.27,
+        "ydJitter": 4.14,
+        "ltLatencyEma": 191.01,
+        "ltLossEma": 0.9,
+        "ltJitter": 6.37,
+        "avgLatency": 190.11,
+        "avgLoss": 5.88,
+        "avgJitter": 4.96
       }
     },
     {
@@ -5868,25 +5887,6 @@
       }
     },
     {
-      "id": 53744,
-      "ip": "registry.npmjs.org",
-      "data_30day": {
-        "ip": "registry.npmjs.org",
-        "dxLatencyEma": 178.21,
-        "dxLossEma": 10.17,
-        "dxJitter": 23.47,
-        "ydLatencyEma": 190.67,
-        "ydLossEma": 7.4,
-        "ydJitter": 1.57,
-        "ltLatencyEma": 228.02,
-        "ltLossEma": 2.68,
-        "ltJitter": 15.8,
-        "avgLatency": 198.97,
-        "avgLoss": 6.75,
-        "avgJitter": 13.61
-      }
-    },
-    {
       "id": 43931,
       "ip": "cdn.ddeed.de",
       "data_30day": {
@@ -5903,6 +5903,25 @@
         "avgLatency": 135.79,
         "avgLoss": 3.62,
         "avgJitter": 25.8
+      }
+    },
+    {
+      "id": 42646,
+      "ip": "wallpaperflare.com",
+      "data_30day": {
+        "ip": "wallpaperflare.com",
+        "dxLatencyEma": 202.12,
+        "dxLossEma": 9.14,
+        "dxJitter": 3.69,
+        "ydLatencyEma": 198.32,
+        "ydLossEma": 8.26,
+        "ydJitter": 5.22,
+        "ltLatencyEma": 230.0,
+        "ltLossEma": 2.59,
+        "ltJitter": 13.57,
+        "avgLatency": 210.15,
+        "avgLoss": 6.66,
+        "avgJitter": 7.49
       }
     },
     {
@@ -5925,22 +5944,22 @@
       }
     },
     {
-      "id": 36701,
-      "ip": "6.cf.3666888.xyz",
+      "id": 37340,
+      "ip": "yg1.ygkkk.dpdns.org",
       "data_30day": {
-        "ip": "6.cf.3666888.xyz",
-        "dxLatencyEma": 64.93,
-        "dxLossEma": 0.03,
-        "dxJitter": 5.13,
-        "ydLatencyEma": 95.78,
-        "ydLossEma": 7.38,
-        "ydJitter": 58.29,
-        "ltLatencyEma": 225.12,
-        "ltLossEma": 1.8,
-        "ltJitter": 10.52,
-        "avgLatency": 128.61,
-        "avgLoss": 3.07,
-        "avgJitter": 24.65
+        "ip": "yg1.ygkkk.dpdns.org",
+        "dxLatencyEma": 193.05,
+        "dxLossEma": 8.7,
+        "dxJitter": 2.52,
+        "ydLatencyEma": 187.37,
+        "ydLossEma": 7.96,
+        "ydJitter": 3.91,
+        "ltLatencyEma": 200.64,
+        "ltLossEma": 0.7,
+        "ltJitter": 5.53,
+        "avgLatency": 193.69,
+        "avgLoss": 5.79,
+        "avgJitter": 3.99
       }
     },
     {
@@ -5963,25 +5982,6 @@
       }
     },
     {
-      "id": 31996,
-      "ip": "ahrefs.com",
-      "data_30day": {
-        "ip": "ahrefs.com",
-        "dxLatencyEma": 182.71,
-        "dxLossEma": 9.12,
-        "dxJitter": 13.38,
-        "ydLatencyEma": 212.3,
-        "ydLossEma": 6.95,
-        "ydJitter": 5.55,
-        "ltLatencyEma": 208.82,
-        "ltLossEma": 1.68,
-        "ltJitter": 12.39,
-        "avgLatency": 201.28,
-        "avgLoss": 5.92,
-        "avgJitter": 10.44
-      }
-    },
-    {
       "id": 21027,
       "ip": "dash.cloudflare.com",
       "data_30day": {
@@ -6001,22 +6001,79 @@
       }
     },
     {
-      "id": 60764,
-      "ip": "wsrv.nl",
+      "id": 20760,
+      "ip": "ip.sb",
       "data_30day": {
-        "ip": "wsrv.nl",
-        "dxLatencyEma": 202.98,
-        "dxLossEma": 8.77,
-        "dxJitter": 3.71,
-        "ydLatencyEma": 139.59,
-        "ydLossEma": 12.91,
-        "ydJitter": 24.12,
-        "ltLatencyEma": 230.16,
-        "ltLossEma": 2.66,
-        "ltJitter": 11.69,
-        "avgLatency": 190.91,
-        "avgLoss": 8.11,
-        "avgJitter": 13.17
+        "ip": "ip.sb",
+        "dxLatencyEma": 187.37,
+        "dxLossEma": 8.49,
+        "dxJitter": 2.95,
+        "ydLatencyEma": 187.33,
+        "ydLossEma": 8.52,
+        "ydJitter": 3.69,
+        "ltLatencyEma": 195.19,
+        "ltLossEma": 0.8,
+        "ltJitter": 6.61,
+        "avgLatency": 189.96,
+        "avgLoss": 5.94,
+        "avgJitter": 4.42
+      }
+    },
+    {
+      "id": 20737,
+      "ip": "cmcc.090227.xyz",
+      "data_30day": {
+        "ip": "cmcc.090227.xyz",
+        "dxLatencyEma": 191.31,
+        "dxLossEma": 8.23,
+        "dxJitter": 39.8,
+        "ydLatencyEma": 95.53,
+        "ydLossEma": 15.48,
+        "ydJitter": 60.1,
+        "ltLatencyEma": 229.31,
+        "ltLossEma": 2.48,
+        "ltJitter": 13.83,
+        "avgLatency": 172.05,
+        "avgLoss": 8.73,
+        "avgJitter": 37.91
+      }
+    },
+    {
+      "id": 60761,
+      "ip": "registry.yarnpkg.com",
+      "data_30day": {
+        "ip": "registry.yarnpkg.com",
+        "dxLatencyEma": 178.67,
+        "dxLossEma": 10.37,
+        "dxJitter": 22.78,
+        "ydLatencyEma": 190.68,
+        "ydLossEma": 7.48,
+        "ydJitter": 1.67,
+        "ltLatencyEma": 227.67,
+        "ltLossEma": 2.23,
+        "ltJitter": 11.75,
+        "avgLatency": 199.01,
+        "avgLoss": 6.69,
+        "avgJitter": 12.07
+      }
+    },
+    {
+      "id": 53719,
+      "ip": "rargb.to",
+      "data_30day": {
+        "ip": "rargb.to",
+        "dxLatencyEma": 202.19,
+        "dxLossEma": 8.55,
+        "dxJitter": 3.28,
+        "ydLatencyEma": 205.38,
+        "ydLossEma": 6.97,
+        "ydJitter": 4.78,
+        "ltLatencyEma": 211.87,
+        "ltLossEma": 1.75,
+        "ltJitter": 12.7,
+        "avgLatency": 206.48,
+        "avgLoss": 5.76,
+        "avgJitter": 6.92
       }
     },
     {
@@ -6058,22 +6115,41 @@
       }
     },
     {
-      "id": 41940,
-      "ip": "helium.computer",
+      "id": 38939,
+      "ip": "cmcc.hw.090227.xyz",
       "data_30day": {
-        "ip": "helium.computer",
-        "dxLatencyEma": 201.62,
-        "dxLossEma": 8.61,
-        "dxJitter": 3.65,
-        "ydLatencyEma": 201.46,
-        "ydLossEma": 6.76,
-        "ydJitter": 2.97,
-        "ltLatencyEma": 229.76,
-        "ltLossEma": 2.44,
-        "ltJitter": 16.2,
-        "avgLatency": 210.95,
-        "avgLoss": 5.94,
-        "avgJitter": 7.61
+        "ip": "cmcc.hw.090227.xyz",
+        "dxLatencyEma": 192.59,
+        "dxLossEma": 8.48,
+        "dxJitter": 41.43,
+        "ydLatencyEma": 93.98,
+        "ydLossEma": 15.84,
+        "ydJitter": 60.63,
+        "ltLatencyEma": 229.49,
+        "ltLossEma": 2.89,
+        "ltJitter": 14.21,
+        "avgLatency": 172.02,
+        "avgLoss": 9.07,
+        "avgJitter": 38.76
+      }
+    },
+    {
+      "id": 37344,
+      "ip": "yg5.ygkkk.dpdns.org",
+      "data_30day": {
+        "ip": "yg5.ygkkk.dpdns.org",
+        "dxLatencyEma": 186.38,
+        "dxLossEma": 9.79,
+        "dxJitter": 3.17,
+        "ydLatencyEma": 211.99,
+        "ydLossEma": 6.68,
+        "ydJitter": 4.58,
+        "ltLatencyEma": 194.29,
+        "ltLossEma": 1.3,
+        "ltJitter": 5.26,
+        "avgLatency": 197.55,
+        "avgLoss": 5.92,
+        "avgJitter": 4.34
       }
     },
     {
@@ -6093,6 +6169,63 @@
         "avgLatency": 197.94,
         "avgLoss": 6.68,
         "avgJitter": 12.35
+      }
+    },
+    {
+      "id": 33215,
+      "ip": "easylist.to",
+      "data_30day": {
+        "ip": "easylist.to",
+        "dxLatencyEma": 202.22,
+        "dxLossEma": 8.59,
+        "dxJitter": 3.54,
+        "ydLatencyEma": 191.92,
+        "ydLossEma": 8.13,
+        "ydJitter": 2.21,
+        "ltLatencyEma": 228.67,
+        "ltLossEma": 2.77,
+        "ltJitter": 20.42,
+        "avgLatency": 207.6,
+        "avgLoss": 6.5,
+        "avgJitter": 8.72
+      }
+    },
+    {
+      "id": 32726,
+      "ip": "sellerlogic.com",
+      "data_30day": {
+        "ip": "sellerlogic.com",
+        "dxLatencyEma": 190.48,
+        "dxLossEma": 8.59,
+        "dxJitter": 4.11,
+        "ydLatencyEma": 187.16,
+        "ydLossEma": 7.86,
+        "ydJitter": 4.46,
+        "ltLatencyEma": 195.78,
+        "ltLossEma": 0.72,
+        "ltJitter": 9.19,
+        "avgLatency": 191.14,
+        "avgLoss": 5.72,
+        "avgJitter": 5.92
+      }
+    },
+    {
+      "id": 32009,
+      "ip": "sharray.net",
+      "data_30day": {
+        "ip": "sharray.net",
+        "dxLatencyEma": 202.29,
+        "dxLossEma": 8.85,
+        "dxJitter": 4.28,
+        "ydLatencyEma": 144.33,
+        "ydLossEma": 11.7,
+        "ydJitter": 19.88,
+        "ltLatencyEma": 229.85,
+        "ltLossEma": 2.21,
+        "ltJitter": 8.33,
+        "avgLatency": 192.16,
+        "avgLoss": 7.59,
+        "avgJitter": 10.83
       }
     },
     {
@@ -6362,22 +6495,22 @@
       }
     },
     {
-      "id": 123265,
-      "ip": "yxip.cdn.sjzhk.top",
+      "id": 130675,
+      "ip": "images.weserv.nl",
       "data_30day": {
-        "ip": "yxip.cdn.sjzhk.top",
-        "dxLatencyEma": 124.86,
-        "dxLossEma": 4.09,
-        "dxJitter": 11.6,
-        "ydLatencyEma": 144.42,
-        "ydLossEma": 6.48,
-        "ydJitter": 33.6,
-        "ltLatencyEma": 214.63,
-        "ltLossEma": 1.99,
-        "ltJitter": 12.03,
-        "avgLatency": 161.3,
-        "avgLoss": 4.19,
-        "avgJitter": 19.08
+        "ip": "images.weserv.nl",
+        "dxLatencyEma": 201.53,
+        "dxLossEma": 9.24,
+        "dxJitter": 3.35,
+        "ydLatencyEma": 201.74,
+        "ydLossEma": 6.98,
+        "ydJitter": 4.19,
+        "ltLatencyEma": 224.72,
+        "ltLossEma": 2.99,
+        "ltJitter": 10.27,
+        "avgLatency": 209.33,
+        "avgLoss": 6.4,
+        "avgJitter": 5.94
       }
     },
     {
@@ -6397,25 +6530,6 @@
         "avgLatency": 130.87,
         "avgLoss": 8.02,
         "avgJitter": 25.3
-      }
-    },
-    {
-      "id": 111665,
-      "ip": "curseforge.com",
-      "data_30day": {
-        "ip": "curseforge.com",
-        "dxLatencyEma": 178.35,
-        "dxLossEma": 10.06,
-        "dxJitter": 22.88,
-        "ydLatencyEma": 96.05,
-        "ydLossEma": 7.57,
-        "ydJitter": 58.06,
-        "ltLatencyEma": 229.49,
-        "ltLossEma": 2.38,
-        "ltJitter": 18.81,
-        "avgLatency": 167.96,
-        "avgLoss": 6.67,
-        "avgJitter": 33.25
       }
     },
     {
@@ -6609,6 +6723,25 @@
       }
     },
     {
+      "id": 60764,
+      "ip": "wsrv.nl",
+      "data_30day": {
+        "ip": "wsrv.nl",
+        "dxLatencyEma": 202.98,
+        "dxLossEma": 8.77,
+        "dxJitter": 3.71,
+        "ydLatencyEma": 139.59,
+        "ydLossEma": 12.91,
+        "ydJitter": 24.12,
+        "ltLatencyEma": 230.16,
+        "ltLossEma": 2.66,
+        "ltJitter": 11.69,
+        "avgLatency": 190.91,
+        "avgLoss": 8.11,
+        "avgJitter": 13.17
+      }
+    },
+    {
       "id": 56092,
       "ip": "www.dbs.com.sg",
       "data_30day": {
@@ -6720,6 +6853,25 @@
         "avgLatency": 157.81,
         "avgLoss": 3.28,
         "avgJitter": 15.23
+      }
+    },
+    {
+      "id": 47976,
+      "ip": "yx.oracle-img.eu.org",
+      "data_30day": {
+        "ip": "yx.oracle-img.eu.org",
+        "dxLatencyEma": 64.79,
+        "dxLossEma": 0.0,
+        "dxJitter": 5.6,
+        "ydLatencyEma": 96.89,
+        "ydLossEma": 7.43,
+        "ydJitter": 57.41,
+        "ltLatencyEma": 225.04,
+        "ltLossEma": 2.08,
+        "ltJitter": 10.54,
+        "avgLatency": 128.91,
+        "avgLoss": 3.17,
+        "avgJitter": 24.52
       }
     },
     {
@@ -6970,6 +7122,25 @@
       }
     },
     {
+      "id": 43876,
+      "ip": "cf.cooteep.com",
+      "data_30day": {
+        "ip": "cf.cooteep.com",
+        "dxLatencyEma": 107.15,
+        "dxLossEma": 33.45,
+        "dxJitter": 11.38,
+        "ydLatencyEma": 568.48,
+        "ydLossEma": 15.4,
+        "ydJitter": 891.52,
+        "ltLatencyEma": 223.06,
+        "ltLossEma": 2.91,
+        "ltJitter": 10.15,
+        "avgLatency": 299.56,
+        "avgLoss": 17.25,
+        "avgJitter": 304.35
+      }
+    },
+    {
       "id": 43822,
       "ip": "auto.dolby.dpdns.org",
       "data_30day": {
@@ -7065,25 +7236,6 @@
       }
     },
     {
-      "id": 42646,
-      "ip": "wallpaperflare.com",
-      "data_30day": {
-        "ip": "wallpaperflare.com",
-        "dxLatencyEma": 202.12,
-        "dxLossEma": 9.14,
-        "dxJitter": 3.69,
-        "ydLatencyEma": 198.32,
-        "ydLossEma": 8.26,
-        "ydJitter": 5.22,
-        "ltLatencyEma": 230.0,
-        "ltLossEma": 2.59,
-        "ltJitter": 13.57,
-        "avgLatency": 210.15,
-        "avgLoss": 6.66,
-        "avgJitter": 7.49
-      }
-    },
-    {
       "id": 42310,
       "ip": "baota.us.kg",
       "data_30day": {
@@ -7119,25 +7271,6 @@
         "avgLatency": 130.04,
         "avgLoss": 10.78,
         "avgJitter": 16.58
-      }
-    },
-    {
-      "id": 41565,
-      "ip": "cf1.v8.longsays.com",
-      "data_30day": {
-        "ip": "cf1.v8.longsays.com",
-        "dxLatencyEma": 178.32,
-        "dxLossEma": 9.6,
-        "dxJitter": 22.21,
-        "ydLatencyEma": 171.08,
-        "ydLossEma": 6.59,
-        "ydJitter": 26.33,
-        "ltLatencyEma": 211.39,
-        "ltLossEma": 1.47,
-        "ltJitter": 8.06,
-        "avgLatency": 186.93,
-        "avgLoss": 5.89,
-        "avgJitter": 18.87
       }
     },
     {
@@ -7578,6 +7711,25 @@
       }
     },
     {
+      "id": 36697,
+      "ip": "1.cf.3666888.xyz",
+      "data_30day": {
+        "ip": "1.cf.3666888.xyz",
+        "dxLatencyEma": 65.02,
+        "dxLossEma": 0.0,
+        "dxJitter": 4.59,
+        "ydLatencyEma": 95.95,
+        "ydLossEma": 7.36,
+        "ydJitter": 58.07,
+        "ltLatencyEma": 224.74,
+        "ltLossEma": 1.86,
+        "ltJitter": 8.39,
+        "avgLatency": 128.57,
+        "avgLoss": 3.07,
+        "avgJitter": 23.68
+      }
+    },
+    {
       "id": 36400,
       "ip": "cf.998866.top",
       "data_30day": {
@@ -7635,25 +7787,6 @@
       }
     },
     {
-      "id": 36106,
-      "ip": "qocu.cf.3666888.xyz",
-      "data_30day": {
-        "ip": "qocu.cf.3666888.xyz",
-        "dxLatencyEma": 65.16,
-        "dxLossEma": 0.03,
-        "dxJitter": 6.54,
-        "ydLatencyEma": 96.8,
-        "ydLossEma": 7.63,
-        "ydJitter": 57.79,
-        "ltLatencyEma": 225.51,
-        "ltLossEma": 2.22,
-        "ltJitter": 9.07,
-        "avgLatency": 129.16,
-        "avgLoss": 3.29,
-        "avgJitter": 24.47
-      }
-    },
-    {
       "id": 36104,
       "ip": "123.cf.3666888.xyz",
       "data_30day": {
@@ -7689,6 +7822,25 @@
         "avgLatency": 145.91,
         "avgLoss": 15.23,
         "avgJitter": 25.59
+      }
+    },
+    {
+      "id": 35453,
+      "ip": "challenges.cloudflare.com",
+      "data_30day": {
+        "ip": "challenges.cloudflare.com",
+        "dxLatencyEma": 178.63,
+        "dxLossEma": 10.7,
+        "dxJitter": 22.22,
+        "ydLatencyEma": 211.99,
+        "ydLossEma": 6.98,
+        "ydJitter": 4.6,
+        "ltLatencyEma": 227.25,
+        "ltLossEma": 2.34,
+        "ltJitter": 19.74,
+        "avgLatency": 205.96,
+        "avgLoss": 6.67,
+        "avgJitter": 15.52
       }
     },
     {
@@ -7806,25 +7958,6 @@
       }
     },
     {
-      "id": 31916,
-      "ip": "www.npmjs.com",
-      "data_30day": {
-        "ip": "www.npmjs.com",
-        "dxLatencyEma": 177.66,
-        "dxLossEma": 9.96,
-        "dxJitter": 22.43,
-        "ydLatencyEma": 190.06,
-        "ydLossEma": 7.97,
-        "ydJitter": 1.66,
-        "ltLatencyEma": 185.37,
-        "ltLossEma": 1.61,
-        "ltJitter": 7.79,
-        "avgLatency": 184.36,
-        "avgLoss": 6.51,
-        "avgJitter": 10.63
-      }
-    },
-    {
       "id": 31843,
       "ip": "kwiat.com",
       "data_30day": {
@@ -7841,6 +7974,25 @@
         "avgLatency": 187.3,
         "avgLoss": 6.03,
         "avgJitter": 4.18
+      }
+    },
+    {
+      "id": 31839,
+      "ip": "journeys.com",
+      "data_30day": {
+        "ip": "journeys.com",
+        "dxLatencyEma": 178.49,
+        "dxLossEma": 9.86,
+        "dxJitter": 22.82,
+        "ydLatencyEma": 190.53,
+        "ydLossEma": 7.6,
+        "ydJitter": 1.99,
+        "ltLatencyEma": 226.54,
+        "ltLossEma": 2.81,
+        "ltJitter": 8.11,
+        "avgLatency": 198.52,
+        "avgLoss": 6.76,
+        "avgJitter": 10.97
       }
     },
     {
@@ -7958,6 +8110,44 @@
       }
     },
     {
+      "id": 31691,
+      "ip": "www.ox.ac.uk",
+      "data_30day": {
+        "ip": "www.ox.ac.uk",
+        "dxLatencyEma": 185.0,
+        "dxLossEma": 8.91,
+        "dxJitter": 2.33,
+        "ydLatencyEma": 190.6,
+        "ydLossEma": 7.1,
+        "ydJitter": 1.75,
+        "ltLatencyEma": 228.59,
+        "ltLossEma": 2.62,
+        "ltJitter": 20.14,
+        "avgLatency": 201.4,
+        "avgLoss": 6.21,
+        "avgJitter": 8.07
+      }
+    },
+    {
+      "id": 31619,
+      "ip": "dx.doi.org",
+      "data_30day": {
+        "ip": "dx.doi.org",
+        "dxLatencyEma": 187.69,
+        "dxLossEma": 8.29,
+        "dxJitter": 2.47,
+        "ydLatencyEma": 187.11,
+        "ydLossEma": 8.57,
+        "ydJitter": 4.09,
+        "ltLatencyEma": 197.22,
+        "ltLossEma": 1.05,
+        "ltJitter": 5.24,
+        "avgLatency": 190.67,
+        "avgLoss": 5.97,
+        "avgJitter": 3.93
+      }
+    },
+    {
       "id": 31203,
       "ip": "www.wuduanyun.com",
       "data_30day": {
@@ -8069,6 +8259,25 @@
         "avgLatency": 134.11,
         "avgLoss": 17.77,
         "avgJitter": 17.13
+      }
+    },
+    {
+      "id": 30395,
+      "ip": "blog.raindew.576555.xyz",
+      "data_30day": {
+        "ip": "blog.raindew.576555.xyz",
+        "dxLatencyEma": 98.97,
+        "dxLossEma": 1.39,
+        "dxJitter": 12.71,
+        "ydLatencyEma": 93.78,
+        "ydLossEma": 7.69,
+        "ydJitter": 60.74,
+        "ltLatencyEma": 208.53,
+        "ltLossEma": 1.72,
+        "ltJitter": 12.36,
+        "avgLatency": 133.76,
+        "avgLoss": 3.6,
+        "avgJitter": 28.6
       }
     },
     {
@@ -8205,6 +8414,25 @@
       }
     },
     {
+      "id": 20895,
+      "ip": "www.visa.com.hk",
+      "data_30day": {
+        "ip": "www.visa.com.hk",
+        "dxLatencyEma": 179.25,
+        "dxLossEma": 10.7,
+        "dxJitter": 22.77,
+        "ydLatencyEma": 211.56,
+        "ydLossEma": 6.53,
+        "ydJitter": 4.57,
+        "ltLatencyEma": 194.65,
+        "ltLossEma": 0.9,
+        "ltJitter": 8.73,
+        "avgLatency": 195.15,
+        "avgLoss": 6.04,
+        "avgJitter": 12.02
+      }
+    },
+    {
       "id": 20752,
       "ip": "cf2.996616.xyz",
       "data_30day": {
@@ -8221,25 +8449,6 @@
         "avgLatency": 124.51,
         "avgLoss": 2.2,
         "avgJitter": 19.55
-      }
-    },
-    {
-      "id": 20737,
-      "ip": "cmcc.090227.xyz",
-      "data_30day": {
-        "ip": "cmcc.090227.xyz",
-        "dxLatencyEma": 191.31,
-        "dxLossEma": 8.23,
-        "dxJitter": 39.8,
-        "ydLatencyEma": 95.53,
-        "ydLossEma": 15.48,
-        "ydJitter": 60.1,
-        "ltLatencyEma": 229.31,
-        "ltLossEma": 2.48,
-        "ltJitter": 13.83,
-        "avgLatency": 172.05,
-        "avgLoss": 8.73,
-        "avgJitter": 37.91
       }
     },
     {
@@ -8281,288 +8490,41 @@
       }
     },
     {
-      "id": 49022,
-      "ip": "neko.cloudd.eu.org",
+      "id": 144489,
+      "ip": "lmt.mom",
       "data_30day": {
-        "ip": "neko.cloudd.eu.org",
-        "dxLatencyEma": 99.7,
-        "dxLossEma": 1.39,
-        "dxJitter": 9.0,
-        "ydLatencyEma": 186.4,
-        "ydLossEma": 5.71,
-        "ydJitter": 14.6,
-        "ltLatencyEma": 223.31,
-        "ltLossEma": 2.38,
-        "ltJitter": 8.6,
-        "avgLatency": 169.8,
-        "avgLoss": 3.16,
-        "avgJitter": 10.73
+        "ip": "lmt.mom",
+        "dxLatencyEma": 731.46,
+        "dxLossEma": 19.2,
+        "dxJitter": 2158.09,
+        "ydLatencyEma": 721.26,
+        "ydLossEma": 18.0,
+        "ydJitter": 2163.67,
+        "ltLatencyEma": 758.19,
+        "ltLossEma": 13.23,
+        "ltJitter": 2143.38,
+        "avgLatency": 736.97,
+        "avgLoss": 16.81,
+        "avgJitter": 2155.05
       }
     },
     {
-      "id": 45030,
-      "ip": "cm.edu.kg",
+      "id": 123265,
+      "ip": "yxip.cdn.sjzhk.top",
       "data_30day": {
-        "ip": "cm.edu.kg",
-        "dxLatencyEma": 201.79,
-        "dxLossEma": 8.88,
-        "dxJitter": 4.19,
-        "ydLatencyEma": 200.28,
-        "ydLossEma": 7.2,
-        "ydJitter": 3.38,
-        "ltLatencyEma": 225.82,
-        "ltLossEma": 3.02,
-        "ltJitter": 14.63,
-        "avgLatency": 209.3,
-        "avgLoss": 6.37,
-        "avgJitter": 7.4
-      }
-    },
-    {
-      "id": 42213,
-      "ip": "www.trumpinternationalrealty.com",
-      "data_30day": {
-        "ip": "www.trumpinternationalrealty.com",
-        "dxLatencyEma": 178.51,
-        "dxLossEma": 9.72,
-        "dxJitter": 22.26,
-        "ydLatencyEma": 141.95,
-        "ydLossEma": 7.3,
-        "ydJitter": 29.72,
-        "ltLatencyEma": 228.68,
-        "ltLossEma": 2.58,
-        "ltJitter": 13.58,
-        "avgLatency": 183.05,
-        "avgLoss": 6.53,
-        "avgJitter": 21.85
-      }
-    },
-    {
-      "id": 37344,
-      "ip": "yg5.ygkkk.dpdns.org",
-      "data_30day": {
-        "ip": "yg5.ygkkk.dpdns.org",
-        "dxLatencyEma": 186.38,
-        "dxLossEma": 9.79,
-        "dxJitter": 3.17,
-        "ydLatencyEma": 211.99,
-        "ydLossEma": 6.68,
-        "ydJitter": 4.58,
-        "ltLatencyEma": 194.29,
-        "ltLossEma": 1.3,
-        "ltJitter": 5.26,
-        "avgLatency": 197.55,
-        "avgLoss": 5.92,
-        "avgJitter": 4.34
-      }
-    },
-    {
-      "id": 33215,
-      "ip": "easylist.to",
-      "data_30day": {
-        "ip": "easylist.to",
-        "dxLatencyEma": 202.22,
-        "dxLossEma": 8.59,
-        "dxJitter": 3.54,
-        "ydLatencyEma": 191.92,
-        "ydLossEma": 8.13,
-        "ydJitter": 2.21,
-        "ltLatencyEma": 228.67,
-        "ltLossEma": 2.77,
-        "ltJitter": 20.42,
-        "avgLatency": 207.6,
-        "avgLoss": 6.5,
-        "avgJitter": 8.72
-      }
-    },
-    {
-      "id": 31853,
-      "ip": "sci-hub.al",
-      "data_30day": {
-        "ip": "sci-hub.al",
-        "dxLatencyEma": 200.47,
-        "dxLossEma": 8.49,
-        "dxJitter": 3.34,
-        "ydLatencyEma": 189.25,
-        "ydLossEma": 8.91,
-        "ydJitter": 6.56,
-        "ltLatencyEma": 223.08,
-        "ltLossEma": 2.35,
-        "ltJitter": 14.73,
-        "avgLatency": 204.27,
-        "avgLoss": 6.58,
-        "avgJitter": 8.21
-      }
-    },
-    {
-      "id": 31619,
-      "ip": "dx.doi.org",
-      "data_30day": {
-        "ip": "dx.doi.org",
-        "dxLatencyEma": 187.69,
-        "dxLossEma": 8.29,
-        "dxJitter": 2.47,
-        "ydLatencyEma": 187.11,
-        "ydLossEma": 8.57,
-        "ydJitter": 4.09,
-        "ltLatencyEma": 197.22,
-        "ltLossEma": 1.05,
-        "ltJitter": 5.24,
-        "avgLatency": 190.67,
-        "avgLoss": 5.97,
-        "avgJitter": 3.93
-      }
-    },
-    {
-      "id": 30696,
-      "ip": "dynadot.com",
-      "data_30day": {
-        "ip": "dynadot.com",
-        "dxLatencyEma": 178.49,
-        "dxLossEma": 10.0,
-        "dxJitter": 22.25,
-        "ydLatencyEma": 148.12,
-        "ydLossEma": 7.84,
-        "ydJitter": 28.06,
-        "ltLatencyEma": 229.63,
-        "ltLossEma": 2.5,
-        "ltJitter": 10.75,
-        "avgLatency": 185.41,
-        "avgLoss": 6.78,
-        "avgJitter": 20.35
-      }
-    },
-    {
-      "id": 28688,
-      "ip": "gitlab.com",
-      "data_30day": {
-        "ip": "gitlab.com",
-        "dxLatencyEma": 179.36,
-        "dxLossEma": 10.84,
-        "dxJitter": 23.63,
-        "ydLatencyEma": 191.92,
-        "ydLossEma": 7.17,
-        "ydJitter": 2.72,
-        "ltLatencyEma": 227.03,
-        "ltLossEma": 2.84,
-        "ltJitter": 19.93,
-        "avgLatency": 199.44,
-        "avgLoss": 6.95,
-        "avgJitter": 15.43
-      }
-    },
-    {
-      "id": 22259,
-      "ip": "img.imgdd.com",
-      "data_30day": {
-        "ip": "img.imgdd.com",
-        "dxLatencyEma": 203.2,
-        "dxLossEma": 9.6,
-        "dxJitter": 3.83,
-        "ydLatencyEma": 187.96,
-        "ydLossEma": 9.26,
-        "ydJitter": 6.4,
-        "ltLatencyEma": 228.58,
-        "ltLossEma": 2.71,
-        "ltJitter": 9.39,
-        "avgLatency": 206.58,
-        "avgLoss": 7.19,
-        "avgJitter": 6.54
-      }
-    },
-    {
-      "id": 21965,
-      "ip": "videodelivery.net",
-      "data_30day": {
-        "ip": "videodelivery.net",
-        "dxLatencyEma": 178.86,
-        "dxLossEma": 9.83,
-        "dxJitter": 22.65,
-        "ydLatencyEma": 190.61,
-        "ydLossEma": 7.48,
-        "ydJitter": 1.54,
-        "ltLatencyEma": 228.35,
-        "ltLossEma": 2.52,
-        "ltJitter": 11.13,
-        "avgLatency": 199.27,
-        "avgLoss": 6.61,
-        "avgJitter": 11.77
-      }
-    },
-    {
-      "id": 14832,
-      "ip": "zero-trust-client.cloudflareclient.com",
-      "data_30day": {
-        "ip": "zero-trust-client.cloudflareclient.com",
-        "dxLatencyEma": 203.04,
-        "dxLossEma": 10.31,
-        "dxJitter": 5.1,
-        "ydLatencyEma": 211.79,
-        "ydLossEma": 7.05,
-        "ydJitter": 11.29,
-        "ltLatencyEma": 200.94,
-        "ltLossEma": 4.35,
-        "ltJitter": 8.54,
-        "avgLatency": 205.26,
-        "avgLoss": 7.24,
-        "avgJitter": 8.31
-      }
-    },
-    {
-      "id": 130662,
-      "ip": "tailwindcss.com",
-      "data_30day": {
-        "ip": "tailwindcss.com",
-        "dxLatencyEma": 189.75,
-        "dxLossEma": 9.09,
-        "dxJitter": 4.22,
-        "ydLatencyEma": 187.33,
-        "ydLossEma": 8.6,
-        "ydJitter": 4.59,
-        "ltLatencyEma": 199.12,
-        "ltLossEma": 1.19,
-        "ltJitter": 8.13,
-        "avgLatency": 192.07,
-        "avgLoss": 6.29,
-        "avgJitter": 5.65
-      }
-    },
-    {
-      "id": 81089,
-      "ip": "www.nomios.com",
-      "data_30day": {
-        "ip": "www.nomios.com",
-        "dxLatencyEma": 189.35,
-        "dxLossEma": 9.02,
-        "dxJitter": 3.24,
-        "ydLatencyEma": 187.23,
-        "ydLossEma": 8.33,
-        "ydJitter": 3.85,
-        "ltLatencyEma": 189.02,
-        "ltLossEma": 0.87,
-        "ltJitter": 5.85,
-        "avgLatency": 188.53,
-        "avgLoss": 6.07,
-        "avgJitter": 4.31
-      }
-    },
-    {
-      "id": 60759,
-      "ip": "mokeedev.com",
-      "data_30day": {
-        "ip": "mokeedev.com",
-        "dxLatencyEma": 202.87,
-        "dxLossEma": 8.71,
-        "dxJitter": 3.19,
-        "ydLatencyEma": 62.02,
-        "ydLossEma": 18.55,
-        "ydJitter": 20.2,
-        "ltLatencyEma": 226.32,
-        "ltLossEma": 2.47,
-        "ltJitter": 10.71,
-        "avgLatency": 163.74,
-        "avgLoss": 9.91,
-        "avgJitter": 11.37
+        "ip": "yxip.cdn.sjzhk.top",
+        "dxLatencyEma": 124.86,
+        "dxLossEma": 4.09,
+        "dxJitter": 11.6,
+        "ydLatencyEma": 144.42,
+        "ydLossEma": 6.48,
+        "ydJitter": 33.6,
+        "ltLatencyEma": 214.63,
+        "ltLossEma": 1.99,
+        "ltJitter": 12.03,
+        "avgLatency": 161.3,
+        "avgLoss": 4.19,
+        "avgJitter": 19.08
       }
     },
     {
@@ -8585,6 +8547,253 @@
       }
     },
     {
+      "id": 49008,
+      "ip": "alternativeto.net",
+      "data_30day": {
+        "ip": "alternativeto.net",
+        "dxLatencyEma": 178.05,
+        "dxLossEma": 10.0,
+        "dxJitter": 23.04,
+        "ydLatencyEma": 186.87,
+        "ydLossEma": 7.12,
+        "ydJitter": 3.68,
+        "ltLatencyEma": 227.35,
+        "ltLossEma": 2.68,
+        "ltJitter": 9.26,
+        "avgLatency": 197.42,
+        "avgLoss": 6.6,
+        "avgJitter": 11.99
+      }
+    },
+    {
+      "id": 45030,
+      "ip": "cm.edu.kg",
+      "data_30day": {
+        "ip": "cm.edu.kg",
+        "dxLatencyEma": 201.79,
+        "dxLossEma": 8.88,
+        "dxJitter": 4.19,
+        "ydLatencyEma": 200.28,
+        "ydLossEma": 7.2,
+        "ydJitter": 3.38,
+        "ltLatencyEma": 225.82,
+        "ltLossEma": 3.02,
+        "ltJitter": 14.63,
+        "avgLatency": 209.3,
+        "avgLoss": 6.37,
+        "avgJitter": 7.4
+      }
+    },
+    {
+      "id": 41940,
+      "ip": "helium.computer",
+      "data_30day": {
+        "ip": "helium.computer",
+        "dxLatencyEma": 201.62,
+        "dxLossEma": 8.61,
+        "dxJitter": 3.65,
+        "ydLatencyEma": 201.46,
+        "ydLossEma": 6.76,
+        "ydJitter": 2.97,
+        "ltLatencyEma": 229.76,
+        "ltLossEma": 2.44,
+        "ltJitter": 16.2,
+        "avgLatency": 210.95,
+        "avgLoss": 5.94,
+        "avgJitter": 7.61
+      }
+    },
+    {
+      "id": 32560,
+      "ip": "ippure.com",
+      "data_30day": {
+        "ip": "ippure.com",
+        "dxLatencyEma": 202.77,
+        "dxLossEma": 9.66,
+        "dxJitter": 3.84,
+        "ydLatencyEma": 199.1,
+        "ydLossEma": 7.54,
+        "ydJitter": 5.65,
+        "ltLatencyEma": 227.64,
+        "ltLossEma": 2.73,
+        "ltJitter": 10.1,
+        "avgLatency": 209.84,
+        "avgLoss": 6.64,
+        "avgJitter": 6.53
+      }
+    },
+    {
+      "id": 30696,
+      "ip": "dynadot.com",
+      "data_30day": {
+        "ip": "dynadot.com",
+        "dxLatencyEma": 178.49,
+        "dxLossEma": 10.0,
+        "dxJitter": 22.25,
+        "ydLatencyEma": 148.12,
+        "ydLossEma": 7.84,
+        "ydJitter": 28.06,
+        "ltLatencyEma": 229.63,
+        "ltLossEma": 2.5,
+        "ltJitter": 10.75,
+        "avgLatency": 185.41,
+        "avgLoss": 6.78,
+        "avgJitter": 20.35
+      }
+    },
+    {
+      "id": 28686,
+      "ip": "www.whoer.net",
+      "data_30day": {
+        "ip": "www.whoer.net",
+        "dxLatencyEma": 184.96,
+        "dxLossEma": 8.44,
+        "dxJitter": 2.36,
+        "ydLatencyEma": 187.45,
+        "ydLossEma": 7.89,
+        "ydJitter": 4.08,
+        "ltLatencyEma": 204.8,
+        "ltLossEma": 1.09,
+        "ltJitter": 6.55,
+        "avgLatency": 192.4,
+        "avgLoss": 5.81,
+        "avgJitter": 4.33
+      }
+    },
+    {
+      "id": 21965,
+      "ip": "videodelivery.net",
+      "data_30day": {
+        "ip": "videodelivery.net",
+        "dxLatencyEma": 178.86,
+        "dxLossEma": 9.83,
+        "dxJitter": 22.65,
+        "ydLatencyEma": 190.61,
+        "ydLossEma": 7.48,
+        "ydJitter": 1.54,
+        "ltLatencyEma": 228.35,
+        "ltLossEma": 2.52,
+        "ltJitter": 11.13,
+        "avgLatency": 199.27,
+        "avgLoss": 6.61,
+        "avgJitter": 11.77
+      }
+    },
+    {
+      "id": 14831,
+      "ip": "visa.com",
+      "data_30day": {
+        "ip": "visa.com",
+        "dxLatencyEma": 178.61,
+        "dxLossEma": 8.77,
+        "dxJitter": 4.91,
+        "ydLatencyEma": 172.81,
+        "ydLossEma": 6.99,
+        "ydJitter": 8.84,
+        "ltLatencyEma": 211.16,
+        "ltLossEma": 3.87,
+        "ltJitter": 8.13,
+        "avgLatency": 187.53,
+        "avgLoss": 6.54,
+        "avgJitter": 7.29
+      }
+    },
+    {
+      "id": 130662,
+      "ip": "tailwindcss.com",
+      "data_30day": {
+        "ip": "tailwindcss.com",
+        "dxLatencyEma": 189.75,
+        "dxLossEma": 9.09,
+        "dxJitter": 4.22,
+        "ydLatencyEma": 187.33,
+        "ydLossEma": 8.6,
+        "ydJitter": 4.59,
+        "ltLatencyEma": 199.12,
+        "ltLossEma": 1.19,
+        "ltJitter": 8.13,
+        "avgLatency": 192.07,
+        "avgLoss": 6.29,
+        "avgJitter": 5.65
+      }
+    },
+    {
+      "id": 81086,
+      "ip": "rankmath.com",
+      "data_30day": {
+        "ip": "rankmath.com",
+        "dxLatencyEma": 192.4,
+        "dxLossEma": 9.61,
+        "dxJitter": 5.29,
+        "ydLatencyEma": 190.33,
+        "ydLossEma": 7.41,
+        "ydJitter": 1.72,
+        "ltLatencyEma": 230.15,
+        "ltLossEma": 2.65,
+        "ltJitter": 13.65,
+        "avgLatency": 204.29,
+        "avgLoss": 6.56,
+        "avgJitter": 6.89
+      }
+    },
+    {
+      "id": 60759,
+      "ip": "mokeedev.com",
+      "data_30day": {
+        "ip": "mokeedev.com",
+        "dxLatencyEma": 202.87,
+        "dxLossEma": 8.71,
+        "dxJitter": 3.19,
+        "ydLatencyEma": 62.02,
+        "ydLossEma": 18.55,
+        "ydJitter": 20.2,
+        "ltLatencyEma": 226.32,
+        "ltLossEma": 2.47,
+        "ltJitter": 10.71,
+        "avgLatency": 163.74,
+        "avgLoss": 9.91,
+        "avgJitter": 11.37
+      }
+    },
+    {
+      "id": 53742,
+      "ip": "i.pixiv.re",
+      "data_30day": {
+        "ip": "i.pixiv.re",
+        "dxLatencyEma": 202.57,
+        "dxLossEma": 9.18,
+        "dxJitter": 3.79,
+        "ydLatencyEma": 199.02,
+        "ydLossEma": 7.67,
+        "ydJitter": 6.12,
+        "ltLatencyEma": 226.99,
+        "ltLossEma": 3.05,
+        "ltJitter": 14.57,
+        "avgLatency": 209.53,
+        "avgLoss": 6.63,
+        "avgJitter": 8.16
+      }
+    },
+    {
+      "id": 49022,
+      "ip": "neko.cloudd.eu.org",
+      "data_30day": {
+        "ip": "neko.cloudd.eu.org",
+        "dxLatencyEma": 99.7,
+        "dxLossEma": 1.39,
+        "dxJitter": 9.0,
+        "ydLatencyEma": 186.4,
+        "ydLossEma": 5.71,
+        "ydJitter": 14.6,
+        "ltLatencyEma": 223.31,
+        "ltLossEma": 2.38,
+        "ltJitter": 8.6,
+        "avgLatency": 169.8,
+        "avgLoss": 3.16,
+        "avgJitter": 10.73
+      }
+    },
+    {
       "id": 49021,
       "ip": "cf.neko.cloudflaree.eu.org",
       "data_30day": {
@@ -8601,6 +8810,25 @@
         "avgLatency": 168.95,
         "avgLoss": 3.17,
         "avgJitter": 12.19
+      }
+    },
+    {
+      "id": 49009,
+      "ip": "infinitemac.org",
+      "data_30day": {
+        "ip": "infinitemac.org",
+        "dxLatencyEma": 201.93,
+        "dxLossEma": 8.75,
+        "dxJitter": 3.61,
+        "ydLatencyEma": 201.55,
+        "ydLossEma": 7.03,
+        "ydJitter": 3.78,
+        "ltLatencyEma": 209.14,
+        "ltLossEma": 1.81,
+        "ltJitter": 11.77,
+        "avgLatency": 204.21,
+        "avgLoss": 5.86,
+        "avgJitter": 6.39
       }
     },
     {
@@ -8623,41 +8851,41 @@
       }
     },
     {
-      "id": 44160,
-      "ip": "lt.zhuqq.qzz.io",
+      "id": 42577,
+      "ip": "kernelsu.com",
       "data_30day": {
-        "ip": "lt.zhuqq.qzz.io",
-        "dxLatencyEma": 155.3,
-        "dxLossEma": 11.65,
-        "dxJitter": 10.2,
-        "ydLatencyEma": 171.52,
-        "ydLossEma": 6.62,
-        "ydJitter": 19.22,
-        "ltLatencyEma": 211.47,
-        "ltLossEma": 1.68,
-        "ltJitter": 9.34,
-        "avgLatency": 179.43,
-        "avgLoss": 6.65,
-        "avgJitter": 12.92
+        "ip": "kernelsu.com",
+        "dxLatencyEma": 201.64,
+        "dxLossEma": 9.07,
+        "dxJitter": 3.24,
+        "ydLatencyEma": 200.62,
+        "ydLossEma": 7.53,
+        "ydJitter": 4.42,
+        "ltLatencyEma": 229.22,
+        "ltLossEma": 2.55,
+        "ltJitter": 12.81,
+        "avgLatency": 210.49,
+        "avgLoss": 6.38,
+        "avgJitter": 6.82
       }
     },
     {
-      "id": 38939,
-      "ip": "cmcc.hw.090227.xyz",
+      "id": 42213,
+      "ip": "www.trumpinternationalrealty.com",
       "data_30day": {
-        "ip": "cmcc.hw.090227.xyz",
-        "dxLatencyEma": 192.59,
-        "dxLossEma": 8.48,
-        "dxJitter": 41.43,
-        "ydLatencyEma": 93.98,
-        "ydLossEma": 15.84,
-        "ydJitter": 60.63,
-        "ltLatencyEma": 229.49,
-        "ltLossEma": 2.89,
-        "ltJitter": 14.21,
-        "avgLatency": 172.02,
-        "avgLoss": 9.07,
-        "avgJitter": 38.76
+        "ip": "www.trumpinternationalrealty.com",
+        "dxLatencyEma": 178.51,
+        "dxLossEma": 9.72,
+        "dxJitter": 22.26,
+        "ydLatencyEma": 141.95,
+        "ydLossEma": 7.3,
+        "ydJitter": 29.72,
+        "ltLatencyEma": 228.68,
+        "ltLossEma": 2.58,
+        "ltJitter": 13.58,
+        "avgLatency": 183.05,
+        "avgLoss": 6.53,
+        "avgJitter": 21.85
       }
     },
     {
@@ -8680,25 +8908,6 @@
       }
     },
     {
-      "id": 35453,
-      "ip": "challenges.cloudflare.com",
-      "data_30day": {
-        "ip": "challenges.cloudflare.com",
-        "dxLatencyEma": 178.63,
-        "dxLossEma": 10.7,
-        "dxJitter": 22.22,
-        "ydLatencyEma": 211.99,
-        "ydLossEma": 6.98,
-        "ydJitter": 4.6,
-        "ltLatencyEma": 227.25,
-        "ltLossEma": 2.34,
-        "ltJitter": 19.74,
-        "avgLatency": 205.96,
-        "avgLoss": 6.67,
-        "avgJitter": 15.52
-      }
-    },
-    {
       "id": 34502,
       "ip": "crinacle.com",
       "data_30day": {
@@ -8718,41 +8927,22 @@
       }
     },
     {
-      "id": 32728,
-      "ip": "duggal.com",
+      "id": 32013,
+      "ip": "moodle.org",
       "data_30day": {
-        "ip": "duggal.com",
-        "dxLatencyEma": 190.99,
-        "dxLossEma": 8.57,
-        "dxJitter": 2.55,
-        "ydLatencyEma": 187.23,
-        "ydLossEma": 7.79,
-        "ydJitter": 4.13,
-        "ltLatencyEma": 194.47,
-        "ltLossEma": 0.79,
-        "ltJitter": 6.37,
-        "avgLatency": 190.9,
-        "avgLoss": 5.72,
-        "avgJitter": 4.35
-      }
-    },
-    {
-      "id": 31691,
-      "ip": "www.ox.ac.uk",
-      "data_30day": {
-        "ip": "www.ox.ac.uk",
-        "dxLatencyEma": 185.0,
-        "dxLossEma": 8.91,
-        "dxJitter": 2.33,
-        "ydLatencyEma": 190.6,
-        "ydLossEma": 7.1,
-        "ydJitter": 1.75,
-        "ltLatencyEma": 228.59,
-        "ltLossEma": 2.62,
-        "ltJitter": 20.14,
-        "avgLatency": 201.4,
-        "avgLoss": 6.21,
-        "avgJitter": 8.07
+        "ip": "moodle.org",
+        "dxLatencyEma": 192.35,
+        "dxLossEma": 9.22,
+        "dxJitter": 4.08,
+        "ydLatencyEma": 190.35,
+        "ydLossEma": 7.54,
+        "ydJitter": 2.02,
+        "ltLatencyEma": 230.65,
+        "ltLossEma": 2.31,
+        "ltJitter": 18.55,
+        "avgLatency": 204.45,
+        "avgLoss": 6.36,
+        "avgJitter": 8.22
       }
     },
     {
@@ -8794,6 +8984,25 @@
       }
     },
     {
+      "id": 28688,
+      "ip": "gitlab.com",
+      "data_30day": {
+        "ip": "gitlab.com",
+        "dxLatencyEma": 179.36,
+        "dxLossEma": 10.84,
+        "dxJitter": 23.63,
+        "ydLatencyEma": 191.92,
+        "ydLossEma": 7.17,
+        "ydJitter": 2.72,
+        "ltLatencyEma": 227.03,
+        "ltLossEma": 2.84,
+        "ltJitter": 19.93,
+        "avgLatency": 199.44,
+        "avgLoss": 6.95,
+        "avgJitter": 15.43
+      }
+    },
+    {
       "id": 22967,
       "ip": "cdn.violet.vin",
       "data_30day": {
@@ -8810,6 +9019,25 @@
         "avgLatency": 203.33,
         "avgLoss": 6.12,
         "avgJitter": 5.03
+      }
+    },
+    {
+      "id": 14832,
+      "ip": "zero-trust-client.cloudflareclient.com",
+      "data_30day": {
+        "ip": "zero-trust-client.cloudflareclient.com",
+        "dxLatencyEma": 203.04,
+        "dxLossEma": 10.31,
+        "dxJitter": 5.1,
+        "ydLatencyEma": 211.79,
+        "ydLossEma": 7.05,
+        "ydJitter": 11.29,
+        "ltLatencyEma": 200.94,
+        "ltLossEma": 4.35,
+        "ltJitter": 8.54,
+        "avgLatency": 205.26,
+        "avgLoss": 7.24,
+        "avgJitter": 8.31
       }
     },
     {
@@ -8832,25 +9060,6 @@
       }
     },
     {
-      "id": 144489,
-      "ip": "lmt.mom",
-      "data_30day": {
-        "ip": "lmt.mom",
-        "dxLatencyEma": 731.46,
-        "dxLossEma": 19.2,
-        "dxJitter": 2158.09,
-        "ydLatencyEma": 721.26,
-        "ydLossEma": 18.0,
-        "ydJitter": 2163.67,
-        "ltLatencyEma": 758.19,
-        "ltLossEma": 13.23,
-        "ltJitter": 2143.38,
-        "avgLatency": 736.97,
-        "avgLoss": 16.81,
-        "avgJitter": 2155.05
-      }
-    },
-    {
       "id": 131779,
       "ip": "opencode.ai",
       "data_30day": {
@@ -8867,6 +9076,25 @@
         "avgLatency": 198.72,
         "avgLoss": 6.87,
         "avgJitter": 14.51
+      }
+    },
+    {
+      "id": 114353,
+      "ip": "blog.646474.xyz",
+      "data_30day": {
+        "ip": "blog.646474.xyz",
+        "dxLatencyEma": 202.79,
+        "dxLossEma": 8.84,
+        "dxJitter": 3.79,
+        "ydLatencyEma": 192.46,
+        "ydLossEma": 7.96,
+        "ydJitter": 4.36,
+        "ltLatencyEma": 222.43,
+        "ltLossEma": 2.02,
+        "ltJitter": 11.24,
+        "avgLatency": 205.89,
+        "avgLoss": 6.27,
+        "avgJitter": 6.46
       }
     },
     {
@@ -8965,82 +9193,6 @@
       }
     },
     {
-      "id": 67904,
-      "ip": "js.org",
-      "data_30day": {
-        "ip": "js.org",
-        "dxLatencyEma": 192.05,
-        "dxLossEma": 8.47,
-        "dxJitter": 4.37,
-        "ydLatencyEma": 187.27,
-        "ydLossEma": 8.27,
-        "ydJitter": 4.14,
-        "ltLatencyEma": 191.01,
-        "ltLossEma": 0.9,
-        "ltJitter": 6.37,
-        "avgLatency": 190.11,
-        "avgLoss": 5.88,
-        "avgJitter": 4.96
-      }
-    },
-    {
-      "id": 53832,
-      "ip": "s.ee",
-      "data_30day": {
-        "ip": "s.ee",
-        "dxLatencyEma": 189.9,
-        "dxLossEma": 8.6,
-        "dxJitter": 2.67,
-        "ydLatencyEma": 187.19,
-        "ydLossEma": 7.83,
-        "ydJitter": 4.16,
-        "ltLatencyEma": 189.94,
-        "ltLossEma": 1.0,
-        "ltJitter": 6.7,
-        "avgLatency": 189.01,
-        "avgLoss": 5.81,
-        "avgJitter": 4.51
-      }
-    },
-    {
-      "id": 53742,
-      "ip": "i.pixiv.re",
-      "data_30day": {
-        "ip": "i.pixiv.re",
-        "dxLatencyEma": 202.57,
-        "dxLossEma": 9.18,
-        "dxJitter": 3.79,
-        "ydLatencyEma": 199.02,
-        "ydLossEma": 7.67,
-        "ydJitter": 6.12,
-        "ltLatencyEma": 226.99,
-        "ltLossEma": 3.05,
-        "ltJitter": 14.57,
-        "avgLatency": 209.53,
-        "avgLoss": 6.63,
-        "avgJitter": 8.16
-      }
-    },
-    {
-      "id": 49008,
-      "ip": "alternativeto.net",
-      "data_30day": {
-        "ip": "alternativeto.net",
-        "dxLatencyEma": 178.05,
-        "dxLossEma": 10.0,
-        "dxJitter": 23.04,
-        "ydLatencyEma": 186.87,
-        "ydLossEma": 7.12,
-        "ydJitter": 3.68,
-        "ltLatencyEma": 227.35,
-        "ltLossEma": 2.68,
-        "ltJitter": 9.26,
-        "avgLatency": 197.42,
-        "avgLoss": 6.6,
-        "avgJitter": 11.99
-      }
-    },
-    {
       "id": 44847,
       "ip": "pubs.acs.org",
       "data_30day": {
@@ -9076,6 +9228,25 @@
         "avgLatency": 186.54,
         "avgLoss": 6.67,
         "avgJitter": 20.01
+      }
+    },
+    {
+      "id": 44160,
+      "ip": "lt.zhuqq.qzz.io",
+      "data_30day": {
+        "ip": "lt.zhuqq.qzz.io",
+        "dxLatencyEma": 155.3,
+        "dxLossEma": 11.65,
+        "dxJitter": 10.2,
+        "ydLatencyEma": 171.52,
+        "ydLossEma": 6.62,
+        "ydJitter": 19.22,
+        "ltLatencyEma": 211.47,
+        "ltLossEma": 1.68,
+        "ltJitter": 9.34,
+        "avgLatency": 179.43,
+        "avgLoss": 6.65,
+        "avgJitter": 12.92
       }
     },
     {
@@ -9250,25 +9421,6 @@
       }
     },
     {
-      "id": 32560,
-      "ip": "ippure.com",
-      "data_30day": {
-        "ip": "ippure.com",
-        "dxLatencyEma": 202.77,
-        "dxLossEma": 9.66,
-        "dxJitter": 3.84,
-        "ydLatencyEma": 199.1,
-        "ydLossEma": 7.54,
-        "ydJitter": 5.65,
-        "ltLatencyEma": 227.64,
-        "ltLossEma": 2.73,
-        "ltJitter": 10.1,
-        "avgLatency": 209.84,
-        "avgLoss": 6.64,
-        "avgJitter": 6.53
-      }
-    },
-    {
       "id": 32082,
       "ip": "qoj.ac",
       "data_30day": {
@@ -9364,44 +9516,6 @@
       }
     },
     {
-      "id": 25497,
-      "ip": "dogechain.info",
-      "data_30day": {
-        "ip": "dogechain.info",
-        "dxLatencyEma": 189.28,
-        "dxLossEma": 8.3,
-        "dxJitter": 3.79,
-        "ydLatencyEma": 187.19,
-        "ydLossEma": 8.06,
-        "ydJitter": 4.0,
-        "ltLatencyEma": 188.64,
-        "ltLossEma": 0.96,
-        "ltJitter": 6.54,
-        "avgLatency": 188.37,
-        "avgLoss": 5.77,
-        "avgJitter": 4.78
-      }
-    },
-    {
-      "id": 24967,
-      "ip": "icook.tw",
-      "data_30day": {
-        "ip": "icook.tw",
-        "dxLatencyEma": 184.01,
-        "dxLossEma": 8.24,
-        "dxJitter": 2.82,
-        "ydLatencyEma": 190.51,
-        "ydLossEma": 7.61,
-        "ydJitter": 1.74,
-        "ltLatencyEma": 213.75,
-        "ltLossEma": 1.84,
-        "ltJitter": 14.62,
-        "avgLatency": 196.09,
-        "avgLoss": 5.9,
-        "avgJitter": 6.39
-      }
-    },
-    {
       "id": 22258,
       "ip": "i.111666.best",
       "data_30day": {
@@ -9418,25 +9532,6 @@
         "avgLatency": 206.18,
         "avgLoss": 6.65,
         "avgJitter": 7.73
-      }
-    },
-    {
-      "id": 14831,
-      "ip": "visa.com",
-      "data_30day": {
-        "ip": "visa.com",
-        "dxLatencyEma": 178.61,
-        "dxLossEma": 8.77,
-        "dxJitter": 4.91,
-        "ydLatencyEma": 172.81,
-        "ydLossEma": 6.99,
-        "ydJitter": 8.84,
-        "ltLatencyEma": 211.16,
-        "ltLossEma": 3.87,
-        "ltJitter": 8.13,
-        "avgLatency": 187.53,
-        "avgLoss": 6.54,
-        "avgJitter": 7.29
       }
     },
     {
@@ -9516,41 +9611,22 @@
       }
     },
     {
-      "id": 111659,
-      "ip": "codewars.com",
+      "id": 81089,
+      "ip": "www.nomios.com",
       "data_30day": {
-        "ip": "codewars.com",
-        "dxLatencyEma": 191.42,
-        "dxLossEma": 8.27,
-        "dxJitter": 3.39,
-        "ydLatencyEma": 186.53,
-        "ydLossEma": 8.58,
-        "ydJitter": 3.92,
-        "ltLatencyEma": 199.82,
-        "ltLossEma": 0.6,
-        "ltJitter": 5.31,
-        "avgLatency": 192.59,
-        "avgLoss": 5.82,
-        "avgJitter": 4.21
-      }
-    },
-    {
-      "id": 81086,
-      "ip": "rankmath.com",
-      "data_30day": {
-        "ip": "rankmath.com",
-        "dxLatencyEma": 192.4,
-        "dxLossEma": 9.61,
-        "dxJitter": 5.29,
-        "ydLatencyEma": 190.33,
-        "ydLossEma": 7.41,
-        "ydJitter": 1.72,
-        "ltLatencyEma": 230.15,
-        "ltLossEma": 2.65,
-        "ltJitter": 13.65,
-        "avgLatency": 204.29,
-        "avgLoss": 6.56,
-        "avgJitter": 6.89
+        "ip": "www.nomios.com",
+        "dxLatencyEma": 189.35,
+        "dxLossEma": 9.02,
+        "dxJitter": 3.24,
+        "ydLatencyEma": 187.23,
+        "ydLossEma": 8.33,
+        "ydJitter": 3.85,
+        "ltLatencyEma": 189.02,
+        "ltLossEma": 0.87,
+        "ltJitter": 5.85,
+        "avgLatency": 188.53,
+        "avgLoss": 6.07,
+        "avgJitter": 4.31
       }
     },
     {
@@ -9687,22 +9763,22 @@
       }
     },
     {
-      "id": 53756,
-      "ip": "nodejs.org",
+      "id": 53832,
+      "ip": "s.ee",
       "data_30day": {
-        "ip": "nodejs.org",
-        "dxLatencyEma": 178.87,
-        "dxLossEma": 10.34,
-        "dxJitter": 22.83,
-        "ydLatencyEma": 190.65,
-        "ydLossEma": 7.61,
-        "ydJitter": 1.72,
-        "ltLatencyEma": 227.37,
-        "ltLossEma": 2.53,
-        "ltJitter": 14.81,
-        "avgLatency": 198.96,
-        "avgLoss": 6.83,
-        "avgJitter": 13.12
+        "ip": "s.ee",
+        "dxLatencyEma": 189.9,
+        "dxLossEma": 8.6,
+        "dxJitter": 2.67,
+        "ydLatencyEma": 187.19,
+        "ydLossEma": 7.83,
+        "ydJitter": 4.16,
+        "ltLatencyEma": 189.94,
+        "ltLossEma": 1.0,
+        "ltJitter": 6.7,
+        "avgLatency": 189.01,
+        "avgLoss": 5.81,
+        "avgJitter": 4.51
       }
     },
     {
@@ -9722,25 +9798,6 @@
         "avgLatency": 191.14,
         "avgLoss": 6.14,
         "avgJitter": 4.39
-      }
-    },
-    {
-      "id": 49009,
-      "ip": "infinitemac.org",
-      "data_30day": {
-        "ip": "infinitemac.org",
-        "dxLatencyEma": 201.93,
-        "dxLossEma": 8.75,
-        "dxJitter": 3.61,
-        "ydLatencyEma": 201.55,
-        "ydLossEma": 7.03,
-        "ydJitter": 3.78,
-        "ltLatencyEma": 209.14,
-        "ltLossEma": 1.81,
-        "ltJitter": 11.77,
-        "avgLatency": 204.21,
-        "avgLoss": 5.86,
-        "avgJitter": 6.39
       }
     },
     {
@@ -9798,6 +9855,25 @@
         "avgLatency": 197.29,
         "avgLoss": 6.45,
         "avgJitter": 13.01
+      }
+    },
+    {
+      "id": 42211,
+      "ip": "www.donaldjtrump.com",
+      "data_30day": {
+        "ip": "www.donaldjtrump.com",
+        "dxLatencyEma": 177.77,
+        "dxLossEma": 10.44,
+        "dxJitter": 21.96,
+        "ydLatencyEma": 190.31,
+        "ydLossEma": 7.71,
+        "ydJitter": 1.74,
+        "ltLatencyEma": 226.93,
+        "ltLossEma": 2.77,
+        "ltJitter": 18.48,
+        "avgLatency": 198.34,
+        "avgLoss": 6.97,
+        "avgJitter": 14.06
       }
     },
     {
@@ -9877,22 +9953,22 @@
       }
     },
     {
-      "id": 41065,
-      "ip": "dns.163189.xyz",
+      "id": 39297,
+      "ip": "investorrelations.medtronic.com",
       "data_30day": {
-        "ip": "dns.163189.xyz",
-        "dxLatencyEma": 170.5,
-        "dxLossEma": 8.83,
-        "dxJitter": 13.09,
-        "ydLatencyEma": 161.23,
-        "ydLossEma": 10.95,
-        "ydJitter": 17.58,
-        "ltLatencyEma": 228.0,
-        "ltLossEma": 2.56,
-        "ltJitter": 10.18,
-        "avgLatency": 186.58,
-        "avgLoss": 7.45,
-        "avgJitter": 13.62
+        "ip": "investorrelations.medtronic.com",
+        "dxLatencyEma": 177.79,
+        "dxLossEma": 9.64,
+        "dxJitter": 22.13,
+        "ydLatencyEma": 190.37,
+        "ydLossEma": 5.68,
+        "ydJitter": 1.94,
+        "ltLatencyEma": 226.53,
+        "ltLossEma": 2.5,
+        "ltJitter": 13.94,
+        "avgLatency": 198.23,
+        "avgLoss": 5.94,
+        "avgJitter": 12.67
       }
     },
     {
@@ -9934,25 +10010,6 @@
       }
     },
     {
-      "id": 33121,
-      "ip": "pure.coupert.com",
-      "data_30day": {
-        "ip": "pure.coupert.com",
-        "dxLatencyEma": 177.9,
-        "dxLossEma": 11.0,
-        "dxJitter": 21.99,
-        "ydLatencyEma": 186.99,
-        "ydLossEma": 7.43,
-        "ydJitter": 3.64,
-        "ltLatencyEma": 225.31,
-        "ltLossEma": 2.76,
-        "ltJitter": 12.02,
-        "avgLatency": 196.73,
-        "avgLoss": 7.06,
-        "avgJitter": 12.55
-      }
-    },
-    {
       "id": 32964,
       "ip": "www.doiting.com",
       "data_30day": {
@@ -9969,6 +10026,25 @@
         "avgLatency": 187.48,
         "avgLoss": 5.8,
         "avgJitter": 4.03
+      }
+    },
+    {
+      "id": 32959,
+      "ip": "www.petronaftco.com",
+      "data_30day": {
+        "ip": "www.petronaftco.com",
+        "dxLatencyEma": 189.61,
+        "dxLossEma": 9.21,
+        "dxJitter": 3.24,
+        "ydLatencyEma": 186.88,
+        "ydLossEma": 7.48,
+        "ydJitter": 4.08,
+        "ltLatencyEma": 201.91,
+        "ltLossEma": 1.08,
+        "ltJitter": 6.87,
+        "avgLatency": 192.8,
+        "avgLoss": 5.92,
+        "avgJitter": 4.73
       }
     },
     {
@@ -10048,25 +10124,6 @@
       }
     },
     {
-      "id": 32952,
-      "ip": "www.applevis.com",
-      "data_30day": {
-        "ip": "www.applevis.com",
-        "dxLatencyEma": 188.69,
-        "dxLossEma": 9.12,
-        "dxJitter": 2.64,
-        "ydLatencyEma": 187.39,
-        "ydLossEma": 7.53,
-        "ydJitter": 3.84,
-        "ltLatencyEma": 199.77,
-        "ltLossEma": 0.96,
-        "ltJitter": 5.9,
-        "avgLatency": 191.95,
-        "avgLoss": 5.87,
-        "avgJitter": 4.13
-      }
-    },
-    {
       "id": 32950,
       "ip": "builtbybuffalo.com",
       "data_30day": {
@@ -10083,6 +10140,25 @@
         "avgLatency": 190.23,
         "avgLoss": 5.82,
         "avgJitter": 3.46
+      }
+    },
+    {
+      "id": 32730,
+      "ip": "fictiv.com",
+      "data_30day": {
+        "ip": "fictiv.com",
+        "dxLatencyEma": 189.7,
+        "dxLossEma": 8.49,
+        "dxJitter": 2.24,
+        "ydLatencyEma": 187.15,
+        "ydLossEma": 7.32,
+        "ydJitter": 4.08,
+        "ltLatencyEma": 201.07,
+        "ltLossEma": 0.92,
+        "ltJitter": 7.78,
+        "avgLatency": 192.64,
+        "avgLoss": 5.58,
+        "avgJitter": 4.7
       }
     },
     {
@@ -10124,44 +10200,6 @@
       }
     },
     {
-      "id": 32473,
-      "ip": "9mod.com",
-      "data_30day": {
-        "ip": "9mod.com",
-        "dxLatencyEma": 185.61,
-        "dxLossEma": 8.48,
-        "dxJitter": 6.01,
-        "ydLatencyEma": 187.38,
-        "ydLossEma": 8.45,
-        "ydJitter": 4.09,
-        "ltLatencyEma": 198.69,
-        "ltLossEma": 1.04,
-        "ltJitter": 7.37,
-        "avgLatency": 190.56,
-        "avgLoss": 5.99,
-        "avgJitter": 5.82
-      }
-    },
-    {
-      "id": 32187,
-      "ip": "uptimerobot.com",
-      "data_30day": {
-        "ip": "uptimerobot.com",
-        "dxLatencyEma": 192.54,
-        "dxLossEma": 9.02,
-        "dxJitter": 2.52,
-        "ydLatencyEma": 187.11,
-        "ydLossEma": 8.2,
-        "ydJitter": 3.95,
-        "ltLatencyEma": 209.74,
-        "ltLossEma": 1.05,
-        "ltJitter": 8.09,
-        "avgLatency": 196.46,
-        "avgLoss": 6.09,
-        "avgJitter": 4.85
-      }
-    },
-    {
       "id": 32075,
       "ip": "www.elysee.fr",
       "data_30day": {
@@ -10181,41 +10219,22 @@
       }
     },
     {
-      "id": 32019,
-      "ip": "zoominfo.com",
+      "id": 32015,
+      "ip": "elegantthemes.com",
       "data_30day": {
-        "ip": "zoominfo.com",
-        "dxLatencyEma": 179.83,
-        "dxLossEma": 9.92,
-        "dxJitter": 22.88,
-        "ydLatencyEma": 189.97,
-        "ydLossEma": 7.34,
-        "ydJitter": 1.53,
-        "ltLatencyEma": 229.14,
-        "ltLossEma": 2.6,
-        "ltJitter": 18.15,
-        "avgLatency": 199.65,
-        "avgLoss": 6.62,
-        "avgJitter": 14.19
-      }
-    },
-    {
-      "id": 32013,
-      "ip": "moodle.org",
-      "data_30day": {
-        "ip": "moodle.org",
-        "dxLatencyEma": 192.35,
-        "dxLossEma": 9.22,
-        "dxJitter": 4.08,
-        "ydLatencyEma": 190.35,
-        "ydLossEma": 7.54,
-        "ydJitter": 2.02,
-        "ltLatencyEma": 230.65,
-        "ltLossEma": 2.31,
-        "ltJitter": 18.55,
-        "avgLatency": 204.45,
-        "avgLoss": 6.36,
-        "avgJitter": 8.22
+        "ip": "elegantthemes.com",
+        "dxLatencyEma": 178.02,
+        "dxLossEma": 10.26,
+        "dxJitter": 22.82,
+        "ydLatencyEma": 190.58,
+        "ydLossEma": 7.44,
+        "ydJitter": 1.79,
+        "ltLatencyEma": 226.45,
+        "ltLossEma": 2.75,
+        "ltJitter": 15.16,
+        "avgLatency": 198.35,
+        "avgLoss": 6.82,
+        "avgJitter": 13.26
       }
     },
     {
@@ -10257,41 +10276,41 @@
       }
     },
     {
-      "id": 31992,
-      "ip": "aftership.com",
+      "id": 31991,
+      "ip": "bitsight.com",
       "data_30day": {
-        "ip": "aftership.com",
-        "dxLatencyEma": 178.16,
-        "dxLossEma": 10.29,
-        "dxJitter": 22.69,
-        "ydLatencyEma": 190.2,
-        "ydLossEma": 7.92,
-        "ydJitter": 1.76,
-        "ltLatencyEma": 224.49,
-        "ltLossEma": 2.64,
-        "ltJitter": 9.45,
-        "avgLatency": 197.62,
-        "avgLoss": 6.95,
-        "avgJitter": 11.3
+        "ip": "bitsight.com",
+        "dxLatencyEma": 178.24,
+        "dxLossEma": 11.26,
+        "dxJitter": 22.24,
+        "ydLatencyEma": 186.41,
+        "ydLossEma": 7.34,
+        "ydJitter": 3.85,
+        "ltLatencyEma": 227.34,
+        "ltLossEma": 2.65,
+        "ltJitter": 20.26,
+        "avgLatency": 197.33,
+        "avgLoss": 7.08,
+        "avgJitter": 15.45
       }
     },
     {
-      "id": 31919,
-      "ip": "jquery.com",
+      "id": 31853,
+      "ip": "sci-hub.al",
       "data_30day": {
-        "ip": "jquery.com",
-        "dxLatencyEma": 178.77,
-        "dxLossEma": 10.06,
-        "dxJitter": 21.62,
-        "ydLatencyEma": 190.21,
-        "ydLossEma": 7.76,
-        "ydJitter": 1.63,
-        "ltLatencyEma": 227.5,
-        "ltLossEma": 2.31,
-        "ltJitter": 12.99,
-        "avgLatency": 198.83,
-        "avgLoss": 6.71,
-        "avgJitter": 12.08
+        "ip": "sci-hub.al",
+        "dxLatencyEma": 200.47,
+        "dxLossEma": 8.49,
+        "dxJitter": 3.34,
+        "ydLatencyEma": 189.25,
+        "ydLossEma": 8.91,
+        "ydJitter": 6.56,
+        "ltLatencyEma": 223.08,
+        "ltLossEma": 2.35,
+        "ltJitter": 14.73,
+        "avgLatency": 204.27,
+        "avgLoss": 6.58,
+        "avgJitter": 8.21
       }
     },
     {
@@ -10352,25 +10371,6 @@
       }
     },
     {
-      "id": 31830,
-      "ip": "development.ihg.com",
-      "data_30day": {
-        "ip": "development.ihg.com",
-        "dxLatencyEma": 178.19,
-        "dxLossEma": 9.64,
-        "dxJitter": 22.43,
-        "ydLatencyEma": 183.88,
-        "ydLossEma": 4.04,
-        "ydJitter": 3.15,
-        "ltLatencyEma": 224.93,
-        "ltLossEma": 2.25,
-        "ltJitter": 18.13,
-        "avgLatency": 195.67,
-        "avgLoss": 5.31,
-        "avgJitter": 14.57
-      }
-    },
-    {
       "id": 31758,
       "ip": "form.assaabloy.com",
       "data_30day": {
@@ -10387,6 +10387,25 @@
         "avgLatency": 191.69,
         "avgLoss": 4.77,
         "avgJitter": 4.72
+      }
+    },
+    {
+      "id": 31756,
+      "ip": "stlouiscountymo.gov",
+      "data_30day": {
+        "ip": "stlouiscountymo.gov",
+        "dxLatencyEma": 178.4,
+        "dxLossEma": 10.77,
+        "dxJitter": 22.65,
+        "ydLatencyEma": 186.46,
+        "ydLossEma": 7.5,
+        "ydJitter": 3.88,
+        "ltLatencyEma": 226.63,
+        "ltLossEma": 2.55,
+        "ltJitter": 19.52,
+        "avgLatency": 197.16,
+        "avgLoss": 6.94,
+        "avgJitter": 15.35
       }
     },
     {
@@ -10428,22 +10447,22 @@
       }
     },
     {
-      "id": 23366,
-      "ip": "aqua-aria.company",
+      "id": 25497,
+      "ip": "dogechain.info",
       "data_30day": {
-        "ip": "aqua-aria.company",
-        "dxLatencyEma": 202.2,
-        "dxLossEma": 8.76,
-        "dxJitter": 4.23,
-        "ydLatencyEma": 144.81,
-        "ydLossEma": 11.58,
-        "ydJitter": 21.8,
-        "ltLatencyEma": 228.03,
-        "ltLossEma": 2.87,
-        "ltJitter": 13.02,
-        "avgLatency": 191.68,
-        "avgLoss": 7.74,
-        "avgJitter": 13.02
+        "ip": "dogechain.info",
+        "dxLatencyEma": 189.28,
+        "dxLossEma": 8.3,
+        "dxJitter": 3.79,
+        "ydLatencyEma": 187.19,
+        "ydLossEma": 8.06,
+        "ydJitter": 4.0,
+        "ltLatencyEma": 188.64,
+        "ltLossEma": 0.96,
+        "ltJitter": 6.54,
+        "avgLatency": 188.37,
+        "avgLoss": 5.77,
+        "avgJitter": 4.78
       }
     },
     {
@@ -10466,82 +10485,6 @@
       }
     },
     {
-      "id": 23016,
-      "ip": "upfile.live",
-      "data_30day": {
-        "ip": "upfile.live",
-        "dxLatencyEma": 201.73,
-        "dxLossEma": 8.71,
-        "dxJitter": 3.63,
-        "ydLatencyEma": 134.93,
-        "ydLossEma": 12.64,
-        "ydJitter": 20.02,
-        "ltLatencyEma": 229.46,
-        "ltLossEma": 2.48,
-        "ltJitter": 15.26,
-        "avgLatency": 188.71,
-        "avgLoss": 7.94,
-        "avgJitter": 12.97
-      }
-    },
-    {
-      "id": 22536,
-      "ip": "iili.io",
-      "data_30day": {
-        "ip": "iili.io",
-        "dxLatencyEma": 201.89,
-        "dxLossEma": 9.09,
-        "dxJitter": 3.63,
-        "ydLatencyEma": 140.45,
-        "ydLossEma": 12.73,
-        "ydJitter": 21.2,
-        "ltLatencyEma": 227.82,
-        "ltLossEma": 2.65,
-        "ltJitter": 19.45,
-        "avgLatency": 190.05,
-        "avgLoss": 8.16,
-        "avgJitter": 14.76
-      }
-    },
-    {
-      "id": 22262,
-      "ip": "i.pages.dev",
-      "data_30day": {
-        "ip": "i.pages.dev",
-        "dxLatencyEma": 179.06,
-        "dxLossEma": 10.6,
-        "dxJitter": 23.76,
-        "ydLatencyEma": 186.32,
-        "ydLossEma": 7.0,
-        "ydJitter": 3.94,
-        "ltLatencyEma": 223.49,
-        "ltLossEma": 2.68,
-        "ltJitter": 10.6,
-        "avgLatency": 196.29,
-        "avgLoss": 6.76,
-        "avgJitter": 12.77
-      }
-    },
-    {
-      "id": 20895,
-      "ip": "www.visa.com.hk",
-      "data_30day": {
-        "ip": "www.visa.com.hk",
-        "dxLatencyEma": 179.25,
-        "dxLossEma": 10.7,
-        "dxJitter": 22.77,
-        "ydLatencyEma": 211.56,
-        "ydLossEma": 6.53,
-        "ydJitter": 4.57,
-        "ltLatencyEma": 194.65,
-        "ltLossEma": 0.9,
-        "ltJitter": 8.73,
-        "avgLatency": 195.15,
-        "avgLoss": 6.04,
-        "avgJitter": 12.02
-      }
-    },
-    {
       "id": 20747,
       "ip": "www.visa.com.tw",
       "data_30day": {
@@ -10558,44 +10501,6 @@
         "avgLatency": 196.33,
         "avgLoss": 6.94,
         "avgJitter": 13.87
-      }
-    },
-    {
-      "id": 13436,
-      "ip": "cdn.tzpro.xyz",
-      "data_30day": {
-        "ip": "cdn.tzpro.xyz",
-        "dxLatencyEma": 196.09,
-        "dxLossEma": 9.73,
-        "dxJitter": 12.22,
-        "ydLatencyEma": 132.98,
-        "ydLossEma": 12.88,
-        "ydJitter": 20.05,
-        "ltLatencyEma": 240.97,
-        "ltLossEma": 3.96,
-        "ltJitter": 67.62,
-        "avgLatency": 190.01,
-        "avgLoss": 8.86,
-        "avgJitter": 33.3
-      }
-    },
-    {
-      "id": 13427,
-      "ip": "cfip.1323123.xyz",
-      "data_30day": {
-        "ip": "cfip.1323123.xyz",
-        "dxLatencyEma": 185.16,
-        "dxLossEma": 10.41,
-        "dxJitter": 12.65,
-        "ydLatencyEma": 179.0,
-        "ydLossEma": 7.27,
-        "ydJitter": 10.82,
-        "ltLatencyEma": 209.93,
-        "ltLossEma": 4.32,
-        "ltJitter": 7.12,
-        "avgLatency": 191.36,
-        "avgLoss": 7.33,
-        "avgJitter": 10.2
       }
     },
     {
@@ -10656,22 +10561,22 @@
       }
     },
     {
-      "id": 114353,
-      "ip": "blog.646474.xyz",
+      "id": 111676,
+      "ip": "iprice.sg",
       "data_30day": {
-        "ip": "blog.646474.xyz",
-        "dxLatencyEma": 202.79,
-        "dxLossEma": 8.84,
-        "dxJitter": 3.79,
-        "ydLatencyEma": 192.46,
-        "ydLossEma": 7.96,
-        "ydJitter": 4.36,
-        "ltLatencyEma": 222.43,
-        "ltLossEma": 2.02,
-        "ltJitter": 11.24,
-        "avgLatency": 205.89,
-        "avgLoss": 6.27,
-        "avgJitter": 6.46
+        "ip": "iprice.sg",
+        "dxLatencyEma": 201.77,
+        "dxLossEma": 8.34,
+        "dxJitter": 3.81,
+        "ydLatencyEma": 140.96,
+        "ydLossEma": 10.58,
+        "ydJitter": 24.61,
+        "ltLatencyEma": 231.89,
+        "ltLossEma": 2.65,
+        "ltJitter": 10.7,
+        "avgLatency": 191.54,
+        "avgLoss": 7.19,
+        "avgJitter": 13.04
       }
     },
     {
@@ -10729,6 +10634,25 @@
         "avgLatency": 198.73,
         "avgLoss": 6.58,
         "avgJitter": 14.6
+      }
+    },
+    {
+      "id": 111659,
+      "ip": "codewars.com",
+      "data_30day": {
+        "ip": "codewars.com",
+        "dxLatencyEma": 191.42,
+        "dxLossEma": 8.27,
+        "dxJitter": 3.39,
+        "ydLatencyEma": 186.53,
+        "ydLossEma": 8.58,
+        "ydJitter": 3.92,
+        "ltLatencyEma": 199.82,
+        "ltLossEma": 0.6,
+        "ltJitter": 5.31,
+        "avgLatency": 192.59,
+        "avgLoss": 5.82,
+        "avgJitter": 4.21
       }
     },
     {
@@ -10824,6 +10748,25 @@
         "avgLatency": 199.06,
         "avgLoss": 6.69,
         "avgJitter": 11.9
+      }
+    },
+    {
+      "id": 53756,
+      "ip": "nodejs.org",
+      "data_30day": {
+        "ip": "nodejs.org",
+        "dxLatencyEma": 178.87,
+        "dxLossEma": 10.34,
+        "dxJitter": 22.83,
+        "ydLatencyEma": 190.65,
+        "ydLossEma": 7.61,
+        "ydJitter": 1.72,
+        "ltLatencyEma": 227.37,
+        "ltLossEma": 2.53,
+        "ltJitter": 14.81,
+        "avgLatency": 198.96,
+        "avgLoss": 6.83,
+        "avgJitter": 13.12
       }
     },
     {
@@ -11036,25 +10979,6 @@
       }
     },
     {
-      "id": 42211,
-      "ip": "www.donaldjtrump.com",
-      "data_30day": {
-        "ip": "www.donaldjtrump.com",
-        "dxLatencyEma": 177.77,
-        "dxLossEma": 10.44,
-        "dxJitter": 21.96,
-        "ydLatencyEma": 190.31,
-        "ydLossEma": 7.71,
-        "ydJitter": 1.74,
-        "ltLatencyEma": 226.93,
-        "ltLossEma": 2.77,
-        "ltJitter": 18.48,
-        "avgLatency": 198.34,
-        "avgLoss": 6.97,
-        "avgJitter": 14.06
-      }
-    },
-    {
       "id": 41130,
       "ip": "www.government.is",
       "data_30day": {
@@ -11090,6 +11014,25 @@
         "avgLatency": 199.55,
         "avgLoss": 6.93,
         "avgJitter": 13.95
+      }
+    },
+    {
+      "id": 41065,
+      "ip": "dns.163189.xyz",
+      "data_30day": {
+        "ip": "dns.163189.xyz",
+        "dxLatencyEma": 170.5,
+        "dxLossEma": 8.83,
+        "dxJitter": 13.09,
+        "ydLatencyEma": 161.23,
+        "ydLossEma": 10.95,
+        "ydJitter": 17.58,
+        "ltLatencyEma": 228.0,
+        "ltLossEma": 2.56,
+        "ltJitter": 10.18,
+        "avgLatency": 186.58,
+        "avgLoss": 7.45,
+        "avgJitter": 13.62
       }
     },
     {
@@ -11150,22 +11093,60 @@
       }
     },
     {
-      "id": 39297,
-      "ip": "investorrelations.medtronic.com",
+      "id": 39303,
+      "ip": "www.itedev.com",
       "data_30day": {
-        "ip": "investorrelations.medtronic.com",
-        "dxLatencyEma": 177.79,
-        "dxLossEma": 9.64,
-        "dxJitter": 22.13,
-        "ydLatencyEma": 190.37,
-        "ydLossEma": 5.68,
-        "ydJitter": 1.94,
-        "ltLatencyEma": 226.53,
+        "ip": "www.itedev.com",
+        "dxLatencyEma": 202.48,
+        "dxLossEma": 8.53,
+        "dxJitter": 3.07,
+        "ydLatencyEma": 202.37,
+        "ydLossEma": 7.22,
+        "ydJitter": 4.36,
+        "ltLatencyEma": 196.37,
+        "ltLossEma": 0.73,
+        "ltJitter": 9.63,
+        "avgLatency": 200.41,
+        "avgLoss": 5.49,
+        "avgJitter": 5.69
+      }
+    },
+    {
+      "id": 37070,
+      "ip": "carpt.net",
+      "data_30day": {
+        "ip": "carpt.net",
+        "dxLatencyEma": 201.81,
+        "dxLossEma": 8.64,
+        "dxJitter": 3.82,
+        "ydLatencyEma": 189.85,
+        "ydLossEma": 8.88,
+        "ydJitter": 5.14,
+        "ltLatencyEma": 231.3,
         "ltLossEma": 2.5,
-        "ltJitter": 13.94,
-        "avgLatency": 198.23,
-        "avgLoss": 5.94,
-        "avgJitter": 12.67
+        "ltJitter": 11.34,
+        "avgLatency": 207.65,
+        "avgLoss": 6.67,
+        "avgJitter": 6.77
+      }
+    },
+    {
+      "id": 33121,
+      "ip": "pure.coupert.com",
+      "data_30day": {
+        "ip": "pure.coupert.com",
+        "dxLatencyEma": 177.9,
+        "dxLossEma": 11.0,
+        "dxJitter": 21.99,
+        "ydLatencyEma": 186.99,
+        "ydLossEma": 7.43,
+        "ydJitter": 3.64,
+        "ltLatencyEma": 225.31,
+        "ltLossEma": 2.76,
+        "ltJitter": 12.02,
+        "avgLatency": 196.73,
+        "avgLoss": 7.06,
+        "avgJitter": 12.55
       }
     },
     {
@@ -11204,25 +11185,6 @@
         "avgLatency": 194.15,
         "avgLoss": 5.93,
         "avgJitter": 4.93
-      }
-    },
-    {
-      "id": 32959,
-      "ip": "www.petronaftco.com",
-      "data_30day": {
-        "ip": "www.petronaftco.com",
-        "dxLatencyEma": 189.61,
-        "dxLossEma": 9.21,
-        "dxJitter": 3.24,
-        "ydLatencyEma": 186.88,
-        "ydLossEma": 7.48,
-        "ydJitter": 4.08,
-        "ltLatencyEma": 201.91,
-        "ltLossEma": 1.08,
-        "ltJitter": 6.87,
-        "avgLatency": 192.8,
-        "avgLoss": 5.92,
-        "avgJitter": 4.73
       }
     },
     {
@@ -11302,25 +11264,6 @@
       }
     },
     {
-      "id": 32730,
-      "ip": "fictiv.com",
-      "data_30day": {
-        "ip": "fictiv.com",
-        "dxLatencyEma": 189.7,
-        "dxLossEma": 8.49,
-        "dxJitter": 2.24,
-        "ydLatencyEma": 187.15,
-        "ydLossEma": 7.32,
-        "ydJitter": 4.08,
-        "ltLatencyEma": 201.07,
-        "ltLossEma": 0.92,
-        "ltJitter": 7.78,
-        "avgLatency": 192.64,
-        "avgLoss": 5.58,
-        "avgJitter": 4.7
-      }
-    },
-    {
       "id": 32291,
       "ip": "clickhouse.com",
       "data_30day": {
@@ -11340,6 +11283,44 @@
       }
     },
     {
+      "id": 32187,
+      "ip": "uptimerobot.com",
+      "data_30day": {
+        "ip": "uptimerobot.com",
+        "dxLatencyEma": 192.54,
+        "dxLossEma": 9.02,
+        "dxJitter": 2.52,
+        "ydLatencyEma": 187.11,
+        "ydLossEma": 8.2,
+        "ydJitter": 3.95,
+        "ltLatencyEma": 209.74,
+        "ltLossEma": 1.05,
+        "ltJitter": 8.09,
+        "avgLatency": 196.46,
+        "avgLoss": 6.09,
+        "avgJitter": 4.85
+      }
+    },
+    {
+      "id": 32019,
+      "ip": "zoominfo.com",
+      "data_30day": {
+        "ip": "zoominfo.com",
+        "dxLatencyEma": 179.83,
+        "dxLossEma": 9.92,
+        "dxJitter": 22.88,
+        "ydLatencyEma": 189.97,
+        "ydLossEma": 7.34,
+        "ydJitter": 1.53,
+        "ltLatencyEma": 229.14,
+        "ltLossEma": 2.6,
+        "ltJitter": 18.15,
+        "avgLatency": 199.65,
+        "avgLoss": 6.62,
+        "avgJitter": 14.19
+      }
+    },
+    {
       "id": 32018,
       "ip": "rocketreach.co",
       "data_30day": {
@@ -11356,25 +11337,6 @@
         "avgLatency": 198.56,
         "avgLoss": 6.73,
         "avgJitter": 12.78
-      }
-    },
-    {
-      "id": 32015,
-      "ip": "elegantthemes.com",
-      "data_30day": {
-        "ip": "elegantthemes.com",
-        "dxLatencyEma": 178.02,
-        "dxLossEma": 10.26,
-        "dxJitter": 22.82,
-        "ydLatencyEma": 190.58,
-        "ydLossEma": 7.44,
-        "ydJitter": 1.79,
-        "ltLatencyEma": 226.45,
-        "ltLossEma": 2.75,
-        "ltJitter": 15.16,
-        "avgLatency": 198.35,
-        "avgLoss": 6.82,
-        "avgJitter": 13.26
       }
     },
     {
@@ -11454,22 +11416,22 @@
       }
     },
     {
-      "id": 31991,
-      "ip": "bitsight.com",
+      "id": 31992,
+      "ip": "aftership.com",
       "data_30day": {
-        "ip": "bitsight.com",
-        "dxLatencyEma": 178.24,
-        "dxLossEma": 11.26,
-        "dxJitter": 22.24,
-        "ydLatencyEma": 186.41,
-        "ydLossEma": 7.34,
-        "ydJitter": 3.85,
-        "ltLatencyEma": 227.34,
-        "ltLossEma": 2.65,
-        "ltJitter": 20.26,
-        "avgLatency": 197.33,
-        "avgLoss": 7.08,
-        "avgJitter": 15.45
+        "ip": "aftership.com",
+        "dxLatencyEma": 178.16,
+        "dxLossEma": 10.29,
+        "dxJitter": 22.69,
+        "ydLatencyEma": 190.2,
+        "ydLossEma": 7.92,
+        "ydJitter": 1.76,
+        "ltLatencyEma": 224.49,
+        "ltLossEma": 2.64,
+        "ltJitter": 9.45,
+        "avgLatency": 197.62,
+        "avgLoss": 6.95,
+        "avgJitter": 11.3
       }
     },
     {
@@ -11489,6 +11451,25 @@
         "avgLatency": 198.34,
         "avgLoss": 6.77,
         "avgJitter": 13.44
+      }
+    },
+    {
+      "id": 31919,
+      "ip": "jquery.com",
+      "data_30day": {
+        "ip": "jquery.com",
+        "dxLatencyEma": 178.77,
+        "dxLossEma": 10.06,
+        "dxJitter": 21.62,
+        "ydLatencyEma": 190.21,
+        "ydLossEma": 7.76,
+        "ydJitter": 1.63,
+        "ltLatencyEma": 227.5,
+        "ltLossEma": 2.31,
+        "ltJitter": 12.99,
+        "avgLatency": 198.83,
+        "avgLoss": 6.71,
+        "avgJitter": 12.08
       }
     },
     {
@@ -11549,41 +11530,22 @@
       }
     },
     {
-      "id": 31756,
-      "ip": "stlouiscountymo.gov",
+      "id": 31830,
+      "ip": "development.ihg.com",
       "data_30day": {
-        "ip": "stlouiscountymo.gov",
-        "dxLatencyEma": 178.4,
-        "dxLossEma": 10.77,
-        "dxJitter": 22.65,
-        "ydLatencyEma": 186.46,
-        "ydLossEma": 7.5,
-        "ydJitter": 3.88,
-        "ltLatencyEma": 226.63,
-        "ltLossEma": 2.55,
-        "ltJitter": 19.52,
-        "avgLatency": 197.16,
-        "avgLoss": 6.94,
-        "avgJitter": 15.35
-      }
-    },
-    {
-      "id": 31754,
-      "ip": "www.cancilleria.gov.co",
-      "data_30day": {
-        "ip": "www.cancilleria.gov.co",
-        "dxLatencyEma": 202.64,
-        "dxLossEma": 8.83,
-        "dxJitter": 3.99,
-        "ydLatencyEma": 144.88,
-        "ydLossEma": 12.18,
-        "ydJitter": 21.26,
-        "ltLatencyEma": 228.27,
-        "ltLossEma": 2.53,
-        "ltJitter": 19.42,
-        "avgLatency": 191.93,
-        "avgLoss": 7.85,
-        "avgJitter": 14.89
+        "ip": "development.ihg.com",
+        "dxLatencyEma": 178.19,
+        "dxLossEma": 9.64,
+        "dxJitter": 22.43,
+        "ydLatencyEma": 183.88,
+        "ydLossEma": 4.04,
+        "ydJitter": 3.15,
+        "ltLatencyEma": 224.93,
+        "ltLossEma": 2.25,
+        "ltJitter": 18.13,
+        "avgLatency": 195.67,
+        "avgLoss": 5.31,
+        "avgJitter": 14.57
       }
     },
     {
@@ -11625,25 +11587,6 @@
       }
     },
     {
-      "id": 28686,
-      "ip": "www.whoer.net",
-      "data_30day": {
-        "ip": "www.whoer.net",
-        "dxLatencyEma": 184.96,
-        "dxLossEma": 8.44,
-        "dxJitter": 2.36,
-        "ydLatencyEma": 187.45,
-        "ydLossEma": 7.89,
-        "ydJitter": 4.08,
-        "ltLatencyEma": 204.8,
-        "ltLossEma": 1.09,
-        "ltJitter": 6.55,
-        "avgLatency": 192.4,
-        "avgLoss": 5.81,
-        "avgJitter": 4.33
-      }
-    },
-    {
       "id": 26009,
       "ip": "www.visa.com",
       "data_30day": {
@@ -11663,6 +11606,63 @@
       }
     },
     {
+      "id": 24967,
+      "ip": "icook.tw",
+      "data_30day": {
+        "ip": "icook.tw",
+        "dxLatencyEma": 184.01,
+        "dxLossEma": 8.24,
+        "dxJitter": 2.82,
+        "ydLatencyEma": 190.51,
+        "ydLossEma": 7.61,
+        "ydJitter": 1.74,
+        "ltLatencyEma": 213.75,
+        "ltLossEma": 1.84,
+        "ltJitter": 14.62,
+        "avgLatency": 196.09,
+        "avgLoss": 5.9,
+        "avgJitter": 6.39
+      }
+    },
+    {
+      "id": 23366,
+      "ip": "aqua-aria.company",
+      "data_30day": {
+        "ip": "aqua-aria.company",
+        "dxLatencyEma": 202.2,
+        "dxLossEma": 8.76,
+        "dxJitter": 4.23,
+        "ydLatencyEma": 144.81,
+        "ydLossEma": 11.58,
+        "ydJitter": 21.8,
+        "ltLatencyEma": 228.03,
+        "ltLossEma": 2.87,
+        "ltJitter": 13.02,
+        "avgLatency": 191.68,
+        "avgLoss": 7.74,
+        "avgJitter": 13.02
+      }
+    },
+    {
+      "id": 23016,
+      "ip": "upfile.live",
+      "data_30day": {
+        "ip": "upfile.live",
+        "dxLatencyEma": 201.73,
+        "dxLossEma": 8.71,
+        "dxJitter": 3.63,
+        "ydLatencyEma": 134.93,
+        "ydLossEma": 12.64,
+        "ydJitter": 20.02,
+        "ltLatencyEma": 229.46,
+        "ltLossEma": 2.48,
+        "ltJitter": 15.26,
+        "avgLatency": 188.71,
+        "avgLoss": 7.94,
+        "avgJitter": 12.97
+      }
+    },
+    {
       "id": 22649,
       "ip": "www.visa.com.sg",
       "data_30day": {
@@ -11679,6 +11679,63 @@
         "avgLatency": 197.29,
         "avgLoss": 6.78,
         "avgJitter": 12.0
+      }
+    },
+    {
+      "id": 22536,
+      "ip": "iili.io",
+      "data_30day": {
+        "ip": "iili.io",
+        "dxLatencyEma": 201.89,
+        "dxLossEma": 9.09,
+        "dxJitter": 3.63,
+        "ydLatencyEma": 140.45,
+        "ydLossEma": 12.73,
+        "ydJitter": 21.2,
+        "ltLatencyEma": 227.82,
+        "ltLossEma": 2.65,
+        "ltJitter": 19.45,
+        "avgLatency": 190.05,
+        "avgLoss": 8.16,
+        "avgJitter": 14.76
+      }
+    },
+    {
+      "id": 22262,
+      "ip": "i.pages.dev",
+      "data_30day": {
+        "ip": "i.pages.dev",
+        "dxLatencyEma": 179.06,
+        "dxLossEma": 10.6,
+        "dxJitter": 23.76,
+        "ydLatencyEma": 186.32,
+        "ydLossEma": 7.0,
+        "ydJitter": 3.94,
+        "ltLatencyEma": 223.49,
+        "ltLossEma": 2.68,
+        "ltJitter": 10.6,
+        "avgLatency": 196.29,
+        "avgLoss": 6.76,
+        "avgJitter": 12.77
+      }
+    },
+    {
+      "id": 13427,
+      "ip": "cfip.1323123.xyz",
+      "data_30day": {
+        "ip": "cfip.1323123.xyz",
+        "dxLatencyEma": 185.16,
+        "dxLossEma": 10.41,
+        "dxJitter": 12.65,
+        "ydLatencyEma": 179.0,
+        "ydLossEma": 7.27,
+        "ydJitter": 10.82,
+        "ltLatencyEma": 209.93,
+        "ltLossEma": 4.32,
+        "ltJitter": 7.12,
+        "avgLatency": 191.36,
+        "avgLoss": 7.33,
+        "avgJitter": 10.2
       }
     },
     {
@@ -11736,25 +11793,6 @@
         "avgLatency": 203.43,
         "avgLoss": 5.52,
         "avgJitter": 4.71
-      }
-    },
-    {
-      "id": 111676,
-      "ip": "iprice.sg",
-      "data_30day": {
-        "ip": "iprice.sg",
-        "dxLatencyEma": 201.77,
-        "dxLossEma": 8.34,
-        "dxJitter": 3.81,
-        "ydLatencyEma": 140.96,
-        "ydLossEma": 10.58,
-        "ydJitter": 24.61,
-        "ltLatencyEma": 231.89,
-        "ltLossEma": 2.65,
-        "ltJitter": 10.7,
-        "avgLatency": 191.54,
-        "avgLoss": 7.19,
-        "avgJitter": 13.04
       }
     },
     {
@@ -11967,25 +12005,6 @@
       }
     },
     {
-      "id": 39303,
-      "ip": "www.itedev.com",
-      "data_30day": {
-        "ip": "www.itedev.com",
-        "dxLatencyEma": 202.48,
-        "dxLossEma": 8.53,
-        "dxJitter": 3.07,
-        "ydLatencyEma": 202.37,
-        "ydLossEma": 7.22,
-        "ydJitter": 4.36,
-        "ltLatencyEma": 196.37,
-        "ltLossEma": 0.73,
-        "ltJitter": 9.63,
-        "avgLatency": 200.41,
-        "avgLoss": 5.49,
-        "avgJitter": 5.69
-      }
-    },
-    {
       "id": 38941,
       "ip": "cu.hw.090227.xyz",
       "data_30day": {
@@ -12081,25 +12100,6 @@
       }
     },
     {
-      "id": 31844,
-      "ip": "www.stayaka.com",
-      "data_30day": {
-        "ip": "www.stayaka.com",
-        "dxLatencyEma": 192.45,
-        "dxLossEma": 8.34,
-        "dxJitter": 3.73,
-        "ydLatencyEma": 190.65,
-        "ydLossEma": 7.86,
-        "ydJitter": 1.79,
-        "ltLatencyEma": 229.49,
-        "ltLossEma": 2.68,
-        "ltJitter": 10.1,
-        "avgLatency": 204.2,
-        "avgLoss": 6.29,
-        "avgJitter": 5.21
-      }
-    },
-    {
       "id": 31828,
       "ip": "thebeat.gehealthcare.com",
       "data_30day": {
@@ -12135,6 +12135,25 @@
         "avgLatency": 206.65,
         "avgLoss": 4.81,
         "avgJitter": 8.08
+      }
+    },
+    {
+      "id": 31754,
+      "ip": "www.cancilleria.gov.co",
+      "data_30day": {
+        "ip": "www.cancilleria.gov.co",
+        "dxLatencyEma": 202.64,
+        "dxLossEma": 8.83,
+        "dxJitter": 3.99,
+        "ydLatencyEma": 144.88,
+        "ydLossEma": 12.18,
+        "ydJitter": 21.26,
+        "ltLatencyEma": 228.27,
+        "ltLossEma": 2.53,
+        "ltJitter": 19.42,
+        "avgLatency": 191.93,
+        "avgLoss": 7.85,
+        "avgJitter": 14.89
       }
     },
     {
@@ -12214,22 +12233,22 @@
       }
     },
     {
-      "id": 20751,
-      "ip": "cf.996616.xyz",
+      "id": 13436,
+      "ip": "cdn.tzpro.xyz",
       "data_30day": {
-        "ip": "cf.996616.xyz",
-        "dxLatencyEma": 202.3,
-        "dxLossEma": 8.82,
-        "dxJitter": 4.06,
-        "ydLatencyEma": 203.92,
-        "ydLossEma": 5.24,
-        "ydJitter": 4.22,
-        "ltLatencyEma": 211.69,
-        "ltLossEma": 1.89,
-        "ltJitter": 9.76,
-        "avgLatency": 205.97,
-        "avgLoss": 5.32,
-        "avgJitter": 6.01
+        "ip": "cdn.tzpro.xyz",
+        "dxLatencyEma": 196.09,
+        "dxLossEma": 9.73,
+        "dxJitter": 12.22,
+        "ydLatencyEma": 132.98,
+        "ydLossEma": 12.88,
+        "ydJitter": 20.05,
+        "ltLatencyEma": 240.97,
+        "ltLossEma": 3.96,
+        "ltJitter": 67.62,
+        "avgLatency": 190.01,
+        "avgLoss": 8.86,
+        "avgJitter": 33.3
       }
     },
     {
@@ -12252,22 +12271,22 @@
       }
     },
     {
-      "id": 124870,
-      "ip": "ag-usa.123456top.top",
+      "id": 125969,
+      "ip": "www.wish.com",
       "data_30day": {
-        "ip": "ag-usa.123456top.top",
-        "dxLatencyEma": 201.29,
-        "dxLossEma": 8.28,
-        "dxJitter": 3.47,
-        "ydLatencyEma": 200.23,
-        "ydLossEma": 6.57,
-        "ydJitter": 4.82,
-        "ltLatencyEma": 224.6,
-        "ltLossEma": 2.22,
-        "ltJitter": 11.65,
-        "avgLatency": 208.71,
-        "avgLoss": 5.69,
-        "avgJitter": 6.65
+        "ip": "www.wish.com",
+        "dxLatencyEma": 202.5,
+        "dxLossEma": 8.57,
+        "dxJitter": 3.66,
+        "ydLatencyEma": 196.83,
+        "ydLossEma": 5.97,
+        "ydJitter": 4.64,
+        "ltLatencyEma": 226.36,
+        "ltLossEma": 2.79,
+        "ltJitter": 15.14,
+        "avgLatency": 208.56,
+        "avgLoss": 5.78,
+        "avgJitter": 7.81
       }
     },
     {
@@ -12461,25 +12480,6 @@
       }
     },
     {
-      "id": 53718,
-      "ip": "rarbg.proxyninja.org",
-      "data_30day": {
-        "ip": "rarbg.proxyninja.org",
-        "dxLatencyEma": 201.67,
-        "dxLossEma": 8.54,
-        "dxJitter": 3.86,
-        "ydLatencyEma": 200.85,
-        "ydLossEma": 7.93,
-        "ydJitter": 6.1,
-        "ltLatencyEma": 230.9,
-        "ltLossEma": 2.48,
-        "ltJitter": 17.27,
-        "avgLatency": 211.14,
-        "avgLoss": 6.32,
-        "avgJitter": 9.08
-      }
-    },
-    {
       "id": 49005,
       "ip": "macked.app",
       "data_30day": {
@@ -12575,25 +12575,6 @@
       }
     },
     {
-      "id": 38874,
-      "ip": "mox.moxing.lol",
-      "data_30day": {
-        "ip": "mox.moxing.lol",
-        "dxLatencyEma": 201.64,
-        "dxLossEma": 8.86,
-        "dxJitter": 2.67,
-        "ydLatencyEma": 201.72,
-        "ydLossEma": 8.77,
-        "ydJitter": 5.61,
-        "ltLatencyEma": 228.37,
-        "ltLossEma": 2.64,
-        "ltJitter": 17.47,
-        "avgLatency": 210.58,
-        "avgLoss": 6.76,
-        "avgJitter": 8.58
-      }
-    },
-    {
       "id": 38158,
       "ip": "47bt.com",
       "data_30day": {
@@ -12670,22 +12651,22 @@
       }
     },
     {
-      "id": 37070,
-      "ip": "carpt.net",
+      "id": 37069,
+      "ip": "xx.knit.bid",
       "data_30day": {
-        "ip": "carpt.net",
-        "dxLatencyEma": 201.81,
-        "dxLossEma": 8.64,
-        "dxJitter": 3.82,
-        "ydLatencyEma": 189.85,
-        "ydLossEma": 8.88,
-        "ydJitter": 5.14,
-        "ltLatencyEma": 231.3,
-        "ltLossEma": 2.5,
-        "ltJitter": 11.34,
-        "avgLatency": 207.65,
-        "avgLoss": 6.67,
-        "avgJitter": 6.77
+        "ip": "xx.knit.bid",
+        "dxLatencyEma": 202.44,
+        "dxLossEma": 8.49,
+        "dxJitter": 3.64,
+        "ydLatencyEma": 200.74,
+        "ydLossEma": 7.14,
+        "ydJitter": 3.07,
+        "ltLatencyEma": 230.44,
+        "ltLossEma": 2.83,
+        "ltJitter": 18.42,
+        "avgLatency": 211.21,
+        "avgLoss": 6.15,
+        "avgJitter": 8.38
       }
     },
     {
@@ -12784,6 +12765,25 @@
       }
     },
     {
+      "id": 31844,
+      "ip": "www.stayaka.com",
+      "data_30day": {
+        "ip": "www.stayaka.com",
+        "dxLatencyEma": 192.45,
+        "dxLossEma": 8.34,
+        "dxJitter": 3.73,
+        "ydLatencyEma": 190.65,
+        "ydLossEma": 7.86,
+        "ydJitter": 1.79,
+        "ltLatencyEma": 229.49,
+        "ltLossEma": 2.68,
+        "ltJitter": 10.1,
+        "avgLatency": 204.2,
+        "avgLoss": 6.29,
+        "avgJitter": 5.21
+      }
+    },
+    {
       "id": 31617,
       "ip": "vueframework.com",
       "data_30day": {
@@ -12841,6 +12841,25 @@
       }
     },
     {
+      "id": 22259,
+      "ip": "img.imgdd.com",
+      "data_30day": {
+        "ip": "img.imgdd.com",
+        "dxLatencyEma": 203.2,
+        "dxLossEma": 9.6,
+        "dxJitter": 3.83,
+        "ydLatencyEma": 187.96,
+        "ydLossEma": 9.26,
+        "ydJitter": 6.4,
+        "ltLatencyEma": 228.58,
+        "ltLossEma": 2.71,
+        "ltJitter": 9.39,
+        "avgLatency": 206.58,
+        "avgLoss": 7.19,
+        "avgJitter": 6.54
+      }
+    },
+    {
       "id": 21843,
       "ip": "nodeloc.cc",
       "data_30day": {
@@ -12857,6 +12876,44 @@
         "avgLatency": 205.65,
         "avgLoss": 6.87,
         "avgJitter": 6.16
+      }
+    },
+    {
+      "id": 21084,
+      "ip": "lose.edu.eu.org",
+      "data_30day": {
+        "ip": "lose.edu.eu.org",
+        "dxLatencyEma": 202.25,
+        "dxLossEma": 8.91,
+        "dxJitter": 4.06,
+        "ydLatencyEma": 204.15,
+        "ydLossEma": 7.53,
+        "ydJitter": 4.49,
+        "ltLatencyEma": 229.86,
+        "ltLossEma": 2.54,
+        "ltJitter": 12.56,
+        "avgLatency": 212.09,
+        "avgLoss": 6.33,
+        "avgJitter": 7.04
+      }
+    },
+    {
+      "id": 20751,
+      "ip": "cf.996616.xyz",
+      "data_30day": {
+        "ip": "cf.996616.xyz",
+        "dxLatencyEma": 202.3,
+        "dxLossEma": 8.82,
+        "dxJitter": 4.06,
+        "ydLatencyEma": 203.92,
+        "ydLossEma": 5.24,
+        "ydJitter": 4.22,
+        "ltLatencyEma": 211.69,
+        "ltLossEma": 1.89,
+        "ltJitter": 9.76,
+        "avgLatency": 205.97,
+        "avgLoss": 5.32,
+        "avgJitter": 6.01
       }
     },
     {
@@ -12879,6 +12936,25 @@
       }
     },
     {
+      "id": 6726,
+      "ip": "cf.0sm.com",
+      "data_30day": {
+        "ip": "cf.0sm.com",
+        "dxLatencyEma": 187.7,
+        "dxLossEma": 11.83,
+        "dxJitter": 19.61,
+        "ydLatencyEma": 189.69,
+        "ydLossEma": 6.91,
+        "ydJitter": 2.98,
+        "ltLatencyEma": 230.73,
+        "ltLossEma": 13.96,
+        "ltJitter": 22.59,
+        "avgLatency": 202.71,
+        "avgLoss": 10.9,
+        "avgJitter": 15.06
+      }
+    },
+    {
       "id": 130674,
       "ip": "www.influxdata.com",
       "data_30day": {
@@ -12898,22 +12974,22 @@
       }
     },
     {
-      "id": 125969,
-      "ip": "www.wish.com",
+      "id": 124870,
+      "ip": "ag-usa.123456top.top",
       "data_30day": {
-        "ip": "www.wish.com",
-        "dxLatencyEma": 202.5,
-        "dxLossEma": 8.57,
-        "dxJitter": 3.66,
-        "ydLatencyEma": 196.83,
-        "ydLossEma": 5.97,
-        "ydJitter": 4.64,
-        "ltLatencyEma": 226.36,
-        "ltLossEma": 2.79,
-        "ltJitter": 15.14,
-        "avgLatency": 208.56,
-        "avgLoss": 5.78,
-        "avgJitter": 7.81
+        "ip": "ag-usa.123456top.top",
+        "dxLatencyEma": 201.29,
+        "dxLossEma": 8.28,
+        "dxJitter": 3.47,
+        "ydLatencyEma": 200.23,
+        "ydLossEma": 6.57,
+        "ydJitter": 4.82,
+        "ltLatencyEma": 224.6,
+        "ltLossEma": 2.22,
+        "ltJitter": 11.65,
+        "avgLatency": 208.71,
+        "avgLoss": 5.69,
+        "avgJitter": 6.65
       }
     },
     {
@@ -12936,41 +13012,41 @@
       }
     },
     {
-      "id": 42577,
-      "ip": "kernelsu.com",
+      "id": 53718,
+      "ip": "rarbg.proxyninja.org",
       "data_30day": {
-        "ip": "kernelsu.com",
-        "dxLatencyEma": 201.64,
-        "dxLossEma": 9.07,
-        "dxJitter": 3.24,
-        "ydLatencyEma": 200.62,
-        "ydLossEma": 7.53,
-        "ydJitter": 4.42,
-        "ltLatencyEma": 229.22,
-        "ltLossEma": 2.55,
-        "ltJitter": 12.81,
-        "avgLatency": 210.49,
-        "avgLoss": 6.38,
-        "avgJitter": 6.82
+        "ip": "rarbg.proxyninja.org",
+        "dxLatencyEma": 201.67,
+        "dxLossEma": 8.54,
+        "dxJitter": 3.86,
+        "ydLatencyEma": 200.85,
+        "ydLossEma": 7.93,
+        "ydJitter": 6.1,
+        "ltLatencyEma": 230.9,
+        "ltLossEma": 2.48,
+        "ltJitter": 17.27,
+        "avgLatency": 211.14,
+        "avgLoss": 6.32,
+        "avgJitter": 9.08
       }
     },
     {
-      "id": 37069,
-      "ip": "xx.knit.bid",
+      "id": 38874,
+      "ip": "mox.moxing.lol",
       "data_30day": {
-        "ip": "xx.knit.bid",
-        "dxLatencyEma": 202.44,
-        "dxLossEma": 8.49,
-        "dxJitter": 3.64,
-        "ydLatencyEma": 200.74,
-        "ydLossEma": 7.14,
-        "ydJitter": 3.07,
-        "ltLatencyEma": 230.44,
-        "ltLossEma": 2.83,
-        "ltJitter": 18.42,
-        "avgLatency": 211.21,
-        "avgLoss": 6.15,
-        "avgJitter": 8.38
+        "ip": "mox.moxing.lol",
+        "dxLatencyEma": 201.64,
+        "dxLossEma": 8.86,
+        "dxJitter": 2.67,
+        "ydLatencyEma": 201.72,
+        "ydLossEma": 8.77,
+        "ydJitter": 5.61,
+        "ltLatencyEma": 228.37,
+        "ltLossEma": 2.64,
+        "ltJitter": 17.47,
+        "avgLatency": 210.58,
+        "avgLoss": 6.76,
+        "avgJitter": 8.58
       }
     },
     {
@@ -13047,63 +13123,6 @@
         "avgLatency": 210.53,
         "avgLoss": 6.16,
         "avgJitter": 5.67
-      }
-    },
-    {
-      "id": 21084,
-      "ip": "lose.edu.eu.org",
-      "data_30day": {
-        "ip": "lose.edu.eu.org",
-        "dxLatencyEma": 202.25,
-        "dxLossEma": 8.91,
-        "dxJitter": 4.06,
-        "ydLatencyEma": 204.15,
-        "ydLossEma": 7.53,
-        "ydJitter": 4.49,
-        "ltLatencyEma": 229.86,
-        "ltLossEma": 2.54,
-        "ltJitter": 12.56,
-        "avgLatency": 212.09,
-        "avgLoss": 6.33,
-        "avgJitter": 7.04
-      }
-    },
-    {
-      "id": 6726,
-      "ip": "cf.0sm.com",
-      "data_30day": {
-        "ip": "cf.0sm.com",
-        "dxLatencyEma": 187.7,
-        "dxLossEma": 11.83,
-        "dxJitter": 19.61,
-        "ydLatencyEma": 189.69,
-        "ydLossEma": 6.91,
-        "ydJitter": 2.98,
-        "ltLatencyEma": 230.73,
-        "ltLossEma": 13.96,
-        "ltJitter": 22.59,
-        "avgLatency": 202.71,
-        "avgLoss": 10.9,
-        "avgJitter": 15.06
-      }
-    },
-    {
-      "id": 32009,
-      "ip": "sharray.net",
-      "data_30day": {
-        "ip": "sharray.net",
-        "dxLatencyEma": 202.29,
-        "dxLossEma": 8.85,
-        "dxJitter": 4.28,
-        "ydLatencyEma": 144.33,
-        "ydLossEma": 11.7,
-        "ydJitter": 19.88,
-        "ltLatencyEma": 229.85,
-        "ltLossEma": 2.21,
-        "ltJitter": 8.33,
-        "avgLatency": 192.16,
-        "avgLoss": 7.59,
-        "avgJitter": 10.83
       }
     },
     {
@@ -13446,25 +13465,6 @@
         "avgLatency": 5000.0,
         "avgLoss": 100.0,
         "avgJitter": 0.0
-      }
-    },
-    {
-      "id": 43876,
-      "ip": "cf.cooteep.com",
-      "data_30day": {
-        "ip": "cf.cooteep.com",
-        "dxLatencyEma": 107.15,
-        "dxLossEma": 33.45,
-        "dxJitter": 11.38,
-        "ydLatencyEma": 568.48,
-        "ydLossEma": 15.4,
-        "ydJitter": 891.52,
-        "ltLatencyEma": 223.06,
-        "ltLossEma": 2.91,
-        "ltJitter": 10.15,
-        "avgLatency": 299.56,
-        "avgLoss": 17.25,
-        "avgJitter": 304.35
       }
     },
     {
@@ -18029,8 +18029,6 @@
     }
   },
   "logs": [
-    "[2026-11-28 23:22:13] 🔥 防抖达成！cf 电信 切换为 [5.cf.3666888.xyz]",
-    "[2026-11-28 23:22:13] 🔥 防抖达成！cfs 电信 切换为 [5.cf.3666888.xyz]",
     "[2026-11-29 05:29:42] 🔄 开始刷新大池测速数据 (30天历史模式)...",
     "[2026-11-29 05:32:23] ✅ candidates 测速缓存已刷新。",
     "[2026-11-29 05:32:43] 🔥 防抖达成！cf 联通 切换为 [cf.witcorn.eu.org]",
@@ -18128,6 +18126,8 @@
     "[2026-12-19 16:29:11] 🔄 开始刷新大池测速数据 (30天历史模式)...",
     "[2026-12-19 16:31:53] ✅ candidates 测速缓存已刷新。",
     "[2026-12-19 20:51:09] 🔄 开始刷新大池测速数据 (30天历史模式)...",
-    "[2026-12-19 20:53:51] ✅ candidates 测速缓存已刷新。"
+    "[2026-12-19 20:53:51] ✅ candidates 测速缓存已刷新。",
+    "[2026-12-20 03:34:20] 🔄 开始刷新大池测速数据 (30天历史模式)...",
+    "[2026-12-20 03:37:03] ✅ candidates 测速缓存已刷新。"
   ]
 }
